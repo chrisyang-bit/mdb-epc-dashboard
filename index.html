@@ -4429,7 +4429,14 @@ function cmpLoad(){
       if(typeof window.__EMBEDDED_COMPETITORS_GZ__ === "string" && window.__EMBEDDED_COMPETITORS_GZ__){
         raw = await cmpDecodeGzBase64(window.__EMBEDDED_COMPETITORS_GZ__);
       }
-      if(!raw) throw new Error("내장 경쟁사 데이터가 없습니다");
+      if(!raw){
+        // 로컬 서버 모드(server.py): 같은 오리진의 competitors.json 을 읽는다
+        try{
+          const res = await fetch("competitors.json", {cache:"no-store"});
+          if(res && res.ok) raw = await res.json();
+        }catch(e){}
+      }
+      if(!raw) throw new Error("내장 경쟁사 데이터가 없습니다 (competitors.json 없음)");
       CMP_DATA = cmpNormalizeData(raw);
       CMP_STATUS = "ready";
       return CMP_DATA;
