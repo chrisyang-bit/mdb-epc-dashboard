@@ -699,8 +699,9 @@ header.top{background:linear-gradient(135deg,#0b1a33 0%,#173361 100%);color:#fff
 .btn-sync:active{transform:translateY(1px)}
 .btn-sync[disabled]{opacity:.55;cursor:default}
 .sync-state{font-weight:800}
-.stamp-sub{font-weight:700}
-#syncState:empty + .stamp-sub .stamp-sep{display:none}
+.stamp-sub{font-weight:700;margin-left:6px}
+.stamp-sub .stamp-sep{display:none}
+#syncState:empty + .stamp-sub{margin-left:0}
 .stamp-badge.sync-syncing .stamp-sub,.stamp-badge.sync-synced .stamp-sub{display:none}
 .stamp-badge.sync-syncing{color:#fff7db}
 .stamp-badge.sync-syncing .stamp-dot{background:#fbbf24;box-shadow:0 0 0 3px rgba(251,191,36,.28);animation:stampPulse 1s ease-in-out infinite}
