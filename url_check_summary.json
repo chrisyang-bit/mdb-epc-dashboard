@@ -1,0 +1,144 @@
+{
+ "checked_at_kst": "2026-12-24 07:46:20",
+ "total_records": 292,
+ "unique_urls_checked": 269,
+ "urls_requested_this_run": 269,
+ "by_status": {
+  "ok": 195,
+  "blocked": 69,
+  "broken": 4,
+  "timeout": 18,
+  "unreachable": 4,
+  "missing": 2
+ },
+ "by_source": {
+  "EU (TED)": {
+   "total": 69,
+   "ok": 69,
+   "blocked": 0,
+   "broken": 0,
+   "timeout": 0,
+   "unreachable": 0,
+   "missing": 0
+  },
+  "ADB": {
+   "total": 47,
+   "ok": 0,
+   "blocked": 47,
+   "broken": 0,
+   "timeout": 0,
+   "unreachable": 0,
+   "missing": 0
+  },
+  "EBRD": {
+   "total": 16,
+   "ok": 0,
+   "blocked": 0,
+   "broken": 0,
+   "timeout": 16,
+   "unreachable": 0,
+   "missing": 0
+  },
+  "EDCF": {
+   "total": 26,
+   "ok": 25,
+   "blocked": 1,
+   "broken": 0,
+   "timeout": 0,
+   "unreachable": 0,
+   "missing": 0
+  },
+  "World Bank": {
+   "total": 28,
+   "ok": 27,
+   "blocked": 0,
+   "broken": 0,
+   "timeout": 0,
+   "unreachable": 1,
+   "missing": 0
+  },
+  "IDB": {
+   "total": 7,
+   "ok": 0,
+   "blocked": 7,
+   "broken": 0,
+   "timeout": 0,
+   "unreachable": 0,
+   "missing": 0
+  },
+  "AIIB": {
+   "total": 9,
+   "ok": 8,
+   "blocked": 0,
+   "broken": 0,
+   "timeout": 0,
+   "unreachable": 0,
+   "missing": 1
+  },
+  "EIB": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "broken": 0,
+   "timeout": 0,
+   "unreachable": 0,
+   "missing": 0
+  },
+  "IsDB": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "broken": 0,
+   "timeout": 0,
+   "unreachable": 0,
+   "missing": 0
+  },
+  "CABEI": {
+   "total": 12,
+   "ok": 6,
+   "blocked": 4,
+   "broken": 0,
+   "timeout": 2,
+   "unreachable": 0,
+   "missing": 0
+  },
+  "NDB": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "broken": 0,
+   "timeout": 0,
+   "unreachable": 0,
+   "missing": 0
+  },
+  "BOAD": {
+   "total": 12,
+   "ok": 12,
+   "blocked": 0,
+   "broken": 0,
+   "timeout": 0,
+   "unreachable": 0,
+   "missing": 0
+  },
+  "AfDB": {
+   "total": 13,
+   "ok": 3,
+   "blocked": 10,
+   "broken": 0,
+   "timeout": 0,
+   "unreachable": 0,
+   "missing": 0
+  },
+  "기타 MDB": {
+   "total": 24,
+   "ok": 16,
+   "blocked": 0,
+   "broken": 4,
+   "timeout": 0,
+   "unreachable": 3,
+   "missing": 1
+  }
+ },
+ "timeout_s": 8.0,
+ "note": "실제 HTTP 요청 결과(리다이렉트 추적, GET, 본문 미수신). blocked는 자동 확인만 차단된 경우로 브라우저에서는 열릴 수 있음."
+}
