@@ -1999,10 +1999,10 @@ window.__EMBEDDED_NONSOVEREIGN_GZ__ = "H4sIAAAAAAACA+y9e1NbV5o3+lVWud60t8qS0NaFm
   <details class="prov-toggle foot-details" id="footProvAuto">
     <summary>단독 HTML v4.7 · 자동 갱신(GitHub Actions) · 편의 기능 · 저장 위치</summary>
     <div class="prov-body">
-  <h3>단독 HTML v4.7 · 평일 07:30 자동 갱신 + GitHub Actions</h3>
+  <h3>단독 HTML v4.7 · 평일 07:00 · 12:00 · 17:00 · 22:00 KST 자동 갱신 + GitHub Actions</h3>
   <ul>
     <li>이 화면은 <b>파일 하나로 끝나는 단독 HTML</b>입니다. 서버·계정·API 백엔드 없이 브라우저에서 바로 열리고, 데이터·세계지도·Leaflet 지도가 모두 파일 안에 들어 있습니다.</li>
-    <li id="liAutosync"><b>자동 동기화(평일 07:20KST GitHub Pages 반영)</b>: 이 HTML을 열면 내장 스냅샷을 먼저 즉시 표시한 뒤, <code>https://chrisyang-bit.github.io/mdb-epc-dashboard/data.json</code>을 백그라운드에서 내려받아 더 새로운 데이터가 있으면 KPI·차트·매트릭스·지도·목록·푸터를 자동으로 바꿔 표시합니다. 헤더 배지가 <b>최신 동기화됨 (기준 YYYY-MM-DD HH:MM KST)</b>이면 최신 반영 완료, <b>내장본 표시 (오프라인/네트워크 차단)</b>이면 사내 방화벽·오프라인 등으로 받지 못해 파일에 내장된 스냅샷을 보여 주는 상태입니다. <b>↻ 지금 동기화</b> 버튼으로 언제든 직접 다시 받을 수 있으므로, HTML 파일을 매번 다시 내려받을 필요가 없습니다.</li>
+    <li id="liAutosync"><b>자동 동기화(평일 07:00 · 12:00 · 17:00 · 22:00 KST GitHub Pages 반영)</b>: 이 HTML을 열면 내장 스냅샷을 먼저 즉시 표시한 뒤, <code>https://chrisyang-bit.github.io/mdb-epc-dashboard/data.json</code>을 백그라운드에서 내려받아 더 새로운 데이터가 있으면 KPI·차트·매트릭스·지도·목록·푸터를 자동으로 바꿔 표시합니다. 헤더 배지가 <b>최신 동기화됨 (기준 YYYY-MM-DD HH:MM KST)</b>이면 최신 반영 완료, <b>내장본 표시 (오프라인/네트워크 차단)</b>이면 사내 방화벽·오프라인 등으로 받지 못해 파일에 내장된 스냅샷을 보여 주는 상태입니다. <b>↻ 지금 동기화</b> 버튼으로 언제든 직접 다시 받을 수 있으므로, HTML 파일을 매번 다시 내려받을 필요가 없습니다.</li>
     <li><b>GitHub Actions 자동 갱신</b>: <code>chrisyang-bit/mdb-epc-dashboard</code> 저장소의 <code>.github/workflows/update_data.yml</code>이 평일 <b>07:30 · 13:00 · 18:00 KST</b>(UTC cron <code>30 22 * * 0-4</code> · <code>0 4 * * 1-5</code> · <code>0 9 * * 1-5</code>)에 <code>fetch_mdb_tenders.py</code>를 실행해 <code>data.json</code>이 실제로 바뀌면 자동 커밋·푸시합니다. GitHub Actions 화면에서 <code>workflow_dispatch</code>(Run workflow)로 수동 실행도 가능합니다. 소스 실패·차단 시에는 직전 <code>data.json</code>의 해당 재원 레코드를 유지합니다.</li>
     <li>데이터는 <b>평일 07:30(KST)</b> 자동 갱신 작업이 <code>fetch_mdb_tenders.py</code> → <code>check_urls.py</code> → <code>build_standalone_html.py</code> 순서로 다시 실행해 새 HTML로 만듭니다. 화면 안에는 원문 새로고침·원문 연결 확인 버튼이 없습니다(단독 HTML 파일은 브라우저 보안 정책(CORS)상 외부 발주 사이트를 직접 조회할 수 없기 때문입니다).</li>
     <li>원문 연결 상태(<b>연결됨 / 자동 확인 차단 / 페이지 오류 / 시간 초과 / 접속 불가 / 링크 없음</b>)는 자동 갱신 때 모든 원문 URL에 실제 HTTP 요청을 보내 다시 판정해 목록·상세·지도에 표시합니다. <b>자동 확인 차단</b>은 봇/WAF가 자동 요청만 막은 경우로 브라우저에서는 열릴 수 있습니다.</li>
@@ -2010,7 +2010,7 @@ window.__EMBEDDED_NONSOVEREIGN_GZ__ = "H4sIAAAAAAACA+y9e1NbV5o3+lVWud60t8qS0NaFm
   </ul>
   <h3>v2 편의 기능 · 저장 위치</h3>
   <ul>
-    <li><b>NEW·변경 배지</b>: 직전 수집 스냅샷과 비교해 <b>NEW(신규) · 마감변경 · 설계사 공개 · 변경</b>을 표시합니다. 아직 직전 스냅샷이 없는 초기 기준에서는 사전조사가 아닌 live 공고 중 <b>최근 7일 이내 공시된 항목을 NEW (최근 7일)</b>로 표시하며, <b>평일 07:30 자동 갱신</b>으로 실제 갱신이 일어나면 그 직전 수집분과 비교한 정확한 변동으로 바뀝니다.</li>
+    <li><b>NEW·변경 배지</b>: 직전 수집 스냅샷과 비교해 <b>NEW(신규) · 마감변경 · 설계사 공개 · 변경</b>을 표시합니다. 아직 직전 스냅샷이 없는 초기 기준에서는 사전조사가 아닌 live 공고 중 <b>최근 7일 이내 공시된 항목을 NEW (최근 7일)</b>로 표시하며, <b>평일 07:00 · 12:00 · 17:00 · 22:00 KST 자동 갱신</b>으로 실제 갱신이 일어나면 그 직전 수집분과 비교한 정확한 변동으로 바뀝니다.</li>
     <li><b>내 작업 기록</b>(검토 상태 <b>검토중 / Go / Stop / JV 타진</b> · 내부 메모 · ⭐ 필터 프리셋 · ★ 관심): 이 기기 브라우저의 <code>localStorage</code>에 공고별로 저장됩니다(서버 DB 없음). 다른 기기와 자동 동기화되지는 않습니다.</li>
     <li><b>보고용 요약 복사 · 엑셀(.xls) 저장</b>: 체크한 공고만 골라 개조식 요약 텍스트를 복사하거나, 3개 시트(<b>선택 발주 목록 · 국가×재원 요약 · 세부분야 요약</b>)의 Excel 2003 XML(.xls)로 저장합니다. 외부 CDN·라이브러리 없이 오프라인에서도 동작합니다.</li>
   </ul>
@@ -3759,7 +3759,7 @@ function exportCsv(){
   showToast("CSV 내보내기: 현재 필터 결과 "+VIEW.length+"건");
 }
 
-/* ======================= (v3.1) 화면 내 새로고침 버튼 없음 — 평일 07:30 자동 갱신 ======================= */
+/* ======================= (v3.1) 화면 내 새로고침 버튼 없음 — 평일 07:00 · 12:00 · 17:00 · 22:00 KST 자동 갱신 ======================= */
 function wireVisibilityReload(){
   document.addEventListener("visibilitychange",()=>{
     if(document.visibilityState!=="visible") return;
@@ -5350,8 +5350,13 @@ function cmpRenderAwards(){
   $("cmpAwardsTable").innerHTML = head+'<tbody>'+(rows || '<tr><td colspan="9"><div class="cmp-empty">조건에 맞는 검증 낙찰 사례가 없습니다.<br>필터를 바꾸거나 ‘선택 해제’를 눌러 보세요.</div></td></tr>')+'</tbody>';
   const more=$("cmpMoreWrap");
   const rem=total-shown.length;
-  more.innerHTML = total===0 ? "" : ('<div class="cmp-more"><span class="hint">'+shown.length.toLocaleString()+' / '+total.toLocaleString()+'건 표시</span>'+
-    (rem>0 ? '<button type="button" class="btn-ghost" id="cmpMoreBtn">더 보기 (+'+Math.min(rem,CMP_PAGE_SIZE)+'건) ▼</button>' : '<span class="hint">전체 표시 완료</span>')+'</div>');
+  const hasMore = rem>0, canCollapse = CMP_ST.page>1;
+  more.innerHTML = (total===0 || (!hasMore && !canCollapse)) ? "" : (
+    '<div class="cmp-more" style="display:flex;justify-content:center;align-items:center;gap:10px;margin:10px 0 0;flex-wrap:wrap">' +
+    (hasMore ? '<button type="button" class="mx-expand-btn" id="cmpMoreBtn">더 보기 (+'+Math.min(rem,100)+'건) ▼</button>' : '') +
+    (canCollapse ? '<button type="button" class="mx-expand-btn" id="cmpCollapseBtn">처음 '+CMP_PAGE_SIZE+'건으로 접기 ▲</button>' : '') +
+    '</div>'
+  );
 }
 function cmpAwardItemHTML(a){
   return '<div class="cmp-award-item"><div class="top">'+srcBadge(a.m)+'<span>'+esc(a.y||"미상")+'</span><span>'+esc(a.c)+'</span><span>'+esc(a.r)+'</span><span>'+esc(a.s)+'</span>'+(a.fw?'<span class="cm-fw-tag" title="다년·프레임워크 총액 — 단건 계약과 직접 비교 주의">⚠ 프레임워크 총액</span>':'')+(a.u!=null?'<b style="margin-left:auto;color:#0f2140">'+cmpFmtUsd(a.u)+'</b>':'')+'</div>'+
@@ -5491,7 +5496,8 @@ function wireCompetitorEvents(){
     if(e.target.closest("#chipGs")){ if(!CMP_DATA) return; const gs=cmpGsId(); if(CMP_ST.selCo===gs && !CMP_ST.selCol){ CMP_ST.selCo=null; CMP_ST.selCol=null; } else { CMP_ST.selCo=gs; CMP_ST.selCol=null; } CMP_ST.page=1; renderCompetitors(); return; }
     if(e.target.closest("#cmpReset")){ cmpResetFilters(); return; }
     if(e.target.closest("#cmpClearSel")){ CMP_ST.selCo=null; CMP_ST.selCol=null; CMP_ST.page=1; if(CMP_DATA) renderCompetitors(); return; }
-    if(e.target.closest("#cmpMoreBtn")){ CMP_ST.page++; if(CMP_DATA) cmpRenderAwards(); return; }
+    if(e.target.closest("#cmpMoreBtn")){ CMP_ST.page+=2; if(CMP_DATA) cmpRenderAwards(); return; }
+    if(e.target.closest("#cmpCollapseBtn")){ CMP_ST.page=1; if(CMP_DATA) cmpRenderAwards(); return; }
     if(e.target.closest("#cmpExpandBtn") || e.target.closest("#cmpExpandBtnTop")){ CMP_ST.expanded=!CMP_ST.expanded; if(CMP_DATA) cmpRenderMatrix(); return; }
     if(e.target.closest("#cmpTopLink")){ const sec=$("cmpMatrixSection"); if(sec && sec.scrollIntoView){ try{ sec.scrollIntoView({behavior:"smooth",block:"start"}); }catch(err){ sec.scrollIntoView(); } } return; }
     const inf=e.target.closest("[data-cm-info]");
@@ -5992,8 +5998,7 @@ function nsRenderDeals(){
   $("nsDealsTable").innerHTML = head + '<tbody>' + (rows || '<tr><td colspan="13"><div class="ns-empty">조건에 맞는 비주권 딜이 없습니다.<br>필터를 바꾸거나 ‘초기화’를 눌러 보세요.</div></td></tr>') + '</tbody>';
   const canToggle = total > NS_PAGE_SIZE;
   const expLabel = NS_ST.dealsExpanded ? ('상위 '+NS_PAGE_SIZE+'건만 보기 ▲') : ('전체 '+total.toLocaleString()+'건 펼치기 ▼');
-  const buildBar = (btnId) => total===0 ? "" : ('<div class="ns-more"><span class="hint">'+shown.length.toLocaleString()+' / '+total.toLocaleString()+'건 표시</span>' +
-    (canToggle ? ('<button type="button" class="mx-expand-btn" id="'+btnId+'" aria-expanded="'+(NS_ST.dealsExpanded?'true':'false')+'">'+expLabel+'</button>') : '') + '</div>');
+  const buildBar = (btnId) => (total===0 || !canToggle) ? "" : ('<div class="ns-more"><button type="button" class="mx-expand-btn" id="'+btnId+'" aria-expanded="'+(NS_ST.dealsExpanded?'true':'false')+'">'+expLabel+'</button></div>');
   if($("nsMoreWrapTop")) $("nsMoreWrapTop").innerHTML = canToggle ? ('<div style="display:flex;justify-content:center;margin:6px 0">'+buildBar("nsDealsExpandBtnTop")+'</div>') : "";
   $("nsMoreWrap").innerHTML = buildBar("nsDealsExpandBtn");
 }
