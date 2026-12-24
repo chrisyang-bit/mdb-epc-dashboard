@@ -1604,11 +1604,65 @@ table.brief-table .bt-star{color:#d97706;font-weight:800}
   #briefingModal .briefing-card{position:static;width:auto;max-width:none;max-height:none;box-shadow:none;border-radius:0;overflow:visible;padding:0;display:block}
   #briefingModal .brief-toolbar{display:none !important}
   #briefingModal .brief-report{overflow:visible;padding:0;font-size:9px}
+  body.print-insight > *:not(#cmpInsightModal){display:none !important}
+  body.print-insight > #cmpInsightModal{position:static !important;display:block !important;inset:auto !important;z-index:auto !important}
+  #cmpInsightModal .modal-back{display:none !important}
+  #cmpInsightModal .briefing-card{position:static;width:auto;max-width:none;max-height:none;box-shadow:none;border-radius:0;overflow:visible;padding:0;display:block}
+  #cmpInsightModal .brief-toolbar{display:none !important}
+  #cmpInsightModal .brief-report{overflow:visible;padding:0;font-size:9.6px}
   table.brief-table{font-size:8.6px}
   table.brief-table thead{display:table-header-group}
   table.brief-table tr{page-break-inside:avoid}
   .brief-kpis{grid-template-columns:repeat(8,1fr)}
   html,body{background:#fff !important;overflow:visible !important}
+}
+
+/* ===== v4.9.1: 경쟁사 수주 시사점 보고서 ===== */
+.cmp-insight-card{width:min(1000px,100%)}
+.cmp-insight-report{font-size:12.2px;line-height:1.62;color:#1e293b}
+.ci-filterbox{border:1px solid #f2d49b;background:#fffbeb;border-radius:8px;padding:7px 10px;margin:0 0 10px;font-size:11px;line-height:1.5;color:#7c2d12}
+.ci-filterbox b{color:#7c2d12}
+.ci-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-end;border-bottom:2px solid #0f2140;padding-bottom:8px;margin-bottom:10px}
+.ci-head h1{margin:0;font-size:22px;letter-spacing:-.02em;color:#0f2140}
+.ci-sub{margin:4px 0 0;font-size:11px;color:#475569;line-height:1.5}
+.ci-callout{border:1px solid #dbe3ee;border-left:4px solid #1d4ed8;background:#f8fafd;border-radius:8px;padding:8px 10px;margin:8px 0 10px;font-size:11px;line-height:1.55;color:#334155}
+.ci-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:8px 0 10px}
+.ci-kpi{border:1px solid #dbe3ee;border-radius:8px;padding:7px 10px;background:#fbfcfe}
+.ci-kpi .k{font-size:10px;color:#64748b;font-weight:700}
+.ci-kpi .v{font-size:19px;font-weight:800;color:#0f2140;line-height:1.25}
+.ci-kpi .s{font-size:9.6px;color:#64748b;line-height:1.4}
+.ci-h2{margin:20px 0 6px;font-size:16px;color:#0f2140;border-left:4px solid #1d4ed8;padding-left:8px;letter-spacing:-.01em}
+.ci-h3{margin:13px 0 4px;font-size:13px;color:#0f2140}
+.ci-p{margin:4px 0 6px;font-size:11.8px}
+.ci-ul,.ci-ol{margin:4px 0 8px;padding-left:19px;font-size:11.8px}
+.ci-ul li,.ci-ol li{margin:3px 0}
+.ci-ul b,.ci-ol b{color:#0f2140}
+.ci-table-wrap{overflow-x:auto}
+.ci-table{width:100%;border-collapse:collapse;font-size:10.6px;line-height:1.42;margin:6px 0 2px}
+.ci-table th{background:#0f2140;color:#fff;padding:4px 6px;text-align:left;font-size:10px;vertical-align:bottom;font-weight:700}
+.ci-table td{border-bottom:1px solid #e2e8f0;padding:4px 6px;vertical-align:top;overflow-wrap:anywhere}
+.ci-table tbody tr:nth-child(even) td{background:#fafbfd}
+.ci-table .r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ci-note{font-size:10px;color:#64748b;margin:2px 0 10px;line-height:1.5}
+.ci-three{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0 10px}
+.ci-box{border:1px solid #dbe3ee;border-radius:8px;padding:8px 10px;background:#fff}
+.ci-box h4{margin:0 0 2px;font-size:12.5px;color:#0f2140}
+.ci-box-sub{font-size:10px;color:#64748b;font-weight:700;margin-bottom:4px}
+.ci-box-body{font-size:10.8px;line-height:1.62;color:#334155}
+.ci-box.ci-green{border-top:4px solid #16a34a;background:#f0fdf4}
+.ci-box.ci-blue{border-top:4px solid #2563eb;background:#eff6ff}
+.ci-box.ci-red{border-top:4px solid #dc2626;background:#fef2f2}
+@media (max-width:760px){.ci-kpis{grid-template-columns:repeat(2,1fr)}.ci-three{grid-template-columns:1fr}}
+@media print{
+  @page insight{size:A4 portrait;margin:11mm}
+  #cmpInsightModal .brief-report{overflow:visible;padding:0;font-size:9.6px;page:insight}
+  #cmpInsightReport .ci-table{font-size:8.8px}
+  #cmpInsightReport .ci-table tr{page-break-inside:avoid}
+  #cmpInsightReport .ci-h2,#cmpInsightReport .ci-h3{break-after:avoid;page-break-after:avoid}
+  #cmpInsightReport .ci-box,#cmpInsightReport .ci-kpi,#cmpInsightReport .ci-callout{break-inside:avoid;page-break-inside:avoid}
+  #cmpInsightReport .ci-table-wrap{overflow:visible}
+  #cmpInsightReport .ci-kpis{grid-template-columns:repeat(3,1fr)}
+  #cmpInsightReport .ci-three{grid-template-columns:repeat(3,1fr)}
 }
 </style>
 <script>
@@ -1993,6 +2047,7 @@ window.__EMBEDDED_NONSOVEREIGN_GZ__ = "H4sIAAAAAAACA+y9+3NTV54v+q+sok6GrUKStfXwi
         <div class="list-tools">
           <span id="cmpSelBadge" class="hint"></span>
           <button type="button" id="cmpCsvAwards" class="btn-ghost btn-sm cmp-list-csv" title="현재 필터의 전체 검증 낙찰 사례를 CSV로 내려받기 (UTF-8 BOM · Excel 호환)">📥 낙찰 사례 CSV</button>
+          <button type="button" id="btnCmpInsightReport" class="btn-ghost btn-sm" title="검증 낙찰 원장 전체(3,383건) 기준 경쟁사 수주 시사점 보고서를 인쇄·PDF용으로 미리보기 (현재 표 필터와 무관)">📄 수주 시사점 보고서</button>
           <button type="button" id="cmpClearSel" class="btn-ghost btn-sm" hidden>선택 해제 ✕</button>
         </div>
       </div>
@@ -2217,6 +2272,67 @@ window.__EMBEDDED_NONSOVEREIGN_GZ__ = "H4sIAAAAAAACA+y9+3NTV54v+q+sok6GrUKStfXwi
       <button type="button" id="btnBriefingClose" class="btn-ghost btn-sm">닫기</button>
     </div>
     <div id="briefingReport" class="brief-report"></div>
+  </div>
+</div>
+<div id="cmpInsightModal" class="modal briefing-modal" hidden>
+  <div class="modal-back" id="cmpInsightBack"></div>
+  <div class="modal-card briefing-card cmp-insight-card" role="dialog" aria-modal="true" aria-labelledby="cmpInsightTitle">
+    <div class="brief-toolbar">
+      <b>📄 경쟁사 수주 시사점 보고서 미리보기</b>
+      <span class="hint">A4 세로 · 전체 검증 낙찰 원장 3,383건 기준(현재 표 필터와 무관) · 인쇄 대화상자에서 ‘대상: PDF로 저장’을 선택하면 PDF로 저장됩니다.</span>
+      <button type="button" id="btnCmpInsightPrint" class="btn-primary btn-sm">🖨 인쇄 / PDF 저장</button>
+      <button type="button" id="btnCmpInsightClose" class="btn-ghost btn-sm">닫기</button>
+    </div>
+    <div id="cmpInsightReport" class="brief-report cmp-insight-report">
+      <div id="cmpInsightFilterBox" class="ci-filterbox" hidden></div>
+      <!-- CMP_INSIGHT_REPORT:START -->
+<div class="ci-head"><div><h1 id="cmpInsightTitle">MDB·EDCF 경쟁사 수주 시사점 보고서</h1><p class="ci-sub">13개 재원 · 프로필 95개사 · competitors.json v1.1 · 데이터 기준 2026-12-24 10:12:34 KST · 작성 2026-12-25 08:23 KST</p></div><span class="brief-tag">GS건설 BD 관점 · A4 세로</span></div>
+<div class="ci-callout">이 보고서의 모든 건수·비율·평균·사례는 대시보드에 내장된 <b>검증 낙찰 원장(competitors.json, 3,383건)</b>을 Python으로 전수 집계한 결과입니다. <b>현재 화면의 표 필터와 무관한 전체 원장 기준</b>이며, 13개 재원의 공개 낙찰 공시만 수집한 <b>표본</b>이므로 전체 시장점유율이 아닙니다. USD 금액은 2026-12 기준 고정 참고환율 환산 추정치이고, EU (TED) 다년·프레임워크 6건($79.12B)은 합계·평균에서 제외했습니다.</div>
+<div class="ci-kpis"><div class="ci-kpi"><div class="k">검증 낙찰 사례</div><div class="v">3,383건</div><div class="s">13개 재원 · 2011–2026</div></div><div class="ci-kpi"><div class="k">USD 환산 공시액</div><div class="v">$138.95B</div><div class="s">프레임워크 6건($79.12B) 제외 · 전체 $218.07B</div></div><div class="ci-kpi"><div class="k">프로필 업체</div><div class="v">95개사</div><div class="s">매칭 721건 · 멤버십 750(JV 양사 계상)</div></div><div class="ci-kpi"><div class="k">한국계 낙찰</div><div class="v">153건 · 4.5%</div><div class="s">$10.46B · 금액 7.5%</div></div><div class="ci-kpi"><div class="k">한국계 중 EDCF</div><div class="v">134건 · 87.6%</div><div class="s">$6.45B · 61.6% — EDCF 134건은 100% 한국계</div></div><div class="ci-kpi"><div class="k">비EDCF 한국계</div><div class="v">19건 · 0.6%</div><div class="s">$4.02B · 금액 3.0%</div></div></div>
+<h2 class="ci-h2">1. 핵심 요약 (Executive Summary)</h2>
+<ul class="ci-ul"><li><b>표본 지형</b>: 13개 재원 공개 낙찰 공시 <b>3,383건</b> · USD 환산 공시액(프레임워크 6건 제외) <b>$138.95B</b> · 프로필 <b>95개사</b>. 건수로는 현지·기타가 1,708건(50.5%)으로 절반이지만 평균 계약규모가 $23.7M로 가장 작고, 금액 기준 1위는 <b>중국</b>($27.37B, 19.7%), 2위 유럽($25.56B, 18.4%), 3위 인도($18.63B, 13.4%)다.</li><li><b>오픈 경쟁 재원도 중국·인도·현지가 선점</b>: World Bank 615건 중 중국 39.5%, ADB 344건 중 중국 34.6%, AIIB 203건 중 인도 37.4%·중국 30.5%. EBRD 92건은 현지 32.6%·유럽 26.1%, AfDB 362건은 현지 58.3%·중국 32.6%, IDB 853건은 현지 91.8%다.</li><li><b>한국계는 EDCF 의존 구조</b>: 한국계 153건($10.46B) 중 EDCF가 134건(87.6%)·$6.45B(61.6%)이며, EDCF 134건은 100% 한국계다. 비EDCF 한국계는 19건으로 비EDCF 3,249건의 0.6%, 금액은 $4.02B(3.0%)에 그친다.</li><li><b>비EDCF 한국계 금액의 대부분이 ADB 필리핀 철도 한 곳에 몰려 있다</b>: ADB 필리핀 6건 $3.29B(현대건설 NSCR·DL이앤씨+Acciona MCRP·롯데+Gülermak+EEI S-07)로 비EDCF 한국계 금액의 81.8%다. 이 중 NSCR S-04/05/06은 보도자료 통합 1건과 ADB 세부 3건이 같은 공사를 이중 계상하고 있어, 이를 조정하면 비EDCF 한국계는 <b>15건·$2.68B(2.0%)</b>로 낮아진다(§7).</li><li><b>JV 패턴</b>: 한국계 153건 중 JV 표기 73건(47.7%) — EDCF 70건은 국내 컨소시엄+수원국 현지사(베트남 Cienco·Thang Long·DeoCa, 인도네시아 Waskita·Wijaya 등), 비EDCF 3건은 모두 ADB 필리핀 철도에서 스페인 Acciona·튀르키예 Gülermak·필리핀 EEI와 짠 컨소시엄이다.</li><li><b>GS건설</b>: EDCF <b>7건 $879M</b> — 교량 3 · 송전·변전(통합) 2 · 도로 1 · 복합·기타 1, 전부 EDCF 트랙이다(베트남 2, 필리핀·미얀마·탄자니아·르완다·가나 각 1). 한국계 중 GS 비중은 건수 4.6%·금액 8.4%, EDCF 안에서는 건수 5.2%·금액 13.6%다.</li><li><b>빈틈</b>: 배전(148건)·변전(32건)·공항(31건)·화력·복합발전(13건)·담수(5건)·산업·제조(4건)는 표본 내 한국계 0건이다. 유럽 398건(한국계 0건), 중남미·기타 1,104건(한국계 11건·1.0%)도 사실상 공백이다.</li></ul>
+<h2 class="ci-h2">2. 국적군별 포지셔닝 비교</h2>
+<p class="ci-p">국적군(n)은 낙찰 공시의 낙찰사 표기를 대시보드 규칙으로 8개 군으로 묶은 값이다. 일본계는 별도 군 없이 <b>‘미국·호주·일본’</b> 군에 포함되며(JICA 42건), 프로필 일본 대형 건설 12개사만 따로 보면 36건·$8.49B(전부 JICA)다. 비중은 전체 3,383건·USD $138.95B 기준.</p>
+<div class="ci-table-wrap"><table class="ci-table"><thead><tr><th class="">국적군</th><th class="r">건수</th><th class="r">건수 비중</th><th class="r">USD 환산</th><th class="r">금액 비중</th><th class="r">평균 계약</th><th class="">주요 재원(건수 Top 3)</th><th class="">주력 세부분야(Top 2)</th></tr></thead><tbody><tr><td class="">중국</td><td class="r">611</td><td class="r">18.1%</td><td class="r">$27.37B</td><td class="r">19.7%</td><td class="r">$44.9M</td><td class="">World Bank 243 · ADB 119 · AfDB 118</td><td class="">도로 149 · 건축·병원·기타 인프라 65</td></tr><tr><td class="">인도</td><td class="r">256</td><td class="r">7.6%</td><td class="r">$18.63B</td><td class="r">13.4%</td><td class="r">$72.8M</td><td class="">AIIB 76 · JICA 76 · World Bank 45</td><td class="">철도·도시철도 59 · 송전 52</td></tr><tr><td class="">한국</td><td class="r">153</td><td class="r">4.5%</td><td class="r">$10.46B</td><td class="r">7.5%</td><td class="r">$73.7M</td><td class="">EDCF 134 · World Bank 9 · ADB 6</td><td class="">건축·병원·기타 인프라 44 · 도로 19</td></tr><tr><td class="">유럽</td><td class="r">385</td><td class="r">11.4%</td><td class="r">$25.56B</td><td class="r">18.4%</td><td class="r">$67.3M</td><td class="">EU (TED) 245 · World Bank 39 · IDB 34</td><td class="">건축·병원·기타 인프라 203 · 도로 38</td></tr><tr><td class="">튀르키예</td><td class="r">124</td><td class="r">3.7%</td><td class="r">$4.04B</td><td class="r">2.9%</td><td class="r">$32.8M</td><td class="">World Bank 49 · JICA 32 · AIIB 22</td><td class="">건축·병원·기타 인프라 22 · 복합·기타 18</td></tr><tr><td class="">중동·MENA</td><td class="r">76</td><td class="r">2.2%</td><td class="r">$2.12B</td><td class="r">1.5%</td><td class="r">$27.9M</td><td class="">World Bank 39 · EBRD 19 · JICA 8</td><td class="">건축·병원·기타 인프라 20 · 상수·정수 11</td></tr><tr><td class="">미국·호주·일본</td><td class="r">70</td><td class="r">2.1%</td><td class="r">$10.21B</td><td class="r">7.3%</td><td class="r">$145.8M</td><td class="">JICA 42 · IDB 13 · World Bank 11</td><td class="">철도·도시철도 16 · 도로 12</td></tr><tr><td class="">현지·기타</td><td class="r">1,708</td><td class="r">50.5%</td><td class="r">$40.56B</td><td class="r">29.2%</td><td class="r">$23.7M</td><td class="">IDB 783 · AfDB 211 · CABEI 206</td><td class="">도로 429 · 건축·병원·기타 인프라 336</td></tr></tbody></table></div>
+<div class="ci-note">※ 평균 계약 = USD 공시 건(프레임워크 제외) 기준. 금액 비중의 분모는 USD 환산 공시액 $138.95B(프레임워크 6건 제외).</div>
+<ul class="ci-ul"><li><b>중국</b> 611건·$27.37B·평균 $44.9M — World Bank 243(40%)·ADB 119·AfDB 118·AIIB 62. 도로 149·건축 65·상수 59·송전·변전(통합) 45. 중국계 611건 중 프로필 20개사 매칭은 289건(47%)·$12.97B다.</li><li><b>인도</b> 256건·$18.63B·평균 $72.8M — AIIB 76(30%)·JICA 76(30%)·World Bank 45. 철도 59·송전 52·도로 44. 자국 인도 166건(65%)을 포함하면 인도계는 자국 시장 + 송전 T&amp;D(인도계가 전체 송전의 42%)가 축이다.</li><li><b>유럽</b> 385건·$25.56B(프레임워크 제외)·평균 $67.3M — EU (TED) 245(64%)·World Bank 39·IDB 34. 건축 203(53%). 프레임워크 6건($79.12B)을 포함하면 $101.18B로 늘지만 단건 계약과 비교할 수 없다.</li><li><b>한국</b> 153건·$10.46B·평균 $73.7M·중앙값 $38.4M — EDCF 134·World Bank 9·ADB 6·CABEI 3·AIIB 1. 건축 44·도로 19·교량 16·철도 12·송전·변전 12. 베트남 31·필리핀 14·캄보디아 13으로 아태에 98건이 몰려 있다.</li><li><b>튀르키예</b> 124건·$4.04B·평균 $32.8M — World Bank 49·JICA 32·AIIB 22. 건축 22·복합 18·도로 15. 자국(튀르키예) 83건(67%)과 유럽 97건이 중심.</li><li><b>미국·호주·일본</b> 70건·$10.21B·평균 $145.8M(최고) — JICA 42(60%)·IDB 13·World Bank 11. 철도 16·도로 12·항만 8. 건당 단가가 높은 점이 특징.</li><li><b>중동·MENA</b> 76건·$2.12B·평균 $27.9M — World Bank 39·EBRD 19. 건축 20·상수 11·폐수 9.</li><li><b>현지·기타</b> 1,708건·$40.56B·평균 $23.7M(최저) — IDB 783·AfDB 211·CABEI 206·ADB 182·World Bank 180. 도로 429·건축 336·상수 203. 중남미 993건(58%)이 최대.</li></ul>
+<h2 class="ci-h2">3. 재원별 경쟁 구도 — 오픈 경쟁 vs 자국·권역 연계</h2>
+<p class="ci-p">재원마다 ‘누가 이기는가’가 다르다. <b>ADB·World Bank·AIIB·EBRD</b>는 오픈 경쟁 재원이지만 표본에서는 중국·인도·현지가 상위를 차지했고, <b>EU (TED)·EDCF·JICA·CABEI·BOAD·EIB·IDB·AfDB·IsDB</b>는 자국 연계 또는 권역형 성격이 뚜렷하다.</p>
+<div class="ci-table-wrap"><table class="ci-table"><thead><tr><th class="">재원</th><th class="">성격</th><th class="r">건수</th><th class="r">USD 환산</th><th class="r">평균</th><th class="">1위 국적군(점유)</th><th class="">한국계</th><th class="">특징</th></tr></thead><tbody><tr><td class="">World Bank</td><td class="">오픈 경쟁</td><td class="r">615</td><td class="r">$13.55B</td><td class="r">$22M</td><td class="">중국 39.5%</td><td class="">9건 (1.5%)</td><td class="">도로·건축·배전 중심. 중국 40%·현지 29%</td></tr><tr><td class="">ADB</td><td class="">오픈 경쟁</td><td class="r">344</td><td class="r">$27.65B</td><td class="r">$80.8M</td><td class="">현지·기타 52.9%</td><td class="">6건 (1.7%)</td><td class="">도로·상수 중심. 중국 35%, 평균 $80.8M</td></tr><tr><td class="">AIIB</td><td class="">오픈 경쟁</td><td class="r">203</td><td class="r">$9.69B</td><td class="r">$47.7M</td><td class="">인도 37.4%</td><td class="">1건 (0.5%)</td><td class="">도로·상수·철도. 중국 31%·현지 20%</td></tr><tr><td class="">EBRD</td><td class="">오픈 경쟁</td><td class="r">92</td><td class="r">$3.47B</td><td class="r">$37.7M</td><td class="">현지·기타 32.6%</td><td class="">0건 (0.0%)</td><td class="">상수·도로. 유럽 26%·중동 21%</td></tr><tr><td class="">AfDB</td><td class="">권역형(아프리카)</td><td class="r">362</td><td class="r">$7.70B</td><td class="r">$21.3M</td><td class="">현지·기타 58.3%</td><td class="">0건 (0.0%)</td><td class="">복합·건축·도로. 중국 33%, 아프리카 100%</td></tr><tr><td class="">IDB</td><td class="">권역형(중남미)</td><td class="r">853</td><td class="r">$17.77B</td><td class="r">$20.8M</td><td class="">현지·기타 91.8%</td><td class="">0건 (0.0%)</td><td class="">도로·건축·상수 (853건 최다)</td></tr><tr><td class="">EU (TED)</td><td class="">권역형(EU)</td><td class="r">258</td><td class="r">$22.06B</td><td class="r">$87.5M</td><td class="">유럽 95.0%</td><td class="">0건 (0.0%)</td><td class="">건축 179건. fw 6건 별도</td></tr><tr><td class="">JICA</td><td class="">자국 연계(STEP)</td><td class="r">232</td><td class="r">$25.75B</td><td class="r">$111M</td><td class="">인도 32.8%</td><td class="">0건 (0.0%)</td><td class="">철도 64건. 현지 20%·일본 18%, 평균 $111M</td></tr><tr><td class="">EDCF</td><td class="">자국 연계(차관)</td><td class="r">134</td><td class="r">$6.45B</td><td class="r">$52M</td><td class="">한국 100.0%</td><td class="">134건 (100.0%)</td><td class="">건축·도로·교량. 베트남 31건 — 한국 우대(구조적)</td></tr><tr><td class="">EIB</td><td class="">권역형(EU)</td><td class="r">32</td><td class="r">$1.39B</td><td class="r">$43.4M</td><td class="">유럽 43.8%</td><td class="">0건 (0.0%)</td><td class="">도로. 튀르키예 22%·중국 19%</td></tr><tr><td class="">CABEI</td><td class="">권역형(중미)</td><td class="r">221</td><td class="r">$3.01B</td><td class="r">$13.6M</td><td class="">현지·기타 93.2%</td><td class="">3건 (1.4%)</td><td class="">건축·교량, 중미. 현지 93%</td></tr><tr><td class="">BOAD</td><td class="">권역형(서아프리카)</td><td class="r">25</td><td class="r">$166.2M</td><td class="r">$6.6M</td><td class="">현지·기타 68.0%</td><td class="">0건 (0.0%)</td><td class="">건축·관개, 평균 $6.6M</td></tr><tr><td class="">IsDB</td><td class="">권역형(이슬람권)</td><td class="r">12</td><td class="r">$308.9M</td><td class="r">$25.7M</td><td class="">현지·기타 83.3%</td><td class="">0건 (0.0%)</td><td class="">관개 9건</td></tr></tbody></table></div>
+<div class="ci-note">※ AfDB·IDB는 법적으로 오픈 조달이지만 표본에서는 역내(현지) 낙찰이 각각 58%·92%로 ‘권역형’으로 분류했다. EU (TED) 금액·평균은 fw 6건($79.12B) 제외 기준(전체 표시액 $101.18B).</div>
+<ul class="ci-ul"><li><b>오픈 경쟁 4개 재원(ADB·World Bank·AIIB·EBRD)</b>: 1,254건·$54.34B 중 한국계 <b>16건·$3.58B</b> — 건수 1.3%, 금액 6.6%. ADB 필리핀 철도 6건($3.29B)이 금액의 대부분이다.</li><li><b>중국은 오픈·권역 재원의 1~3위</b>: World Bank 1위 39.5% · ADB 2위 34.6% · AfDB 2위 32.6% · AIIB 2위 30.5% · EIB 3위 18.8%. 반면 EU (TED) 2%·EDCF 0%로 유럽·한국 연계 재원에는 들어오지 못한다.</li><li><b>인도는 AIIB·JICA·송전</b>: AIIB 37%·JICA 33%, 세부분야 송전 123건 중 52건(42%). World Bank 45건·ADB 30건.</li><li><b>자국·권역형 재원의 벽</b>: EU (TED) 유럽 95% · EDCF 한국 100% · IDB 현지 92% · CABEI 현지 93% · AfDB 현지 58%. JICA는 인도 33%+일본 18%+현지 20%의 ‘일본 연계+STEP’ 혼합 구조다.</li><li><b>CABEI의 한국계 3건(1.4%)</b>: 동부건설 엘살바도르 CA01W 도로 $381.3M(최대, 낙찰연도 미상) · TECHCROSS 니카라과 하수 2건($53.2M). 중미 권역형 재원에서도 한국계는 예외적이다.</li><li><b>해석 주의</b>: EDCF 134건은 100% 한국계로 차관 연계 우대가 구조적이다. EDCF 수주 건수를 MDB 경쟁력 지표로 다른 재원과 직접 비교할 수 없다.</li></ul>
+<h2 class="ci-h2">4. 권역·세부분야별 강자 &amp; 빈틈</h2>
+<h3 class="ci-h3">4-1. 권역별 구도</h3>
+<div class="ci-table-wrap"><table class="ci-table"><thead><tr><th class="">권역</th><th class="r">건수</th><th class="r">USD 환산</th><th class="">1위 국적군(점유)</th><th class="">한국계(점유)</th><th class="">재원 Top 3</th><th class="">특징</th></tr></thead><tbody><tr><td class="">중남미·기타</td><td class="r">1,104</td><td class="r">$21.68B</td><td class="">현지·기타 89.9%</td><td class="">11건 (1.0%)</td><td class="">IDB 832 · CABEI 221 · World Bank 35</td><td class="">IDB 도로 274건, 현지 89.9%. 한국계는 CABEI 3건 포함 11건</td></tr><tr><td class="">아태·오세아니아</td><td class="r">867</td><td class="r">$60.66B</td><td class="">현지·기타 31.5%</td><td class="">98건 (11.3%)</td><td class="">ADB 305 · AIIB 171 · JICA 166</td><td class="">한국계 최대 시장(ADB 필리핀 철도·EDCF 베트남). 중국 28.6%·인도 21.3%</td></tr><tr><td class="">사하라이남 아프리카</td><td class="r">635</td><td class="r">$15.10B</td><td class="">현지·기타 43.6%</td><td class="">36건 (5.7%)</td><td class="">World Bank 296 · AfDB 265 · EDCF 34</td><td class="">중국 36.2%·인도 9.0%, 한국계는 EDCF 중심</td></tr><tr><td class="">유럽</td><td class="r">398</td><td class="r">$26.30B</td><td class="">유럽 71.4%</td><td class="">0건 (0.0%)</td><td class="">EU (TED) 252 · EBRD 39 · JICA 33</td><td class="">유럽 71.4%·튀르키예 24.4%, 한국계 0건</td></tr><tr><td class="">중앙아시아·코카서스</td><td class="r">170</td><td class="r">$7.24B</td><td class="">현지·기타 50.0%</td><td class="">5건 (2.9%)</td><td class="">World Bank 68 · ADB 38 · EBRD 34</td><td class="">도로 47·상수 32, 현지 50%·중국 32%</td></tr><tr><td class="">MENA</td><td class="r">115</td><td class="r">$5.38B</td><td class="">중동·MENA 48.7%</td><td class="">3건 (2.6%)</td><td class="">World Bank 45 · AfDB 30 · EBRD 19</td><td class="">중동·MENA 48.7%, 건축·상수 중심</td></tr><tr><td class="">역내·미확인</td><td class="r">94</td><td class="r">$2.60B</td><td class="">현지·기타 46.8%</td><td class="">0건 (0.0%)</td><td class="">AfDB 67 · IDB 21 · World Bank 5</td><td class="">권역 미표기 공동융자 등</td></tr></tbody></table></div>
+<h3 class="ci-h3">4-2. 세부분야별 강자와 한국계 위치 (표본 전체 23개 세부분야)</h3>
+<div class="ci-table-wrap"><table class="ci-table"><thead><tr><th class="">세부분야</th><th class="r">건수</th><th class="r">USD 환산</th><th class="r">평균</th><th class="">1위 국적군(점유)</th><th class="">한국계</th><th class="">대표 업체(프로필, 표본 건수 상위)</th></tr></thead><tbody><tr><td class="">도로</td><td class="r">714</td><td class="r">$32.21B</td><td class="r">$45.3M</td><td class="">현지·기타 60.1%</td><td class="">19건 (2.7%)</td><td class="">Constructora Meco, CJIC</td></tr><tr><td class="">건축·병원·기타 인프라</td><td class="r">703</td><td class="r">$24.96B</td><td class="r">$35.6M</td><td class="">현지·기타 47.8%</td><td class="">44건 (6.3%)</td><td class="">CFHEC, Elecnor</td></tr><tr><td class="">상수·정수</td><td class="r">324</td><td class="r">$9.90B</td><td class="r">$30.6M</td><td class="">현지·기타 62.7%</td><td class="">8건 (2.5%)</td><td class="">Sinohydro·PowerChina, CCECC</td></tr><tr><td class="">복합·기타</td><td class="r">315</td><td class="r">$6.18B</td><td class="r">$19.7M</td><td class="">현지·기타 64.1%</td><td class="">12건 (3.8%)</td><td class="">CCECC, Loyal Trust·Alpha TND·TES TOP</td></tr><tr><td class="">하수</td><td class="r">206</td><td class="r">$5.44B</td><td class="r">$26.4M</td><td class="">현지·기타 62.6%</td><td class="">11건 (5.3%)</td><td class="">CCECC, Wijaya Karya</td></tr><tr><td class="">철도·도시철도</td><td class="r">182</td><td class="r">$26.19B</td><td class="r">$146.3M</td><td class="">현지·기타 37.9%</td><td class="">12건 (6.6%)</td><td class="">L&amp;T, Gülermak</td></tr><tr><td class="">배전</td><td class="r">148</td><td class="r">$2.18B</td><td class="r">$14.7M</td><td class="">현지·기타 52.7%</td><td class="">0건 (0.0%)</td><td class="">Loyal Trust·Alpha TND·TES TOP, MBH Power</td></tr><tr><td class="">교량</td><td class="r">128</td><td class="r">$4.21B</td><td class="r">$33.7M</td><td class="">현지·기타 41.4%</td><td class="">16건 (12.5%)</td><td class="">CRBC, Constructora Meco</td></tr><tr><td class="">송전</td><td class="r">123</td><td class="r">$4.31B</td><td class="r">$35.3M</td><td class="">인도 42.3%</td><td class="">1건 (0.8%)</td><td class="">Kalpataru, Transrail</td></tr><tr><td class="">송전·변전(통합)</td><td class="r">117</td><td class="r">$4.68B</td><td class="r">$40.4M</td><td class="">중국 38.5%</td><td class="">12건 (10.3%)</td><td class="">Sinohydro·PowerChina, TBEA</td></tr><tr><td class="">항만·해양</td><td class="r">99</td><td class="r">$4.09B</td><td class="r">$41.3M</td><td class="">현지·기타 71.7%</td><td class="">1건 (1.0%)</td><td class="">CCECC, TOA</td></tr><tr><td class="">태양광</td><td class="r">58</td><td class="r">$1.49B</td><td class="r">$25.8M</td><td class="">중국 36.2%</td><td class="">2건 (3.4%)</td><td class="">CJIC, Sinohydro·PowerChina</td></tr><tr><td class="">폐수처리</td><td class="r">55</td><td class="r">$1.62B</td><td class="r">$29.4M</td><td class="">중국 27.3%</td><td class="">2건 (3.6%)</td><td class="">METAG, Acciona</td></tr><tr><td class="">관개</td><td class="r">45</td><td class="r">$732.1M</td><td class="r">$16.3M</td><td class="">현지·기타 64.4%</td><td class="">4건 (8.9%)</td><td class="">Waskita, Sinohydro·PowerChina</td></tr><tr><td class="">변전</td><td class="r">32</td><td class="r">$1.04B</td><td class="r">$34.5M</td><td class="">중국 34.4%</td><td class="">0건 (0.0%)</td><td class="">MBH Power, TBEA</td></tr><tr><td class="">공항</td><td class="r">31</td><td class="r">$1.47B</td><td class="r">$47.3M</td><td class="">중국 45.2%</td><td class="">0건 (0.0%)</td><td class="">CCECC, CHEC</td></tr><tr><td class="">폐기물·환경 플랜트</td><td class="r">29</td><td class="r">$657.9M</td><td class="r">$24.4M</td><td class="">튀르키예 48.3%</td><td class="">1건 (3.4%)</td><td class="">Çalık Enerji</td></tr><tr><td class="">ESS·계통저장</td><td class="r">26</td><td class="r">$764.8M</td><td class="r">$29.4M</td><td class="">중국 53.8%</td><td class="">2건 (7.7%)</td><td class="">효성중공업, Pinggao·NR·CHINT</td></tr><tr><td class="">수력발전</td><td class="r">25</td><td class="r">$1.34B</td><td class="r">$53.5M</td><td class="">중국 28.0%</td><td class="">6건 (24.0%)</td><td class="">DL이앤씨, CGGC</td></tr><tr><td class="">화력·복합발전</td><td class="r">13</td><td class="r">$4.51B</td><td class="r">$347M</td><td class="">중국 46.2%</td><td class="">0건 (0.0%)</td><td class="">Sinohydro·PowerChina, 미쓰비시</td></tr><tr><td class="">담수·해수담수화</td><td class="r">5</td><td class="r">$785.5M</td><td class="r">$157.1M</td><td class="">인도 80.0%</td><td class="">0건 (0.0%)</td><td class="">—</td></tr><tr><td class="">산업·제조 플랜트</td><td class="r">4</td><td class="r">$192.8M</td><td class="r">$48.2M</td><td class="">유럽 75.0%</td><td class="">0건 (0.0%)</td><td class="">—</td></tr><tr><td class="">LNG·가스</td><td class="r">1</td><td class="r">$8.9M</td><td class="r">$8.9M</td><td class="">유럽 100.0%</td><td class="">0건 (0.0%)</td><td class="">—</td></tr></tbody></table></div>
+<div class="ci-note">※ 대표 업체는 프로필 95개사 중 해당 세부분야 매칭 건수 상위 2곳이다. ‘—’는 프로필 업체가 없는 세부분야.</div>
+<ul class="ci-ul"><li><b>규모와 강자</b>: 도로 714건·$32.21B(현지 60%·중국 21%, 평균 $45M), 건축·병원·기타 인프라 703건·$24.96B(EU TED 179건·현지 48%, 평균 $36M), 상수·정수 324건·$9.90B(현지 63%·중국 18%)가 건수 상위 3개다.</li><li><b>고단가·고경쟁</b>: 철도·도시철도 182건·$26.19B·평균 $146M(1위 현지 38%, 인도 32%), 화력·복합발전 13건·$4.51B·평균 $347M, 담수·해수담수화 5건·평균 $157M, 항만·해양 99건·평균 $41M.</li><li><b>한국계가 상대적으로 강한 곳</b>: 수력발전 24.0%(6/25건), 교량 12.5%(16/128건), 송전·변전(통합) 10.3%(12/117건), 관개 8.9%(4/45건) — 모두 EDCF 교량·전력망·수자원 트랙과 겹친다.</li><li><b>빈틈(한국계 0건)</b>: 배전 148건(평균 $15M·현지 53%·중국 22%), 변전 32건(중국 34%), 공항 31건(중국 45%), 화력·복합발전 13건(중국 46%), 담수 5건(인도 80%, 전부 JICA), 산업·제조 플랜트 4건.</li><li><b>송전 단독은 인도계 독무대</b>: 송전 123건 중 인도 52건(42%)·중국 34건(28%)이고 한국계는 1건(0.8%)뿐이다. 반대로 송전·변전(통합) 117건에서는 중국 38%·한국 10%로 한국계가 3위다.</li></ul>
+<h2 class="ci-h2">5. 한국 건설사 수주 현황 &amp; JV 패턴</h2>
+<p class="ci-p">한국계(낙찰사 국적군 n=한국) 153건·$10.46B. 이 중 프로필 한국 업체(25개사)에 매칭된 건은 92건이고, 나머지 61건은 프로필 미수집 업체(일진건설산업·HDC현대산업개발·KT·한백·영진종합건설 등)다. 국적군 n=한국 밖에서 한국 프로필에 매칭된 4건(KEPCO 도미니카 2건 · 롯데+Gülermak JV 1건 · 코오롱으로 오매칭된 우즈베키스탄 현지사 1건)이 별도로 있다.</p>
+<h3 class="ci-h3">5-1. 재원별 — EDCF 안팎의 격차</h3>
+<div class="ci-table-wrap"><table class="ci-table"><thead><tr><th class="">재원</th><th class="r">한국계 건수</th><th class="r">USD 환산</th><th class="r">평균</th><th class="r">한국계 금액 내 비중</th></tr></thead><tbody><tr><td class="">EDCF</td><td class="r">134건</td><td class="r">$6.45B</td><td class="r">$52M</td><td class="r">61.6%</td></tr><tr><td class="">ADB</td><td class="r">6건</td><td class="r">$3.29B</td><td class="r">$657.2M</td><td class="r">31.4%</td></tr><tr><td class="">World Bank</td><td class="r">9건</td><td class="r">$255M</td><td class="r">$28.3M</td><td class="r">2.4%</td></tr><tr><td class="">CABEI</td><td class="r">3건</td><td class="r">$434.5M</td><td class="r">$144.8M</td><td class="r">4.2%</td></tr><tr><td class="">AIIB</td><td class="r">1건</td><td class="r">$40M</td><td class="r">$40M</td><td class="r">0.4%</td></tr></tbody></table></div>
+<div class="ci-note">※ 비EDCF 19건 = ADB 6 · World Bank 9 · CABEI 3 · AIIB 1. 비EDCF 3,249건 중 한국계는 0.6%, 금액은 $132.50B 중 3.0%다.</div>
+<h3 class="ci-h3">5-2. 한국계 주요 업체 (프로필 25개사, 건수 순)</h3>
+<div class="ci-table-wrap"><table class="ci-table"><thead><tr><th class="">업체</th><th class="r">건수</th><th class="r">USD 환산</th><th class="">주요 재원</th><th class="">주요 국가</th><th class="">주요 세부분야</th></tr></thead><tbody><tr><td class="">코오롱글로벌</td><td class="r">11건</td><td class="r">$541.7M</td><td class="">EDCF 10 · World Bank 1</td><td class="">탄자니아 3 · 몽골 2</td><td class="">건축·병원·기타 인프라 4 · 상수·정수 3</td></tr><tr><td class="">일성건설</td><td class="r">11건</td><td class="r">$373.5M</td><td class="">EDCF 11</td><td class="">캄보디아 4 · 베트남 3</td><td class="">도로 4 · 교량 3</td></tr><tr><td class="">금호건설</td><td class="r">8건</td><td class="r">$377.1M</td><td class="">EDCF 8</td><td class="">베트남 5 · 캄보디아 3</td><td class="">도로 2 · 하수 2</td></tr><tr><td class="">GS건설</td><td class="r">7건</td><td class="r">$879M</td><td class="">EDCF 7</td><td class="">베트남 2 · 미얀마 1</td><td class="">교량 3 · 송전·변전(통합) 2</td></tr><tr><td class="">한신공영</td><td class="r">7건</td><td class="r">$244.4M</td><td class="">EDCF 7</td><td class="">캄보디아 3 · 베트남 2</td><td class="">도로 3 · 교량 2</td></tr><tr><td class="">삼성물산</td><td class="r">6건</td><td class="r">$227.5M</td><td class="">EDCF 6</td><td class="">케냐 1 · 세네갈 1</td><td class="">건축·병원·기타 인프라 5 · 관개 1</td></tr><tr><td class="">현대건설</td><td class="r">4건</td><td class="r">$2.67B</td><td class="">ADB 4</td><td class="">필리핀 4</td><td class="">건축·병원·기타 인프라 3 · 철도·도시철도 1</td></tr><tr><td class="">현대엔지니어링</td><td class="r">4건</td><td class="r">$1.39B</td><td class="">ADB 3 · EDCF 1</td><td class="">필리핀 3 · 콩고민주공화국 1</td><td class="">건축·병원·기타 인프라 3 · 상수·정수 1</td></tr><tr><td class="">동부건설</td><td class="r">4건</td><td class="r">$445.2M</td><td class="">EDCF 3 · CABEI 1</td><td class="">베트남 2 · 라오스 1</td><td class="">도로 3 · 건축·병원·기타 인프라 1</td></tr><tr><td class="">KEPCO</td><td class="r">4건</td><td class="r">$52.9M</td><td class="">World Bank 2 · IDB 2</td><td class="">Dominican Republic 4</td><td class="">건축·병원·기타 인프라 2 · 배전 2</td></tr><tr><td class="">DL이앤씨</td><td class="r">3건</td><td class="r">$690.7M</td><td class="">World Bank 2 · ADB 1</td><td class="">Indonesia 2 · 필리핀 1</td><td class="">수력발전 2 · 철도·도시철도 1</td></tr><tr><td class="">효성중공업</td><td class="r">3건</td><td class="r">$287.4M</td><td class="">World Bank 2 · EDCF 1</td><td class="">South Africa 2 · 에티오피아 1</td><td class="">ESS·계통저장 2 · 송전·변전(통합) 1</td></tr><tr><td class="">두산·LS·대한전선</td><td class="r">3건</td><td class="r">$164.9M</td><td class="">EDCF 3</td><td class="">미얀마 1 · 몽골 1</td><td class="">건축·병원·기타 인프라 2 · 송전·변전(통합) 1</td></tr><tr><td class="">계룡건설</td><td class="r">3건</td><td class="r">$140.3M</td><td class="">EDCF 3</td><td class="">베트남 1 · 우즈베키스탄 1</td><td class="">철도·도시철도 1 · 건축·병원·기타 인프라 1</td></tr><tr><td class="">벽산엔지니어링</td><td class="r">3건</td><td class="r">$100M</td><td class="">EDCF 3</td><td class="">몽골 3</td><td class="">송전·변전(통합) 3</td></tr><tr><td class="">한솔이엠이</td><td class="r">3건</td><td class="r">$98.1M</td><td class="">EDCF 3</td><td class="">인도네시아 1 · 아제르바이잔 1</td><td class="">하수 2 · 건축·병원·기타 인프라 1</td></tr></tbody></table></div>
+<div class="ci-note">※ 현대건설·현대엔지니어링 금액에는 ADB 필리핀 NSCR 통합·세부 공시의 이중 계상이 포함돼 있다(§7). 현대건설 4건 $2.67B 중 3건은 S-04/05/06 세부 공시($1.335B), 1건은 보도자료 통합($1.334B)이다. 코오롱글로벌의 World Bank 1건은 우즈베키스탄 현지 업체명(‘QURILISH KO'CHMA KOLONNA 017’)이 정규식에 오매칭된 것으로 보여, 이를 빼면 EDCF 10건·$535M이다.</div>
+<h3 class="ci-h3">5-3. JV·컨소시엄 패턴 — 누구와 손을 잡는가</h3>
+<div class="ci-table-wrap"><table class="ci-table"><thead><tr><th class="">연도</th><th class="">재원 · 국가</th><th class="">사업</th><th class="">구성(리드 + 파트너)</th><th class="">금액(환산)</th></tr></thead><tbody><tr><td class="">2022</td><td class="">ADB · 필리핀</td><td class="">South Commuter Railway (NSCR) S-04/05/06</td><td class="">현대건설 + 동아지질 (JV) — 동아지질 별도 표기, 세부 3건은 업체명 자체가 Joint Venture</td><td class="">$1.33B (통합) / 세부 3건 합 $1.34B</td></tr><tr><td class="">2022</td><td class="">ADB · 필리핀</td><td class="">NSCR S-07 — Calamba Depot 22ha</td><td class="">롯데건설 + Gülermak(튀르키예) + EEI(필리핀)</td><td class="">$299.2M (세부 1건) / 통합 표기 1건은 미공시</td></tr><tr><td class="">2020</td><td class="">ADB · 필리핀</td><td class="">Malolos–Clark Railway CP N-02</td><td class="">DL이앤씨 + Acciona(스페인)</td><td class="">$617.0M</td></tr><tr><td class="">2026</td><td class="">EDCF · 필리핀</td><td class="">Laguna Lakeshore Road Network Stage 1 CP1B</td><td class="">GS건설 + 포스코이앤씨(45%)</td><td class="">$423.6M</td></tr><tr><td class="">2025</td><td class="">EDCF · 르완다</td><td class="">국가 전력망 확충사업 본구매</td><td class="">GS건설 + 세안이엔씨</td><td class="">$54.1M</td></tr><tr><td class="">2015</td><td class="">EDCF · 가나</td><td class="">Prestea–Kumasi 전력 강화</td><td class="">GS건설 + 삼성물산</td><td class="">$48.9M</td></tr><tr><td class="">2025</td><td class="">AIIB · 스리랑카</td><td class="">송전·변전(통합)</td><td class="">Jiangsu ETERN + LS Cable &amp; System 컨소시엄</td><td class="">$40.0M</td></tr><tr><td class="">2022</td><td class="">EDCF · 이집트</td><td class="">카이로 메트로 2·3호선 전동차</td><td class="">현대로템 단독(비JV)</td><td class="">$656.0M</td></tr></tbody></table></div>
+<div class="ci-note">※ JV 표기 기준: 한국계 153건 중 73건(47.7%) — EDCF 70건, 비EDCF 3건(모두 ADB 필리핀 철도). EDCF JV 상대는 ① 국내사(일성·금호·계룡·한신·현대엔지니어링 등) ② 수원국 현지사(베트남 Thang Long·Cienco 4·DeoCa, 인도네시아 Waskita·Wijaya Karya 등)다.</div>
+<h3 class="ci-h3">5-4. GS건설 검증 낙찰 7건 (전부 EDCF)</h3>
+<div class="ci-table-wrap"><table class="ci-table"><thead><tr><th class="">연도</th><th class="">재원</th><th class="">국가</th><th class="">사업</th><th class="">세부분야</th><th class="r">금액(환산)</th><th class="">JV 파트너</th></tr></thead><tbody><tr><td class="">2011</td><td class="">EDCF</td><td class="">베트남</td><td class="">Vam Cong Bridge Construction (Mekong River) — 사장교</td><td class="">교량</td><td class="r">$200M</td><td class="">—</td></tr><tr><td class="">2014</td><td class="">EDCF</td><td class="">베트남</td><td class="">Vinh Tinh Bridge Construction (Hong River, Hanoi) — 4.4km 교량</td><td class="">교량</td><td class="r">$100M</td><td class="">—</td></tr><tr><td class="">2015</td><td class="">EDCF</td><td class="">가나</td><td class="">가나 Prestea-Kumasi 전력 강화 사업</td><td class="">송전·변전(통합)</td><td class="r">$48.9M</td><td class="">삼성물산</td></tr><tr><td class="">2018</td><td class="">EDCF</td><td class="">탄자니아</td><td class="">샐린더 교량 건설사업</td><td class="">교량</td><td class="r">$52.4M</td><td class="">—</td></tr><tr><td class="">2019</td><td class="">EDCF</td><td class="">미얀마</td><td class="">한-미얀마 우정의 다리 건설사업</td><td class="">복합·기타</td><td class="r">미공시</td><td class="">—</td></tr><tr><td class="">2025</td><td class="">EDCF</td><td class="">르완다</td><td class="">르완다 국가 전력망 확충사업 본구매</td><td class="">송전·변전(통합)</td><td class="r">$54.1M</td><td class="">세안이엔씨</td></tr><tr><td class="">2026</td><td class="">EDCF</td><td class="">필리핀</td><td class="">Laguna Lakeshore Road Network (LLRN) Stage 1–CP1B — 10.05km 도로·교량형 도로</td><td class="">도로</td><td class="r">$423.6M</td><td class="">포스코이앤씨(45%)</td></tr></tbody></table></div>
+<div class="ci-note">※ GS건설 7건 $879M — 교량 3건 · 송전·변전(통합) 2건 · 도로 1건 · 복합·기타 1건. EDCF 134건 중 건수 5.2%·금액 13.6%.</div>
+<h2 class="ci-h2">6. GS건설 BD 관점 시사점 (Action Takeaways)</h2>
+<div class="ci-three"><div class="ci-box ci-green"><h4>① 정면승부 가능 구간</h4><div class="ci-box-sub">EDCF 차관 연계 · GS 트랙레코드</div><div class="ci-box-body">· EDCF 134건 100% 한국계(구조적) — GS 7건 $879M<br>· 교량: 한국계 12.5%(16건) 중 GS 3건<br>· 송전·변전(통합): 한국계 10.3%(12건) 중 GS 2건<br>· 도로: EDCF 필리핀 LLRN CP1B $423.6M (GS+포스코이앤씨)</div></div><div class="ci-box ci-blue"><h4>② JV가 필수인 구간</h4><div class="ci-box-sub">ADB·JICA·WB 대형 철도·수력</div><div class="ci-box-body">· 철도·도시철도 182건 $26.19B·평균 $146M — 한국계 6.6%(12건)<br>· 한국계 비EDCF 19건 중 6건이 ADB 필리핀 철도<br>· 파트너: Acciona(스페인)·Gülermak(튀르키예)·EEI(필리핀)·동아지질<br>· 수력발전 한국계 24.0%(6/25) — DL이앤씨가 WB 인도네시아 2건($73.8M)</div></div><div class="ci-box ci-red"><h4>③ 저가 출혈 회피 구간</h4><div class="ci-box-sub">현지·중국 우위 · 소액·다건</div><div class="ci-box-body">· 도로 714건 평균 $45M — 현지 60%·중국 21%, 한국계 2.7%<br>· 상수·정수 324건 평균 $31M — 현지 63%·중국 18%, 한국계 2.5%<br>· 배전 148건 평균 $15M — 현지 53%·중국 22%, 한국계 0건<br>· 복합·기타 315건 평균 $20M — 현지 64%·한국계 3.8%</div></div></div>
+<h3 class="ci-h3">현실적 실행 제안</h3>
+<ol class="ci-ol"><li><b>EDCF 파이프라인은 GS의 ‘홈그라운드’다 — 교량·송전·도로에 집중 배분.</b> EDCF 134건 중 건축 39·도로 17·교량 16·송전·변전(통합) 12가 주력이고, GS가 이긴 7건도 교량 3·송전 2·도로 1·복합 1이다. 대상국은 베트남(31건)·필리핀(14)·캄보디아(13)·몽골(8)·방글라데시(7)·탄자니아(6) 순. EDCF 평균 계약 $52.0M 구간이 GS의 최근 EDCF 실적(탄자니아 샐린더 교량 $52.4M, 르완다 전력망 $54.1M, 가나 전력 강화 $48.9M)과 정확히 겹친다.</li><li><b>비EDCF 오픈 경쟁은 ‘단독’이 아니라 ‘JV 트랙’으로만 들어간다.</b> 오픈 경쟁 4개 재원 1,254건 중 한국계는 16건(1.3%)에 불과하고, 그중 6건이 ADB 필리핀 철도(현대건설·DL이앤씨·롯데건설)다. 철도·도시철도(182건·평균 $146M)는 Acciona·Gülermak·EEI·현지 지질사와 사전 컨소시엄이 전제다. EDCF 밖에서 ADB·AIIB·JICA를 노리려면 ‘DL이앤씨+Acciona’(MCRP $617M, 2020) 모델을 GS에 이식하는 것이 가장 빠르다.</li><li><b>수력발전·송전·변전은 한국계 점유율이 높은 틈새.</b> 수력발전은 한국계 24.0%(6/25)로 전 세부분야 중 한국계 점유율이 가장 높고, 송전·변전(통합)도 10.3%(12/117)다. 반면 송전 단독(123건)은 인도계가 42%로 독무대이니, ‘수력+송전 연계 패키지’ 또는 EDCF 전력망(르완다·가나) 트랙으로 좁히는 편이 낫다.</li><li><b>현지·중국이 60~70%를 쥔 소형 도로·상수·배전은 가격으로 맞붙지 않는다.</b> 도로·상수·배전은 평균 $15~45M대에서 현지 53~63%·중국 18~22%가 가져간다. GS가 강점을 가진 설계·시공 품질·O&amp;M 패키지, 또는 설비사(효성중공업·LS·대한전선)와의 패키지로만 접근한다. 무리한 저가 투찰은 회피한다.</li><li><b>빈틈은 ‘단독 진입’보다 ‘파트너십·설비 패키지’로 모니터링.</b> 배전·변전·공항·화력·담수·산업·제조는 표본 내 한국계 0건이다. 특히 공항(31건, 중국 45%)·화력(13건, 평균 $347M, 중국 46%)은 단독 입찰보다 설비·EPC 컨소시엄(두산·미쓰비시 등) 구도로 검토하고, 유럽(398건, 한국계 0건)과 중남미(1,104건, 한국계 1.0%)는 EU·IDB/CABEI 권역형 재원이라 우선순위에서 제외한다.</li></ol>
+<h2 class="ci-h2">7. 표본 한계 및 유의사항</h2>
+<ul class="ci-ul"><li><b>표본 ≠ 전수</b>: 13개 재원의 <b>공개 낙찰 공시만 수집한 표본 3,383건</b>이다. EU (TED)는 EPC/DB/turnkey 키워드·€10M 이상 258건, ADB는 $20M 이상 344건, AIIB는 $10M 이상(2022–2025) 203건, World Bank는 키워드 표본 615건 — <b>전체 시장점유율이 아니다</b>.</li><li><b>EU (TED) 다년·프레임워크 총액</b>: 상위 6건은 다년 프레임워크·복수 사업 총액(예: 슬로바키아 병원 $37.80B, 영국 HVDC Converter Framework $31.35B)이다. fw 표시 6건 합계 <b>$79.12B</b>는 단건 EPC 계약과 직접 비교·합산할 수 없어, 이 보고서의 모든 금액 합계·평균에서 <b>제외</b>했다(전체 표시액 $218.07B에는 포함). ※ 관리 메타 고지문에는 이 6건을 약 $82.6B로 적었으나, 실제 fw 배지 6건의 USD 환산 합계는 $79.12B다(이 보고서는 실제 합산값 사용).</li><li><b>환율</b>: USD 금액은 EU (TED)·JICA·EDCF 등 원문 통화를 2026-12 기준 <b>고정 참고환율</b>로 환산한 추정치다(예: EUR 1.08·GBP 1.27·JPY 0.0065·KRW 미표기). 실시간 시장환율이 아니며, 금액이 공시되지 않은 12건은 0으로 집계하고 평균에서는 제외했다.</li><li><b>JV 양사 계상</b>: 프로필 매칭은 JV·컨소시엄의 양쪽을 각각 계상하므로 <b>프로필 멤버십 750건 &gt; 고유 사례 721건</b>이다(2개사 이상 매칭 25건). 프로필별 건수·금액 순위는 ‘표본 내 등장 횟수’로만 해석해야 한다.</li><li><b>중복 계상(발견 사항)</b>: ADB 필리핀 NSCR S-04/05/06은 보도자료 통합 1건($1.334B)과 ADB 프로젝트 페이지 세부 3건(S-04 $362.7M·S-05 $501.8M·S-06 $470.8M, 합 $1.335B)이 같은 공사를 이중 계상한다. NSCR S-07도 통합 표기(미공시)와 세부 1건($299.2M)이 함께 있다. 이 원장 집계를 조정하면 한국계는 153건·$10.46B → <b>149건·$9.13B</b>, 비EDCF는 19건·$4.02B → <b>15건·$2.68B(2.0%)</b>다. 서로 다른 재원이 같은 계약을 공동융자로 함께 공시한 8쌍(AIIB↔ADB 등)도 재원별로 각각 계상돼 있다.</li><li><b>국적군(n)의 기준</b>: 낙찰 공시의 낙찰사 표기를 대시보드 규칙으로 묶은 값이다. 리드사 기준이므로 JV·컨소시엄은 리드/표기 순서에 따라 다른 군으로 들어갈 수 있다(예: 롯데+Gülermak은 ‘튀르키예’ 군). 프로필 업체의 국적과 원장 국적군이 다른 경우도 있다(일본 프로필은 ‘미국·호주·일본’ 군).</li><li><b>부분 수집·해석 주의</b>: EBRD는 ECEPP 상세 12건+2026년 서명 Works 66건만 확보(2022–2025 미수집), IsDB 12건·BOAD 25건은 전수 원장이 아니다. EDCF는 차관 연계로 한국기업 참여가 구조적으로 우대되므로 MDB 경쟁력과 직접 비교할 수 없다. 세부분야는 키워드 자동분류(정확도 추정 85~90%)이며 ‘복합·기타’ 315건은 잔여 미분류다. JICA 연도는 일본 회계연도, BOAD 금액은 부가세 별도(HT)다.</li><li><b>프로필 매칭 오탐 1건</b>: 우즈베키스탄 World Bank ‘District Heating Energy Efficiency Project’ 낙찰사 ‘QURILISH KO'CHMA KOLONNA 017’($6.5M)이 코오롱글로벌(c49)로 매칭돼 있다. 한국계 국적군(n=한국) 집계에는 영향이 없으나, 프로필 업체 순위에서 코오롱글로벌을 10건·$535M(전부 EDCF)으로 보는 편이 정확하다.</li><li><b>데이터 기준</b>: 검증 낙찰 원장 competitors.json v1.1 · 데이터 기준 2026-12-24 10:12:34 KST · 작성 2026-12-25 KST. 대시보드 내장 competitors.json v1.1과 동일하며, 이후 자동 갱신으로 원장이 바뀌면 이 보고서의 수치도 다시 만들어야 한다.</li></ul>
+<h2 class="ci-h2">부록. 프로필 업체 상위 (USD 환산 기준)</h2>
+<div class="ci-table-wrap"><table class="ci-table"><thead><tr><th class="r">순위</th><th class="">업체</th><th class="">국적</th><th class="r">건수</th><th class="r">USD 환산</th><th class="">주요 재원</th></tr></thead><tbody><tr><td class="r">1</td><td class="">L&amp;T</td><td class="">인도</td><td class="r">33건</td><td class="r">$6.12B</td><td class="">ADB 11 · JICA 11</td></tr><tr><td class="r">2</td><td class="">미쓰비시</td><td class="">일본</td><td class="r">9건</td><td class="r">$3.00B</td><td class="">JICA 9</td></tr><tr><td class="r">3</td><td class="">Sinohydro·PowerChina</td><td class="">중국</td><td class="r">54건</td><td class="r">$2.85B</td><td class="">World Bank 23 · AfDB 12</td></tr><tr><td class="r">4</td><td class="">현대건설</td><td class="">한국</td><td class="r">4건</td><td class="r">$2.67B</td><td class="">ADB 4</td></tr><tr><td class="r">5</td><td class="">Acciona</td><td class="">스페인</td><td class="r">8건</td><td class="r">$2.08B</td><td class="">ADB 4 · World Bank 2</td></tr><tr><td class="r">6</td><td class="">Çalık Enerji</td><td class="">튀르키예</td><td class="r">2건</td><td class="r">$1.54B</td><td class="">EU (TED) 2</td></tr><tr><td class="r">7</td><td class="">TOA</td><td class="">일본</td><td class="r">9건</td><td class="r">$1.52B</td><td class="">JICA 9</td></tr><tr><td class="r">8</td><td class="">Adhi Karya</td><td class="">인도네시아</td><td class="r">12건</td><td class="r">$1.46B</td><td class="">ADB 5 · JICA 5</td></tr><tr><td class="r">9</td><td class="">CRBC</td><td class="">중국</td><td class="r">28건</td><td class="r">$1.41B</td><td class="">World Bank 8 · AfDB 8</td></tr><tr><td class="r">10</td><td class="">CCECC</td><td class="">중국</td><td class="r">39건</td><td class="r">$1.40B</td><td class="">World Bank 18 · AfDB 6</td></tr><tr><td class="r">11</td><td class="">현대엔지니어링</td><td class="">한국</td><td class="r">4건</td><td class="r">$1.39B</td><td class="">ADB 3 · EDCF 1</td></tr><tr><td class="r">12</td><td class="">CSCEC</td><td class="">중국</td><td class="r">9건</td><td class="r">$1.21B</td><td class="">ADB 5 · AIIB 3</td></tr></tbody></table></div>
+<div class="ci-note">※ 프로필 95개사 중 상위 12곳. JV 양사 계상을 포함하므로 업체별 합계를 더해 전체와 비교할 수 없다.</div>
+<!-- CMP_INSIGHT_REPORT:END -->
+    </div>
   </div>
 </div>
 <div id="bulkBar" class="bulk-bar" hidden role="region" aria-label="선택한 발주 일괄 작업">
@@ -4344,6 +4460,7 @@ function buildBriefingHTML(){
 function openBriefingReport(){
   try{
     $("briefingReport").innerHTML=buildBriefingHTML();
+    document.body.classList.remove("print-insight");
     $("briefingModal").hidden=false;
     document.body.style.overflow="hidden";
     window.__LAST_BRIEFING_AT = new Date().toISOString();
@@ -4357,6 +4474,52 @@ function closeBriefingReport(){
   if(!anyOpen) document.body.style.overflow="";
 }
 function printBriefingReport(){
+  try{ window.print(); }catch(e){ showToast("인쇄 창을 열지 못했습니다 — 브라우저의 인쇄(Ctrl/Cmd+P)를 사용해 주세요.", 5000); }
+}
+
+/* ===== v4.9.1: 📄 경쟁사 수주 시사점 보고서 (전체 검증 낙찰 원장 3,383건 기준 · 인쇄/PDF) ===== */
+function cmpInsightActiveFilters(){
+  const L=[];
+  if(CMP_ST.region!=="전체") L.push("권역 "+CMP_ST.region);
+  if(CMP_ST.mdb!=="전체") L.push("재원 "+CMP_ST.mdb);
+  if(CMP_ST.group!=="전체") L.push("대분류 "+CMP_ST.group);
+  if(CMP_ST.sub!=="전체") L.push("세부분야 "+CMP_ST.sub);
+  if(CMP_ST.nat!=="전체") L.push("국적 "+CMP_ST.nat);
+  if(CMP_ST.year!=="전체") L.push("연도 "+CMP_ST.year);
+  if(CMP_ST.min) L.push("금액 ≥ "+cmpFmtUsd(CMP_ST.min));
+  if(CMP_ST.kw) L.push("검색어 ‘"+String(CMP_ST.kw).slice(0,30)+"’");
+  if(CMP_ST.selCo){ const c=CMP_DATA&&CMP_DATA.byId?CMP_DATA.byId[CMP_ST.selCo]:null; L.push("업체 "+(c?c.short:CMP_ST.selCo)+(CMP_ST.selCol?(" × "+CMP_ST.selCol):"")); }
+  else if(CMP_ST.selCol){ L.push("선택 열 "+CMP_ST.selCol); }
+  return L;
+}
+function openCmpInsightReport(){
+  try{
+    const box=$("cmpInsightFilterBox");
+    if(box){
+      let L=[]; try{ L=cmpInsightActiveFilters(); }catch(e){}
+      if(L.length && CMP_DATA && typeof cmpResult==="function"){
+        const n=cmpResult().length;
+        box.hidden=false;
+        box.innerHTML="<b>참고 — 현재 표 필터:</b> "+esc(L.join(" · "))+" → <b>"+n.toLocaleString()+"건</b>. 이 필터는 표의 검색 조건일 뿐이며, 아래 보고서의 모든 수치는 <b>전체 검증 낙찰 원장 3,383건</b> 기준입니다.";
+      }else{
+        box.hidden=true; box.innerHTML="";
+      }
+    }
+    $("cmpInsightModal").hidden=false;
+    document.body.classList.add("print-insight");
+    document.body.style.overflow="hidden";
+    window.__LAST_CMP_INSIGHT_AT = new Date().toISOString();
+  }catch(e){
+    showToast("수주 시사점 보고서를 열지 못했습니다: "+((e&&e.message)||e), 5000);
+  }
+}
+function closeCmpInsightReport(){
+  const m=$("cmpInsightModal"); if(m) m.hidden=true;
+  document.body.classList.remove("print-insight");
+  const anyOpen=(!$("modal").hidden)||(!$("xrefModal").hidden)||(!$("copyModal").hidden)||($("cmpModal")&&!$("cmpModal").hidden)||($("nsModal")&&!$("nsModal").hidden)||($("briefingModal")&&!$("briefingModal").hidden);
+  if(!anyOpen) document.body.style.overflow="";
+}
+function printCmpInsightReport(){
   try{ window.print(); }catch(e){ showToast("인쇄 창을 열지 못했습니다 — 브라우저의 인쇄(Ctrl/Cmd+P)를 사용해 주세요.", 5000); }
 }
 function reportXlsStyles(){
@@ -4781,6 +4944,7 @@ function wireEvents(){
   document.addEventListener("keydown",(e)=>{
     if(e.key!=="Escape") return;
     if(typeof $("briefingModal")!=="undefined" && $("briefingModal") && !$("briefingModal").hidden){ closeBriefingReport(); return; }
+    if(typeof $("cmpInsightModal")!=="undefined" && $("cmpInsightModal") && !$("cmpInsightModal").hidden){ closeCmpInsightReport(); return; }
     if(!$("copyModal").hidden){ closeCopyModal(); return; }
     if(typeof $("cmpModal")!=="undefined" && $("cmpModal") && !$("cmpModal").hidden){ closeCmpModal(); return; }
     if(typeof $("nsModal")!=="undefined" && $("nsModal") && !$("nsModal").hidden){ closeNsModal(); return; }
@@ -6044,7 +6208,7 @@ function cmpRenderAwards(){
   }else{
     selBadge.textContent=""; clearBtn.hidden=true;
   }
-  const head='<thead><tr><th>연도</th><th>권역 / 국가</th><th>재원</th><th>업체명 (국적/그룹)</th><th>JV 파트너</th><th>프로젝트명</th><th>세부분야</th><th>금액</th><th>원문</th></tr></thead>';
+  const head='<thead><tr><th>연도</th><th>권역 / 국가</th><th>재원</th><th>업체명 (국적/그룹)</th><th>JV 파트너</th><th>프로젝트명</th><th>세부분야</th><th title="USD 고정 참고환율 환산 추정치 — 원문 통화는 각 행 금액 아래·툴팁에 표시">금액(환산)</th><th>원문</th></tr></thead>';
   const rows=shown.map(a=>{
     const fwTag = a.fw ? '<div class="cm-fw-tag" title="EU (TED) 공시상 다년 프레임워크·복수 사업 총액 — 단건 EPC 계약과 직접 비교·합산 주의">⚠ 다년·프레임워크 총액</div>' : '';
     const amt = (a.u!=null)
@@ -6248,6 +6412,10 @@ function wireCompetitorEvents(){
   });
   const csvM=$("cmpCsvMatrix"); if(csvM) csvM.addEventListener("click", exportCmpMatrixCsv);
   const csvA=$("cmpCsvAwards"); if(csvA) csvA.addEventListener("click", exportCmpAwardsCsv);
+  const insBtn=$("btnCmpInsightReport"); if(insBtn) insBtn.addEventListener("click", openCmpInsightReport);
+  const insPrint=$("btnCmpInsightPrint"); if(insPrint) insPrint.addEventListener("click", printCmpInsightReport);
+  const insClose=$("btnCmpInsightClose"); if(insClose) insClose.addEventListener("click", closeCmpInsightReport);
+  const insBack=$("cmpInsightBack"); if(insBack) insBack.addEventListener("click", closeCmpInsightReport);
 }
 
 /* ======================= v4.5: 경쟁사 탭 CSV 다운로드 (UTF-8 BOM · RFC 4180) ======================= */
