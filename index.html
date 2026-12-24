@@ -826,7 +826,7 @@ main{padding-bottom:30px}
 /* v3.5: 매트릭스 펼치기 버튼(상단 툴바 + 하단) · 매트릭스 위로 링크 */
 .mx-expand-btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid #93c5fd;background:#eff6ff;color:#1d4ed8;border-radius:8px;padding:6px 14px;font-size:12.5px;font-weight:800;min-height:36px;height:36px;cursor:pointer;line-height:1.2;white-space:nowrap;margin:0;box-sizing:border-box}
 .mx-expand-btn:hover{background:#dbeafe}
-.matrix-footer{display:flex;justify-content:flex-end;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0 0}
+.matrix-footer{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0 0}
 .mx-top-link{border:0;background:transparent;color:#1d4ed8;font-size:12px;font-weight:700;cursor:pointer;padding:6px 8px;min-height:36px;text-decoration:underline}
 .oneway-note{margin:6px 0 0;font-size:11.5px;color:#5b7290;line-height:1.45}
 #matrixTable{border-collapse:separate;border-spacing:0;width:100%;min-width:1540px;font-size:12.5px}
@@ -1483,11 +1483,11 @@ footer .foot-lead{margin:4px 0 0;font-size:11.5px;color:#64748b}
 .cmp-expand-top{display:block;margin:0 0 8px auto}
 .cmp-expand-top[hidden]{display:none}
 
-.mx-expand-top-row{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin:8px 0}
-.cmp-expand-top{margin:0 !important;align-self:flex-end !important}
+.mx-expand-top-row{display:flex;justify-content:center;align-items:center;gap:10px;margin:8px 0}
+.cmp-expand-top{margin:0 !important;align-self:center !important}
 .ns-synergy-foot{display:flex;flex-direction:column;align-items:stretch;gap:8px;margin-top:8px}
-.ns-synergy-foot > .mx-expand-btn{align-self:flex-end}
-.ns-more{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin:8px 0 0}
+.ns-synergy-foot > .mx-expand-btn{align-self:center}
+.ns-more{display:flex;justify-content:center;align-items:center;gap:10px;margin:8px 0 0}
 </style>
 <script>
 window.__STANDALONE_HTML__ = true;
@@ -5982,7 +5982,7 @@ function nsRenderDeals(){
   const expLabel = NS_ST.dealsExpanded ? ('상위 '+NS_PAGE_SIZE+'건만 보기 ▲') : ('전체 '+total.toLocaleString()+'건 펼치기 ▼');
   const buildBar = (btnId) => total===0 ? "" : ('<div class="ns-more"><span class="hint">'+shown.length.toLocaleString()+' / '+total.toLocaleString()+'건 표시</span>' +
     (canToggle ? ('<button type="button" class="mx-expand-btn" id="'+btnId+'" aria-expanded="'+(NS_ST.dealsExpanded?'true':'false')+'">'+expLabel+'</button>') : '') + '</div>');
-  if($("nsMoreWrapTop")) $("nsMoreWrapTop").innerHTML = canToggle ? ('<div style="display:flex;justify-content:flex-end;margin:6px 0">'+buildBar("nsDealsExpandBtnTop")+'</div>') : "";
+  if($("nsMoreWrapTop")) $("nsMoreWrapTop").innerHTML = canToggle ? ('<div style="display:flex;justify-content:center;margin:6px 0">'+buildBar("nsDealsExpandBtnTop")+'</div>') : "";
   $("nsMoreWrap").innerHTML = buildBar("nsDealsExpandBtn");
 }
 function openNsModal(id){
