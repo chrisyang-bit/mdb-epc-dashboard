@@ -1613,7 +1613,7 @@ window.__EMBEDDED_NONSOVEREIGN_GZ__ = "H4sIAAAAAAACA+y9e1NbV5o3+lVWud60t8qS0NaFm
   <section class="card filter-card">
     <div class="ns-toggle-row" id="nsToggleRow">
       <button type="button" class="ns-toggle-chip" id="btnNsToggle" aria-pressed="false" title="켜면 비주권(Non-sovereign)·정책금융의 향후 발주 유망(Pre-FID·Board Approved) 단일 국가 자산을 중복 제거해 공공발주와 함께 표시합니다. 기본 OFF — 공공발주(주권)만 표시.">+ 비주권 향후 발주 포함 OFF</button>
-      <span id="nsToggleInfo" class="ns-toggle-info">기본 OFF · 공공발주(주권)만 표시</span>
+      <span id="nsToggleInfo" class="ns-toggle-info">공공발주(주권)만 표시</span>
     </div>
     <div class="filter-grid">
       <label>재원
@@ -1718,6 +1718,7 @@ window.__EMBEDDED_NONSOVEREIGN_GZ__ = "H4sIAAAAAAACA+y9e1NbV5o3+lVWud60t8qS0NaFm
       <div class="list-tools">
         <span id="diffSummary" class="hint"></span>
         <button id="btnSelectAll" class="btn-ghost btn-sm" type="button">현재 결과 전체 선택</button>
+        <button id="btnListCsv" class="btn-ghost btn-sm" type="button" title="현재 필터가 적용된 발주 목록 전체를 CSV(엑셀 한글 호환)로 저장">📥 발주 목록 CSV</button>
       </div>
     </div>
     <div id="listExpandWrapTop"></div>
@@ -1865,6 +1866,7 @@ window.__EMBEDDED_NONSOVEREIGN_GZ__ = "H4sIAAAAAAACA+y9e1NbV5o3+lVWud60t8qS0NaFm
           <button type="button" id="cmpClearSel" class="btn-ghost btn-sm" hidden>선택 해제 ✕</button>
         </div>
       </div>
+      <div id="cmpMoreWrapTop"></div>
       <div class="table-wrap cmp-table-wrap">
         <table id="cmpAwardsTable"></table>
       </div>
@@ -2723,7 +2725,7 @@ function nsUpdateToggleUI(){
   btn.textContent = ST.nonSov ? "+ 비주권 향후 발주 포함 ON" : "+ 비주권 향후 발주 포함 OFF";
   if(!info) return;
   const sovN=(DATA.records||[]).length;
-  if(!ST.nonSov){ info.innerHTML="기본 OFF · 공공발주(주권) <b>"+sovN+"건</b>만 표시"; return; }
+  if(!ST.nonSov){ info.innerHTML="공공발주(주권) <b>"+sovN+"건</b>만 표시"; return; }
   if(!NS_DATA){ info.textContent="비주권 데이터 불러오는 중…"; return; }
   const st=NS_T1_STATS; const nsN=nsTab1Records().length;
   if(st){
@@ -3266,9 +3268,9 @@ function renderMatrix(){
   // v3.5: 펼치기 버튼(상단·하단 동일 동작)
   let btnShow=false, btnLabel="";
   if(activeSrc){
-    if(!holdFallback && nHold!==nAll){ btnShow=true; btnLabel = _mxSrcAll ? ('보유 '+nHold+'개국만 보기 ▲') : ('전체 '+nAll+'개국 보기 ▼'); }
+    if(!holdFallback && nHold!==nAll){ btnShow=true; btnLabel = _mxSrcAll ? '접기 ▲' : ('더보기 ('+Math.max(0,nAll-nHold)+'개국) ▼'); }
   }else if(nAll>MX_TOP_N){
-    btnShow=true; btnLabel = _mxAll ? ('상위 '+MX_TOP_N+'개국만 보기 ▲') : ('전체 '+nAll+'개국 펼치기 ▼');
+    btnShow=true; btnLabel = _mxAll ? '접기 ▲' : ('더보기 ('+Math.max(0,nAll-MX_TOP_N)+'개국) ▼');
   }
   ["matrixExpandBtn","matrixExpandBtnBottom"].forEach((id)=>{
     const b=$(id); if(!b) return;
@@ -3438,7 +3440,7 @@ function renderList(){
     '</div>';
   }).join("") || emptyStateHTML();
   const canListToggle = list.length > LIST_TOP_N;
-  const listBtnLbl = _listExpanded ? ('상위 '+LIST_TOP_N+'건만 보기 ▲') : ('전체 '+list.length.toLocaleString()+'건 펼치기 ▼');
+  const listBtnLbl = _listExpanded ? '접기 ▲' : ('더보기 ('+Math.max(0,list.length-LIST_TOP_N).toLocaleString()+'건) ▼');
   const mkListBar = (id) => canListToggle ? ('<div class="mx-expand-top-row"><button type="button" class="mx-expand-btn" id="'+id+'" aria-expanded="'+(_listExpanded?'true':'false')+'">'+listBtnLbl+'</button></div>') : '';
   if($("listExpandWrapTop")) $("listExpandWrapTop").innerHTML = mkListBar("listExpandBtnTop");
   if($("listExpandWrapBottom")) $("listExpandWrapBottom").innerHTML = mkListBar("listExpandBtnBottom");
@@ -5233,7 +5235,7 @@ function cmpRenderMatrix(){
     const btn=$(id); if(!btn) return;
     const show=rows.length>CMP_TOP_N;
     btn.hidden=!show;
-    if(show) btn.textContent = expanded ? ("상위 "+CMP_TOP_N+"개 업체만 보기 ▲") : ("전체 "+rows.length+"개 업체 펼치기 ▼");
+    if(show) btn.textContent = expanded ? "접기 ▲" : ("더보기 ("+Math.max(0,rows.length-CMP_TOP_N).toLocaleString()+"개 업체) ▼");
     btn.setAttribute("aria-expanded", expanded?"true":"false");
   });
   const topLink=$("cmpTopLink"); if(topLink) topLink.hidden = !(visible.length>8);
@@ -5359,12 +5361,14 @@ function cmpRenderAwards(){
   const more=$("cmpMoreWrap");
   const rem=total-shown.length;
   const hasMore = rem>0, canCollapse = CMP_ST.page>1;
-  more.innerHTML = (total===0 || (!hasMore && !canCollapse)) ? "" : (
-    '<div class="cmp-more" style="display:flex;justify-content:center;align-items:center;gap:10px;margin:10px 0 0;flex-wrap:wrap">' +
-    (hasMore ? '<button type="button" class="mx-expand-btn" id="cmpMoreBtn">더 보기 (+'+Math.min(rem,100)+'건) ▼</button>' : '') +
-    (canCollapse ? '<button type="button" class="mx-expand-btn" id="cmpCollapseBtn">처음 '+CMP_PAGE_SIZE+'건으로 접기 ▲</button>' : '') +
+  const mkCmpBar = (mId, cId) => (total===0 || (!hasMore && !canCollapse)) ? "" : (
+    '<div class="cmp-more" style="display:flex;justify-content:center;align-items:center;gap:10px;margin:8px 0;flex-wrap:wrap">' +
+    (hasMore ? '<button type="button" class="mx-expand-btn" id="'+mId+'">더보기 ('+Math.min(rem,100)+'건) ▼</button>' : '') +
+    (canCollapse ? '<button type="button" class="mx-expand-btn" id="'+cId+'">접기 ▲</button>' : '') +
     '</div>'
   );
+  if($("cmpMoreWrapTop")) $("cmpMoreWrapTop").innerHTML = mkCmpBar("cmpMoreBtnTop","cmpCollapseBtnTop");
+  more.innerHTML = mkCmpBar("cmpMoreBtn","cmpCollapseBtn");
 }
 function cmpAwardItemHTML(a){
   return '<div class="cmp-award-item"><div class="top">'+srcBadge(a.m)+'<span>'+esc(a.y||"미상")+'</span><span>'+esc(a.c)+'</span><span>'+esc(a.r)+'</span><span>'+esc(a.s)+'</span>'+(a.fw?'<span class="cm-fw-tag" title="다년·프레임워크 총액 — 단건 계약과 직접 비교 주의">⚠ 프레임워크 총액</span>':'')+(a.u!=null?'<b style="margin-left:auto;color:#0f2140">'+cmpFmtUsd(a.u)+'</b>':'')+'</div>'+
@@ -5504,8 +5508,8 @@ function wireCompetitorEvents(){
     if(e.target.closest("#chipGs")){ if(!CMP_DATA) return; const gs=cmpGsId(); if(CMP_ST.selCo===gs && !CMP_ST.selCol){ CMP_ST.selCo=null; CMP_ST.selCol=null; } else { CMP_ST.selCo=gs; CMP_ST.selCol=null; } CMP_ST.page=1; renderCompetitors(); return; }
     if(e.target.closest("#cmpReset")){ cmpResetFilters(); return; }
     if(e.target.closest("#cmpClearSel")){ CMP_ST.selCo=null; CMP_ST.selCol=null; CMP_ST.page=1; if(CMP_DATA) renderCompetitors(); return; }
-    if(e.target.closest("#cmpMoreBtn")){ CMP_ST.page+=2; if(CMP_DATA) cmpRenderAwards(); return; }
-    if(e.target.closest("#cmpCollapseBtn")){ CMP_ST.page=1; if(CMP_DATA) cmpRenderAwards(); return; }
+    if(e.target.closest("#cmpMoreBtn") || e.target.closest("#cmpMoreBtnTop")){ CMP_ST.page+=2; if(CMP_DATA) cmpRenderAwards(); return; }
+    if(e.target.closest("#cmpCollapseBtn") || e.target.closest("#cmpCollapseBtnTop")){ CMP_ST.page=1; if(CMP_DATA) cmpRenderAwards(); return; }
     if(e.target.closest("#cmpExpandBtn") || e.target.closest("#cmpExpandBtnTop")){ CMP_ST.expanded=!CMP_ST.expanded; if(CMP_DATA) cmpRenderMatrix(); return; }
     const inf=e.target.closest("[data-cm-info]");
     if(inf){ openCmpProfile(inf.getAttribute("data-cm-info")); return; }
@@ -5886,7 +5890,7 @@ function nsRenderSynergy(){
     const btn = $(id); if(!btn) return;
     const show = rows.length > NS_TOP_N;
     btn.hidden = !show;
-    if(show) btn.textContent = expanded ? ("상위 "+NS_TOP_N+"개국만 보기 ▲") : ("전체 "+rows.length+"개국 펼치기 ▼");
+    if(show) btn.textContent = expanded ? "접기 ▲" : ("더보기 ("+Math.max(0,rows.length-NS_TOP_N).toLocaleString()+"개국) ▼");
     btn.setAttribute("aria-expanded", expanded?"true":"false");
   });
   const g = $("nsSynergyGuide");
@@ -6004,7 +6008,7 @@ function nsRenderDeals(){
   }).join("");
   $("nsDealsTable").innerHTML = head + '<tbody>' + (rows || '<tr><td colspan="13"><div class="ns-empty">조건에 맞는 비주권 딜이 없습니다.<br>필터를 바꾸거나 ‘초기화’를 눌러 보세요.</div></td></tr>') + '</tbody>';
   const canToggle = total > NS_PAGE_SIZE;
-  const expLabel = NS_ST.dealsExpanded ? ('상위 '+NS_PAGE_SIZE+'건만 보기 ▲') : ('전체 '+total.toLocaleString()+'건 펼치기 ▼');
+  const expLabel = NS_ST.dealsExpanded ? '접기 ▲' : ('더보기 ('+Math.max(0,total-NS_PAGE_SIZE).toLocaleString()+'건) ▼');
   const buildBar = (btnId) => (total===0 || !canToggle) ? "" : ('<div class="ns-more"><button type="button" class="mx-expand-btn" id="'+btnId+'" aria-expanded="'+(NS_ST.dealsExpanded?'true':'false')+'">'+expLabel+'</button></div>');
   if($("nsMoreWrapTop")) $("nsMoreWrapTop").innerHTML = canToggle ? ('<div style="display:flex;justify-content:center;margin:6px 0">'+buildBar("nsDealsExpandBtnTop")+'</div>') : "";
   $("nsMoreWrap").innerHTML = buildBar("nsDealsExpandBtn");
@@ -6165,6 +6169,21 @@ document.addEventListener("click", (e)=>{
     _listExpanded = !_listExpanded;
     renderList();
   }
+});
+
+document.addEventListener("click", (e)=>{
+  if(!e.target.closest("#btnListCsv")) return;
+  const rows = (typeof VIEW!=="undefined" && VIEW.length) ? VIEW : sortRecords(filtered());
+  const escCsv = (v)=>{ const str=String(v==null?"":v).replace(/\r?\n/g," "); return /[",]/.test(str)?('"'+str.replace(/"/g,'""')+'"'):str; };
+  const header = ["구분","재원","권역","국가","대분류","세부분야","계약유형","제목","발주처","설계 수행사","금액(원문)","USD 추정치","마감일","진행 단계","사업 상태","공시일","원문 URL"];
+  const lines = [header.map(escCsv).join(",")];
+  for(const r of rows){
+    lines.push([r.__ns?"비주권":"공공", r.source, r.region, r.country, r.sector_group, r.sector_sub, r.contract_type, r.title, r.buyer, r.design_firm||"", r.amount_display, r.amount_usd||"", r.deadline_date||"", r.stage, r.project_status||"", r.published_date||"", r.url||""].map(escCsv).join(","));
+  }
+  const dt=new Date(); const ymd=dt.getFullYear()+String(dt.getMonth()+1).padStart(2,"0")+String(dt.getDate()).padStart(2,"0");
+  const fn="MDB_EPC_발주목록_"+ymd+".csv";
+  downloadCsvFile(fn, lines);
+  if(typeof toast==="function") toast("📥 "+fn+" 저장 — "+rows.length.toLocaleString()+"건");
 });
 </script>
 </body>
