@@ -1,20 +1,20 @@
 {
- "checked_at_kst": "2026-12-24 17:08:32",
- "total_records": 295,
- "unique_urls_checked": 272,
- "urls_requested_this_run": 272,
+ "checked_at_kst": "2026-12-25 07:02:26",
+ "total_records": 294,
+ "unique_urls_checked": 271,
+ "urls_requested_this_run": 271,
  "by_status": {
-  "ok": 197,
-  "blocked": 70,
-  "broken": 4,
-  "timeout": 18,
+  "ok": 178,
+  "blocked": 71,
+  "broken": 6,
+  "timeout": 33,
   "unreachable": 4,
   "missing": 2
  },
  "by_source": {
   "EU (TED)": {
-   "total": 71,
-   "ok": 71,
+   "total": 69,
+   "ok": 69,
    "blocked": 0,
    "broken": 0,
    "timeout": 0,
@@ -22,9 +22,9 @@
    "missing": 0
   },
   "ADB": {
-   "total": 47,
+   "total": 48,
    "ok": 0,
-   "blocked": 47,
+   "blocked": 48,
    "broken": 0,
    "timeout": 0,
    "unreachable": 0,
@@ -41,10 +41,10 @@
   },
   "EDCF": {
    "total": 26,
-   "ok": 25,
+   "ok": 10,
    "blocked": 1,
    "broken": 0,
-   "timeout": 0,
+   "timeout": 15,
    "unreachable": 0,
    "missing": 0
   },
@@ -131,14 +131,14 @@
   },
   "기타 MDB": {
    "total": 24,
-   "ok": 16,
+   "ok": 14,
    "blocked": 0,
-   "broken": 4,
+   "broken": 6,
    "timeout": 0,
    "unreachable": 3,
    "missing": 1
   }
  },
- "timeout_s": 12.0,
+ "timeout_s": 8.0,
  "note": "실제 HTTP 요청 결과(리다이렉트 추적, GET, 본문 미수신). blocked는 자동 확인만 차단된 경우로 브라우저에서는 열릴 수 있음."
 }
