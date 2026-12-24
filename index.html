@@ -5884,7 +5884,7 @@ function nsRenderSynergy(){
     return;
   }
   const maxCell = Math.max(1, ...rows.flatMap(r=>NS_SYN_CATS.map(c=>r[c.k]||0)));
-  let head = '<thead><tr><th>국가</th><th>권역</th>' + NS_SYN_CATS.map(c=>'<th>'+esc(c.label)+'</th>').join("") + '<th>활성 Category 개수</th></tr></thead>';
+  let head = '<thead><tr><th>국가</th><th>권역</th>' + NS_SYN_CATS.map(c=>'<th>'+esc(c.label)+'</th>').join("") + '</tr></thead>';
   let body = "<tbody>";
   visible.forEach(r=>{
     const active = (NS_ST.country===r.c);
@@ -5903,7 +5903,6 @@ function nsRenderSynergy(){
       const tip = c.label + " — 공공(탭1) " + (r._t1[c.k]||0) + " · 비주권 " + (r._ns[c.k]||0);
       body += '<td><button type="button" class="ns-syn-num'+(v?"":" zero")+'" style="background:'+bg+';color:'+color+'" data-ns-syn-country="'+esc(r.c)+'" title="'+esc(tip)+'">'+(v||0)+'</button></td>';
     });
-    body += '<td><button type="button" class="ns-syn-act lv'+Math.min(3, r.active)+'" data-ns-syn-country="'+esc(r.c)+'" title="활성 고리 '+r.active+'개 · 합계 '+r.total+'건">'+r.active+'</button></td>';
     body += '</tr>';
   });
   body += "</tbody>";
