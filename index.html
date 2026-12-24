@@ -1929,6 +1929,7 @@ window.__EMBEDDED_NONSOVEREIGN_GZ__ = "H4sIAAAAAAACA+y9e1NbV5o3+lVWud60t8qS0NaFm
           <span class="hint">↔ 가로 스크롤 · 행을 누르면 상세 모달</span>
           <span id="nsSelBadge" class="hint"></span>
           <button type="button" id="nsClearSel" class="btn-ghost btn-sm" hidden>선택 해제 ✕</button>
+          <button type="button" id="nsCsvBtn" class="btn-ghost btn-sm" title="현재 필터가 적용된 비주권 딜 전체를 CSV(엑셀 한글 호환)로 저장">📥 비주권 딜 CSV</button>
         </div>
       </div>
       <div id="nsCountryNote" class="ns-country-note" hidden></div>
@@ -5555,6 +5556,28 @@ function exportCmpMatrixCsv(){
   if(typeof showToast==="function") showToast("📥 "+fn+" 저장 — "+m.rows.length+"개 업체 × "+m.cols.length+"열", 3400);
   return {filename:fn, rows:m.rows.length, cols:m.cols.length};
 }
+function exportNsDealsCsv(){
+  if(!NS_DATA) return;
+  const rows = nsResult().slice().sort(nsDealSort);
+  const escCsv = (v) => {
+    const str = String(v==null?"":v).replace(/\r?\n/g, " ");
+    return /[",]/.test(str) ? ('"' + str.replace(/"/g, '""') + '"') : str;
+  };
+  const header = ["ID","트랙","기술","창구","권역","국가","프로젝트명","스폰서","단계","일자","DFI 금융액","총사업비","규모·용량","오프테이커","그린파워·냉각","EPC 진입 타이밍","한국·ECA","밸류체인 태그","원문 URL"];
+  const lines = [header.map(escCsv).join(",")];
+  for(const d of rows){
+    lines.push([
+      d.id, d.track, d.tech, d.window, d.region, d.country, d.name, d.sponsor,
+      d.stage, d.date, d.dfi, d.total, d.capacity, d.offtaker, d.green_power,
+      d.epc, d.korean, (d.vc_tags||[]).join(" | "), d.url
+    ].map(escCsv).join(","));
+  }
+  const dt = new Date();
+  const ymd = dt.getFullYear()+String(dt.getMonth()+1).padStart(2,"0")+String(dt.getDate()).padStart(2,"0");
+  const fn = "MDB_비주권_밸류체인_딜_" + ymd + ".csv";
+  downloadCsvFile(fn, lines);
+  if(typeof toast==="function") toast("📥 " + fn + " 저장 — " + rows.length.toLocaleString() + "건 × " + header.length + "열");
+}
 function exportCmpAwardsCsv(){
   if(!CMP_DATA) return;
   const res = cmpResult().slice().sort(cmpAwardSort);
@@ -6070,6 +6093,7 @@ function wireNonsovereignEvents(){
     if(e.target.closest("#nsChipKr")){ NS_ST.kr = !NS_ST.kr; NS_ST.page = 1; if(NS_DATA) renderNonsovereign(); return; }
     if(e.target.closest("#nsReset")){ nsResetFilters(); return; }
     if(e.target.closest("#nsClearSel")){ NS_ST.country = null; NS_ST.page = 1; if(NS_DATA) renderNonsovereign(); return; }
+    if(e.target.closest("#nsCsvBtn")){ exportNsDealsCsv(); return; }
     if(e.target.closest("#nsDealsExpandBtn") || e.target.closest("#nsDealsExpandBtnTop")){ NS_ST.dealsExpanded = !NS_ST.dealsExpanded; NS_ST.page = 1; if(NS_DATA) nsRenderDeals(); return; }
     if(e.target.closest("#nsSynergyExpandBtn") || e.target.closest("#nsSynergyExpandBtnTop")){ NS_ST.synExpanded = !NS_ST.synExpanded; if(NS_DATA) nsRenderSynergy(); return; }
     if(e.target.closest("a")) return;
