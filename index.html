@@ -1612,7 +1612,7 @@ window.__EMBEDDED_NONSOVEREIGN_GZ__ = "H4sIAAAAAAACA+y9e1NbV5o3+lVWud60t8qS0NaFm
 
   <section class="card filter-card">
     <div class="ns-toggle-row" id="nsToggleRow">
-      <button type="button" class="ns-toggle-chip" id="btnNsToggle" aria-pressed="false" title="켜면 비주권(Non-sovereign)·정책금융의 향후 발주 유망(Pre-FID·Board Approved) 단일 국가 자산을 중복 제거해 공공발주와 함께 표시합니다. 기본 OFF — 공공발주(주권)만 표시.">+ 비주권 향후 발주 포함</button>
+      <button type="button" class="ns-toggle-chip" id="btnNsToggle" aria-pressed="false" title="켜면 비주권(Non-sovereign)·정책금융의 향후 발주 유망(Pre-FID·Board Approved) 단일 국가 자산을 중복 제거해 공공발주와 함께 표시합니다. 기본 OFF — 공공발주(주권)만 표시.">+ 비주권 향후 발주 포함 OFF</button>
       <span id="nsToggleInfo" class="ns-toggle-info">기본 OFF · 공공발주(주권)만 표시</span>
     </div>
     <div class="filter-grid">
@@ -2722,6 +2722,7 @@ function nsUpdateToggleUI(){
   if(!btn) return;
   btn.classList.toggle("active", !!ST.nonSov);
   btn.setAttribute("aria-pressed", ST.nonSov ? "true" : "false");
+  btn.textContent = ST.nonSov ? "+ 비주권 향후 발주 포함 ON" : "+ 비주권 향후 발주 포함 OFF";
   if(!info) return;
   const sovN=(DATA.records||[]).length;
   if(!ST.nonSov){ info.innerHTML="기본 OFF · 공공발주(주권) <b>"+sovN+"건</b>만 표시"; return; }
