@@ -5830,7 +5830,17 @@ function nsRenderSynergy(){
     g.innerHTML = "<b>"+esc(visTxt)+"</b> · 동시 진행(활성 고리 ≥2) <b>"+multi+"개국</b> · ≥3고리 <b>"+strong+"개국</b> · 공공발주(탭1 "+t1n+"건) + 현재 필터의 비주권 딜 <b>"+deals.length.toLocaleString()+"건</b> 기준 · 국가 행을 누르면 아래 딜 목록이 필터됩니다";
   }
   const lng = $("nsLngNote");
-  if(lng){ lng.hidden=false; lng.textContent = "ℹ️ " + ((NS_DATA.meta||{}).lng_cold_note || "LNG 냉열↔DC 직결 DFI 금융 딜은 현재 0건(비DFI 민간·MOU·연구 사례만 존재: KOGAS+KT 인천 · SK가스 울산 · STT GDC+PTT 태국 · Keppel+NUS+SLNG / Keppel+Toll+Vopak 싱가포르)."); }
+  if(lng){
+    lng.hidden=false;
+    lng.innerHTML =
+      '<div><b>ℹ️ LNG 냉열(Cold Energy)↔DC 직결 DFI 금융 딜: 현재 0건</b> (아래는 모두 <b>비DFI 민간·MOU·연구</b> 사례)</div>' +
+      '<ul style="margin:6px 0 0 18px;padding:0;line-height:1.6;font-size:12.5px;color:#334155">' +
+      '<li><b>한국 인천</b> — KOGAS + KT: 인천 LNG 인수기지 기화 냉열을 데이터센터 냉방에 연계하는 민간 MOU·검토 사례</li>' +
+      '<li><b>한국 울산</b> — SK가스: 울산 LNG 터미널 냉열 활용 AI·데이터센터 연계 검토 사례</li>' +
+      '<li><b>태국</b> — STT GDC + PTT: 태국 LNG 터미널 냉열 기반 친환경 데이터센터 냉각 협력 검토 사례</li>' +
+      '<li><b>싱가포르</b> — Keppel + NUS + SLNG / Keppel + Toll + Vopak: LNG 재기화 냉열 활용·극저온 냉각 공동 연구·실증 협력 사례</li>' +
+      '</ul>';
+  }
   if(!rows.length){
     tbl.innerHTML = '<tbody><tr><td style="padding:14px" class="hint">조건에 맞는 국가가 없습니다. 필터를 바꾸거나 ‘초기화’를 눌러 보세요.</td></tr></tbody>';
     return;
