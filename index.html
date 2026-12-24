@@ -5980,7 +5980,7 @@ function nsRenderDeals(){
   }else{
     selBadge.textContent = ""; clearBtn.hidden = true;
   }
-  const head = '<thead><tr><th>트랙</th><th>창구</th><th>권역 / 국가</th><th>프로젝트명</th><th>스폰서</th><th>단계</th><th>일자</th><th>DFI 금융액</th><th>총사업비</th><th>규모/용량</th><th>오프테이커</th><th>밸류체인 / 한국각도</th><th>원문</th></tr></thead>';
+  const head = '<thead><tr><th>트랙</th><th>창구</th><th>권역 / 국가</th><th>프로젝트명</th><th>스폰서</th><th>단계</th><th>일자</th><th>DFI 금융액</th><th>총사업비</th><th>규모/용량</th><th>오프테이커</th><th>밸류체인 등 비고</th><th>원문</th></tr></thead>';
   const rows = shown.map(d=>{
     const tc = NS_TRACK_COLOR[d.track]||"#475569", sc = NS_STAGE_COLOR[d.stage]||"#475569";
     const dateFirst = String(d.date||"").split(" / ")[0] || "—";
