@@ -5357,7 +5357,7 @@ function cmpRenderAwards(){
       '<td class="cm-proj">'+esc(a.p)+'</td>'+
       '<td><span class="badge sub" style="border-left:4px solid '+sectorColor(a.s)+'">'+esc(a.s)+'</span></td>'+
       amt+
-      '<td class="cm-url">'+(a.url?'<a href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer">원문 ↗</a>':'<span class="muted">—</span>')+'</td>'+
+      '<td class="cm-url">'+(a.url?'<a class="url-link-ok" href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">🔗 원문 보기 ↗</a>':'<span class="muted">—</span>')+'</td>'+
     '</tr>';
   }).join("");
   $("cmpAwardsTable").innerHTML = head+'<tbody>'+(rows || '<tr><td colspan="9"><div class="cmp-empty">조건에 맞는 검증 낙찰 사례가 없습니다.<br>필터를 바꾸거나 ‘선택 해제’를 눌러 보세요.</div></td></tr>')+'</tbody>';
@@ -6008,7 +6008,7 @@ function nsRenderDeals(){
       '<td><div class="ns-amt ns-clamp2" title="'+esc(d.capacity||"")+'">'+esc(d.capacity||"—")+'</div></td>' +
       '<td><div class="ns-amt ns-clamp2" title="'+esc(d.offtaker||"")+'">'+esc(d.offtaker||"—")+'</div></td>' +
       '<td>'+vc+'</td>' +
-      '<td class="ns-url">'+(d.url ? '<a href="'+esc(d.url)+'" target="_blank" rel="noopener noreferrer" title="'+esc(d.url)+'">원문 ↗</a>' : '<span class="muted">—</span>')+'</td>' +
+      '<td class="ns-url">'+(d.url ? '<a class="url-link-ok" href="'+esc(d.url)+'" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" title="'+esc(d.url)+'">🔗 원문 보기 ↗</a>' : '<span class="muted">—</span>')+'</td>' +
     '</tr>';
   }).join("");
   $("nsDealsTable").innerHTML = head + '<tbody>' + (rows || '<tr><td colspan="13"><div class="ns-empty">조건에 맞는 비주권 딜이 없습니다.<br>필터를 바꾸거나 ‘초기화’를 눌러 보세요.</div></td></tr>') + '</tbody>';
