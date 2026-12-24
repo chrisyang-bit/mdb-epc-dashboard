@@ -5825,7 +5825,7 @@ function nsRenderKpis(){
     {l:"고유 자산 수", v:assets.size.toLocaleString(), s:"동일 자산(창구별 다행)은 1건으로 집계"},
     {l:"Pre-FID / 초기단계", v:preFid.toLocaleString(), s:"Concept/TA · FS/FEED · Disclosure/Review"},
     {l:"창구 수", v:wins.size, s:"DFI·정책금융·정부창구 (현재 조건)"},
-    {l:"밸류체인 동시진행 국가 수", v:multi, s:"활성 고리 ≥2 (공공발주+비주권 딜)"}
+    {l:"밸류체인 동시진행 국가 수", v:multi, s:"활성 Category ≥2 (공공발주+비주권 딜)"}
   ];
   $("nsKpis").innerHTML = cards.map(c=>'<div class="ns-kpi"><div class="ck-label">'+esc(c.l)+'</div><div class="ck-val">'+esc(String(c.v))+'</div><div class="ck-sub">'+esc(c.s)+'</div></div>').join("");
 }
@@ -5851,7 +5851,7 @@ function nsRenderSynergy(){
   if(g){
     const visTxt = expanded ? ("전체 "+rows.length+"개국 표시") : ("상위 "+Math.min(NS_TOP_N, visible.length)+"개국 표시 / 전체 "+rows.length+"개국");
     const t1n = (typeof DATA!=="undefined" && DATA && DATA.records) ? DATA.records.length : 0;
-    g.innerHTML = "<b>"+esc(visTxt)+"</b> · 동시 진행(활성 고리 ≥2) <b>"+multi+"개국</b> · ≥3고리 <b>"+strong+"개국</b> · 공공발주(탭1 "+t1n+"건) + 현재 필터의 비주권 딜 <b>"+deals.length.toLocaleString()+"건</b> 기준 · 국가 행을 누르면 아래 딜 목록이 필터됩니다";
+    g.innerHTML = "<b>"+esc(visTxt)+"</b> · 동시 진행(활성 Category ≥2) <b>"+multi+"개국</b> · ≥3개 Category <b>"+strong+"개국</b> · 공공발주(탭1 "+t1n+"건) + 현재 필터의 비주권 딜 <b>"+deals.length.toLocaleString()+"건</b> 기준 · 국가 행을 누르면 아래 딜 목록이 필터됩니다";
   }
   const lng = $("nsLngNote");
   if(lng){
@@ -5870,7 +5870,7 @@ function nsRenderSynergy(){
     return;
   }
   const maxCell = Math.max(1, ...rows.flatMap(r=>NS_SYN_CATS.map(c=>r[c.k]||0)));
-  let head = '<thead><tr><th>국가</th><th>권역</th>' + NS_SYN_CATS.map(c=>'<th>'+esc(c.label)+'</th>').join("") + '<th>활성 고리 수</th></tr></thead>';
+  let head = '<thead><tr><th>국가</th><th>권역</th>' + NS_SYN_CATS.map(c=>'<th>'+esc(c.label)+'</th>').join("") + '<th>활성 Category 개수</th></tr></thead>';
   let body = "<tbody>";
   visible.forEach(r=>{
     const active = (NS_ST.country===r.c);
