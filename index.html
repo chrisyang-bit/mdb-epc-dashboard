@@ -1932,6 +1932,7 @@ window.__EMBEDDED_NONSOVEREIGN_GZ__ = "H4sIAAAAAAACA+y9e1NbV5o3+lVWud60t8qS0NaFm
         </div>
       </div>
       <div id="nsCountryNote" class="ns-country-note" hidden></div>
+      <div id="nsMoreWrapTop"></div>
       <div class="table-wrap ns-table-wrap">
         <table id="nsDealsTable"></table>
       </div>
@@ -5585,7 +5586,7 @@ const NS_VC_SHORT = {"재생에너지·PPA↔DC":"재생·PPA↔DC","BESS↔DC":
 const NS_TOP_N = 12;
 const NS_PAGE_SIZE = 30;
 const REMOTE_NONSOVEREIGN_URL = "https://chrisyang-bit.github.io/mdb-epc-dashboard/nonsovereign.json";
-const NS_ST = {track:"전체",region:"전체",window:"전체",stage:"전체",vc:"전체",kw:"",preFid:false,kr:false,country:null,page:1,synExpanded:false};
+const NS_ST = {track:"전체",region:"전체",window:"전체",stage:"전체",vc:"전체",kw:"",preFid:false,kr:false,country:null,page:1,synExpanded:false,dealsExpanded:false};
 let NS_DATA = null;          // {meta, deals, byId}
 let NS_BY_ID = {};
 let NS_STATUS = "idle";      // idle | loading | ready | error
@@ -5897,7 +5898,7 @@ function nsRenderDeals(){
   if(sig!==NS_LAST_SIG){ NS_LAST_SIG = sig; NS_ST.page = 1; }
   const res = nsResult().slice().sort(nsDealSort);
   const total = res.length;
-  const shown = res.slice(0, NS_ST.page * NS_PAGE_SIZE);
+  const shown = NS_ST.dealsExpanded ? res : res.slice(0, NS_ST.page * NS_PAGE_SIZE);
   $("nsResultCount").textContent = "("+total.toLocaleString()+"건)";
   const selBadge = $("nsSelBadge"), clearBtn = $("nsClearSel");
   if(NS_ST.country){
@@ -5935,10 +5936,12 @@ function nsRenderDeals(){
     '</tr>';
   }).join("");
   $("nsDealsTable").innerHTML = head + '<tbody>' + (rows || '<tr><td colspan="13"><div class="ns-empty">조건에 맞는 비주권 딜이 없습니다.<br>필터를 바꾸거나 ‘초기화’를 눌러 보세요.</div></td></tr>') + '</tbody>';
-  const more = $("nsMoreWrap");
-  const rem = total - shown.length;
-  more.innerHTML = total===0 ? "" : ('<div class="ns-more"><span class="hint">'+shown.length.toLocaleString()+' / '+total.toLocaleString()+'건 표시</span>' +
-    (rem>0 ? '<button type="button" class="btn-ghost" id="nsMoreBtn">더 보기 (+'+Math.min(rem, NS_PAGE_SIZE)+'건) ▼</button>' : '<span class="hint">전체 표시 완료</span>') + '</div>');
+  const canToggle = total > NS_PAGE_SIZE;
+  const expLabel = NS_ST.dealsExpanded ? ('상위 '+NS_PAGE_SIZE+'건만 보기 ▲') : ('전체 '+total.toLocaleString()+'건 펼치기 ▼');
+  const buildBar = (btnId) => total===0 ? "" : ('<div class="ns-more"><span class="hint">'+shown.length.toLocaleString()+' / '+total.toLocaleString()+'건 표시</span>' +
+    (canToggle ? ('<button type="button" class="mx-expand-btn" id="'+btnId+'" aria-expanded="'+(NS_ST.dealsExpanded?'true':'false')+'">'+expLabel+'</button>') : '') + '</div>');
+  if($("nsMoreWrapTop")) $("nsMoreWrapTop").innerHTML = canToggle ? ('<div style="display:flex;justify-content:flex-end;margin:6px 0">'+buildBar("nsDealsExpandBtnTop")+'</div>') : "";
+  $("nsMoreWrap").innerHTML = buildBar("nsDealsExpandBtn");
 }
 function openNsModal(id){
   if(!NS_DATA) return;
@@ -6067,7 +6070,7 @@ function wireNonsovereignEvents(){
     if(e.target.closest("#nsChipKr")){ NS_ST.kr = !NS_ST.kr; NS_ST.page = 1; if(NS_DATA) renderNonsovereign(); return; }
     if(e.target.closest("#nsReset")){ nsResetFilters(); return; }
     if(e.target.closest("#nsClearSel")){ NS_ST.country = null; NS_ST.page = 1; if(NS_DATA) renderNonsovereign(); return; }
-    if(e.target.closest("#nsMoreBtn")){ NS_ST.page++; if(NS_DATA) nsRenderDeals(); return; }
+    if(e.target.closest("#nsDealsExpandBtn") || e.target.closest("#nsDealsExpandBtnTop")){ NS_ST.dealsExpanded = !NS_ST.dealsExpanded; NS_ST.page = 1; if(NS_DATA) nsRenderDeals(); return; }
     if(e.target.closest("#nsSynergyExpandBtn") || e.target.closest("#nsSynergyExpandBtnTop")){ NS_ST.synExpanded = !NS_ST.synExpanded; if(NS_DATA) nsRenderSynergy(); return; }
     if(e.target.closest("a")) return;
     const row = e.target.closest("#nsDealsTable tr.ns-drow");
