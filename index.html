@@ -1709,7 +1709,6 @@ window.__EMBEDDED_NONSOVEREIGN_GZ__ = "H4sIAAAAAAACA+y9e1NbV5o3+lVWud60t8qS0NaFm
     </div>
     <div class="matrix-footer">
       <button type="button" id="matrixExpandBtnBottom" class="mx-expand-btn" aria-expanded="false" hidden>전체 58개국 펼치기 ▼</button>
-      <button type="button" id="matrixTopLink" class="mx-top-link" hidden>▲ 매트릭스 위로</button>
     </div>
   </section>
 
@@ -1854,7 +1853,6 @@ window.__EMBEDDED_NONSOVEREIGN_GZ__ = "H4sIAAAAAAACA+y9e1NbV5o3+lVWud60t8qS0NaFm
       </div>
       <div class="matrix-footer">
         <button type="button" id="cmpExpandBtn" class="mx-expand-btn" aria-expanded="false" hidden>전체 업체 펼치기 ▼</button>
-        <button type="button" id="cmpTopLink" class="mx-top-link" hidden>▲ 매트릭스 위로</button>
       </div>
     </div>
 
@@ -3811,7 +3809,6 @@ function wireEvents(){
   $("matrixSort").addEventListener("change",(e)=>{ ST.matrixSort=e.target.value; renderMatrix(); });
   // v3.5: 매트릭스 펼치기 버튼(상단·하단) · 매트릭스 위로
   ["matrixExpandBtn","matrixExpandBtnBottom"].forEach((id)=>{ const b=$(id); if(b) b.addEventListener("click", matrixToggleExpand); });
-  $("matrixTopLink").addEventListener("click", ()=>{ const sec=$("matrixSection"); if(!sec) return; try{ sec.scrollIntoView({behavior:"smooth",block:"start"}); }catch(e){ sec.scrollIntoView(); } });
 
   let kwTimer=null;
   $("fKeyword").addEventListener("input",(e)=>{ clearTimeout(kwTimer); kwTimer=setTimeout(()=>{ ST.kw=e.target.value; renderAll(); },140); });
@@ -5510,7 +5507,6 @@ function wireCompetitorEvents(){
     if(e.target.closest("#cmpMoreBtn")){ CMP_ST.page+=2; if(CMP_DATA) cmpRenderAwards(); return; }
     if(e.target.closest("#cmpCollapseBtn")){ CMP_ST.page=1; if(CMP_DATA) cmpRenderAwards(); return; }
     if(e.target.closest("#cmpExpandBtn") || e.target.closest("#cmpExpandBtnTop")){ CMP_ST.expanded=!CMP_ST.expanded; if(CMP_DATA) cmpRenderMatrix(); return; }
-    if(e.target.closest("#cmpTopLink")){ const sec=$("cmpMatrixSection"); if(sec && sec.scrollIntoView){ try{ sec.scrollIntoView({behavior:"smooth",block:"start"}); }catch(err){ sec.scrollIntoView(); } } return; }
     const inf=e.target.closest("[data-cm-info]");
     if(inf){ openCmpProfile(inf.getAttribute("data-cm-info")); return; }
     const rawBtn=e.target.closest("[data-cm-raw]");
