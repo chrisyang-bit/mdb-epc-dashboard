@@ -1,13 +1,13 @@
 {
- "checked_at_kst": "2026-12-24 13:46:02",
- "total_records": 294,
- "unique_urls_checked": 271,
- "urls_requested_this_run": 271,
+ "checked_at_kst": "2026-12-24 13:50:57",
+ "total_records": 295,
+ "unique_urls_checked": 272,
+ "urls_requested_this_run": 272,
  "by_status": {
-  "ok": 197,
-  "blocked": 69,
+  "ok": 196,
+  "blocked": 70,
   "broken": 4,
-  "timeout": 18,
+  "timeout": 19,
   "unreachable": 4,
   "missing": 2
  },
@@ -50,10 +50,10 @@
   },
   "World Bank": {
    "total": 28,
-   "ok": 27,
+   "ok": 26,
    "blocked": 0,
    "broken": 0,
-   "timeout": 0,
+   "timeout": 1,
    "unreachable": 1,
    "missing": 0
   },
@@ -121,9 +121,9 @@
    "missing": 0
   },
   "AfDB": {
-   "total": 13,
+   "total": 14,
    "ok": 3,
-   "blocked": 10,
+   "blocked": 11,
    "broken": 0,
    "timeout": 0,
    "unreachable": 0,
