@@ -1699,11 +1699,11 @@ window.__EMBEDDED_NONSOVEREIGN_GZ__ = "H4sIAAAAAAACA+y9e1NbV5o3+lVWud60t8qS0NaFm
           <option value="selected_source">선택 재원순</option>
           <option value="name">국가명순</option>
         </select>
-        <button type="button" id="matrixExpandBtn" class="mx-expand-btn" aria-expanded="false" hidden>전체 58개국 펼치기 ▼</button>
       </div>
     </div>
     <div id="matrixHighlight" class="matrix-hi" role="status" hidden></div>
     <div id="matrixGuide" class="matrix-guide" role="status"></div>
+    <div class="mx-expand-top-row"><button type="button" id="matrixExpandBtn" class="mx-expand-btn" aria-expanded="false" hidden>전체 58개국 펼치기 ▼</button></div>
     <div class="matrix-scroll">
       <table id="matrixTable"></table>
     </div>
@@ -1721,10 +1721,12 @@ window.__EMBEDDED_NONSOVEREIGN_GZ__ = "H4sIAAAAAAACA+y9e1NbV5o3+lVWud60t8qS0NaFm
         <button id="btnSelectAll" class="btn-ghost btn-sm" type="button">현재 결과 전체 선택</button>
       </div>
     </div>
+    <div id="listExpandWrapTop"></div>
     <div id="desktopTableWrap" class="table-wrap">
       <table id="tenderTable"></table>
     </div>
     <div id="mobileCards" class="mobile-cards"></div>
+    <div id="listExpandWrapBottom"></div>
   </section>
   </div><!-- /dashboardView -->
 
@@ -3374,9 +3376,12 @@ function emptyStateHTML(){
     '<div class="hint">회색 (0) 옵션은 현재 다른 조건에서 결과가 없는 조합입니다. 위 버튼으로 조건 하나만 풀어 보세요.</div>'+
   '</div>';
 }
+const LIST_TOP_N=30;
+let _listExpanded=false;
 function renderList(){
   const list=sortRecords(filtered());
   VIEW=list;
+  const dispList=_listExpanded ? list : list.slice(0, LIST_TOP_N);
   $("resultCount").textContent="("+list.length+"건)";
   const ds=$("diffSummary");
   if(ds) ds.innerHTML="<strong>NEW·변경 "+diffCountAll()+"건</strong> · "+esc(diffBasisLabel());
@@ -3384,7 +3389,7 @@ function renderList(){
   const head='<thead><tr>'+
     '<th class="chk-col"><input type="checkbox" id="chkHead" aria-label="현재 결과 전체 선택"></th>'+
     '<th>★</th><th>재원</th><th>국가</th><th>세부분야</th><th>계약방식</th><th>공고명 · 발주처</th><th>설계 수행사</th><th>검토</th><th>금액</th><th>마감</th><th>단계</th><th>프로젝트 상태</th><th>원문</th></tr></thead>';
-  const rows=list.map(r=>{
+  const rows=dispList.map(r=>{
     const fav=isFav(r.id);
     const checked=SELECTED.has(r.id);
     const df=diffBadges(r);
@@ -3411,7 +3416,7 @@ function renderList(){
   if(!list.length) $("tenderTable").innerHTML=head+'<tbody><tr><td colspan="14" style="padding:14px 12px">'+emptyStateHTML()+'</td></tr></tbody>';
 
   // mobile cards
-  $("mobileCards").innerHTML = list.map(r=>{
+  $("mobileCards").innerHTML = dispList.map(r=>{
     const fav=isFav(r.id);
     const checked=SELECTED.has(r.id);
     const rv=getReview(r.id);
@@ -3433,6 +3438,11 @@ function renderList(){
       '<div class="mcard-url">'+urlActionHTML(r)+'</div>'+
     '</div>';
   }).join("") || emptyStateHTML();
+  const canListToggle = list.length > LIST_TOP_N;
+  const listBtnLbl = _listExpanded ? ('상위 '+LIST_TOP_N+'건만 보기 ▲') : ('전체 '+list.length.toLocaleString()+'건 펼치기 ▼');
+  const mkListBar = (id) => canListToggle ? ('<div class="mx-expand-top-row"><button type="button" class="mx-expand-btn" id="'+id+'" aria-expanded="'+(_listExpanded?'true':'false')+'">'+listBtnLbl+'</button></div>') : '';
+  if($("listExpandWrapTop")) $("listExpandWrapTop").innerHTML = mkListBar("listExpandBtnTop");
+  if($("listExpandWrapBottom")) $("listExpandWrapBottom").innerHTML = mkListBar("listExpandBtnBottom");
   syncSelectAll();
 }
 
@@ -6153,6 +6163,12 @@ wireNonsovereignEvents();
 wireVisibilityReload();
 bootFromSource();
 initRemoteSync();
+document.addEventListener("click", (e)=>{
+  if(e.target.closest("#listExpandBtnTop") || e.target.closest("#listExpandBtnBottom")){
+    _listExpanded = !_listExpanded;
+    renderList();
+  }
+});
 </script>
 </body>
 </html>
