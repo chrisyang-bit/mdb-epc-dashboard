@@ -2915,7 +2915,7 @@ function renderHeader(){
   $("lastUpdated").textContent = meta.generated_at_kst ? (meta.generated_at_kst+" KST") : "—";
   // footer statuses
   $("footStatus").innerHTML = (DATA.statuses||[]).map(s=>'<li><b>'+esc(s.source)+'</b> ['+esc(s.status||"—")+'] '+esc(s.count)+'건 — '+esc(s.message||"")+(s.fetched_at_kst?(" · "+esc(s.fetched_at_kst)+" KST"):"")+'</li>').join("");
-  $("footMeta").textContent = meta.fx_note ? meta.fx_note : "";
+  $("footMeta").textContent = ""; $("footMeta").style.display = "none";
 }
 
 /* ======================= 권역 개요 ======================= */
