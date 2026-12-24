@@ -824,9 +824,9 @@ main{padding-bottom:30px}
 .matrix-guide{margin:0 0 6px;font-size:12px;color:#4a5a73;line-height:1.5;overflow-wrap:anywhere}
 .matrix-guide b{color:#1d4ed8;font-weight:800}
 /* v3.5: 매트릭스 펼치기 버튼(상단 툴바 + 하단) · 매트릭스 위로 링크 */
-.mx-expand-btn{border:1px solid #93c5fd;background:#eff6ff;color:#1d4ed8;border-radius:8px;padding:6px 11px;font-size:12.5px;font-weight:800;min-height:36px;cursor:pointer;line-height:1.3}
+.mx-expand-btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid #93c5fd;background:#eff6ff;color:#1d4ed8;border-radius:8px;padding:6px 14px;font-size:12.5px;font-weight:800;min-height:36px;height:36px;cursor:pointer;line-height:1.2;white-space:nowrap;margin:0;box-sizing:border-box}
 .mx-expand-btn:hover{background:#dbeafe}
-.matrix-footer{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px}
+.matrix-footer{display:flex;justify-content:flex-end;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0 0}
 .mx-top-link{border:0;background:transparent;color:#1d4ed8;font-size:12px;font-weight:700;cursor:pointer;padding:6px 8px;min-height:36px;text-decoration:underline}
 .oneway-note{margin:6px 0 0;font-size:11.5px;color:#5b7290;line-height:1.45}
 #matrixTable{border-collapse:separate;border-spacing:0;width:100%;min-width:1540px;font-size:12.5px}
@@ -1482,6 +1482,12 @@ footer .foot-lead{margin:4px 0 0;font-size:11.5px;color:#64748b}
 .cm-fw-tag{display:inline-block;margin-top:2px;font-size:10.5px;font-weight:800;color:#92400e;background:#fef3c7;border:1px solid #fcd34d;border-radius:999px;padding:1px 6px;white-space:nowrap}
 .cmp-expand-top{display:block;margin:0 0 8px auto}
 .cmp-expand-top[hidden]{display:none}
+
+.mx-expand-top-row{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin:8px 0}
+.cmp-expand-top{margin:0 !important;align-self:flex-end !important}
+.ns-synergy-foot{display:flex;flex-direction:column;align-items:stretch;gap:8px;margin-top:8px}
+.ns-synergy-foot > .mx-expand-btn{align-self:flex-end}
+.ns-more{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin:8px 0 0}
 </style>
 <script>
 window.__STANDALONE_HTML__ = true;
@@ -1831,7 +1837,7 @@ window.__EMBEDDED_NONSOVEREIGN_GZ__ = "H4sIAAAAAAACA+y9e1NbV5o3+lVWud60t8qS0NaFm
         <button type="button" id="cmpCsvMatrix" class="btn-ghost btn-sm cmp-csv-btn" title="현재 축·필터 그대로 전체 업체 매트릭스를 CSV로 내려받기 (UTF-8 BOM · Excel 호환)">📥 매트릭스 CSV</button>
       </div>
       <div id="cmpMatrixGuide" class="matrix-guide" role="status"></div>
-      <button type="button" id="cmpExpandBtnTop" class="mx-expand-btn cmp-expand-top" aria-expanded="false" hidden>전체 업체 펼치기 ▼</button>
+      <div class="mx-expand-top-row"><button type="button" id="cmpExpandBtnTop" class="mx-expand-btn cmp-expand-top" aria-expanded="false" hidden>전체 업체 펼치기 ▼</button></div>
       <div class="cmp-matrix-scroll">
         <table id="cmpMatrixTable"></table>
       </div>
@@ -1904,7 +1910,7 @@ window.__EMBEDDED_NONSOVEREIGN_GZ__ = "H4sIAAAAAAACA+y9e1NbV5o3+lVWud60t8qS0NaFm
         <span class="hint">공공발주(탭1) + 현재 필터의 비주권 딜을 국가별로 합산 · 셀 = 건수 · 국가 행을 누르면 아래 딜 목록이 필터됩니다</span>
       </div>
       <div id="nsSynergyGuide" class="matrix-guide" role="status"></div>
-      <button type="button" id="nsSynergyExpandBtnTop" class="mx-expand-btn cmp-expand-top" aria-expanded="false" hidden>전체 국가 펼치기 ▼</button>
+      <div class="mx-expand-top-row"><button type="button" id="nsSynergyExpandBtnTop" class="mx-expand-btn cmp-expand-top" aria-expanded="false" hidden>전체 국가 펼치기 ▼</button></div>
       <div id="nsSynLeg" class="ns-syn-leg" role="note" aria-label="히트맵 색상 범례 — 셀 색과 동일">
         <span class="ns-leg-item"><span class="ns-leg-sw" style="background:#b45309" aria-hidden="true"></span><span class="ns-leg-txt">전력·에너지 공급 <span class="ns-leg-sub">(발전·재생 · BESS · 송배전 · LNG·화력)</span></span></span>
         <span class="ns-leg-item"><span class="ns-leg-sw" style="background:#047857" aria-hidden="true"></span><span class="ns-leg-txt">그린 연료·탈탄소 <span class="ns-leg-sub">(수소·암모니아 · SAF)</span></span></span>
