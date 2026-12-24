@@ -1,10 +1,10 @@
 {
- "checked_at_kst": "2026-12-24 07:46:20",
- "total_records": 292,
- "unique_urls_checked": 269,
- "urls_requested_this_run": 269,
+ "checked_at_kst": "2026-12-24 13:46:02",
+ "total_records": 294,
+ "unique_urls_checked": 271,
+ "urls_requested_this_run": 271,
  "by_status": {
-  "ok": 195,
+  "ok": 197,
   "blocked": 69,
   "broken": 4,
   "timeout": 18,
@@ -13,8 +13,8 @@
  },
  "by_source": {
   "EU (TED)": {
-   "total": 69,
-   "ok": 69,
+   "total": 71,
+   "ok": 71,
    "blocked": 0,
    "broken": 0,
    "timeout": 0,
