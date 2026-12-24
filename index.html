@@ -1436,9 +1436,9 @@ tr.row.ns-row{background:#fbfbff}
 .ns-amt{font-size:11px;color:#152746;line-height:1.45;overflow-wrap:anywhere;max-width:200px}
 .ns-amt-sep{border-left:2px solid #e2e8f0}
 .ns-vc-chip{display:inline-block;margin:0 3px 3px 0;font-size:10px;font-weight:700;border-radius:999px;padding:1px 6px;background:#eff6ff;color:#1e3a8a;border:1px solid #bfdbfe;white-space:nowrap}
-.ns-kr-fact{display:inline-block;margin:0 0 3px;font-size:10px;font-weight:800;border-radius:999px;padding:1px 6px;background:#dcfce7;color:#065f46;border:1px solid #86efac;white-space:nowrap}
+.ns-kr-fact{display:inline-block;padding:2px 6px;border-radius:4px;background:#fff1f2;color:#be123c;border:1px solid #fda4af;font-size:10.5px;font-weight:800;margin-right:3px}
 .ns-kr-txt{font-size:10.5px;color:#52627a;line-height:1.45;overflow-wrap:anywhere;max-width:230px}
-.ns-kr-txt.fact{color:#065f46}
+.ns-kr-txt.fact{color:#9f1239;font-weight:600}
 .ns-url a{white-space:nowrap;font-weight:800}
 .ns-more{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px}
 .ns-empty{padding:16px 8px;text-align:center;color:var(--muted);font-size:13px;line-height:1.6}
@@ -1488,6 +1488,15 @@ footer .foot-lead{margin:4px 0 0;font-size:11.5px;color:#64748b}
 .ns-synergy-foot{display:flex;flex-direction:column;align-items:stretch;gap:8px;margin-top:8px}
 .ns-synergy-foot > .mx-expand-btn{align-self:center}
 .ns-more{display:flex;justify-content:center;align-items:center;gap:10px;margin:8px 0 0}
+
+#nsDealsTable tr.ns-row-prefid td{background:#faf5ff}
+#nsDealsTable tr.ns-row-prefid td:first-child{box-shadow:inset 4px 0 0 #6d28d9}
+#nsDealsTable tr.ns-row-prefid:hover td{background:#f3e8ff}
+#nsDealsTable tr.ns-row-kr td{background:#fff1f2}
+#nsDealsTable tr.ns-row-kr td:first-child{box-shadow:inset 4px 0 0 #be123c}
+#nsDealsTable tr.ns-row-kr:hover td{background:#ffe4e6}
+#nsDealsTable tr.ns-row-both td{background:linear-gradient(90deg,#f5f3ff 0%,#fff1f2 100%)}
+#nsDealsTable tr.ns-row-both td:first-child{box-shadow:inset 4px 0 0 #be123c,inset 8px 0 0 #6d28d9}
 </style>
 <script>
 window.__STANDALONE_HTML__ = true;
@@ -5961,13 +5970,16 @@ function nsRenderDeals(){
     const brief = nsKoreanBrief(d);
     if(brief) vc += '<div class="ns-kr-txt'+(d.kr_fact?' fact':'')+' ns-clamp2" title="'+esc(d.korean)+'">'+esc(brief)+'</div>';
     const techTxt = d.tech + (d.tech_orig ? (" · 원 분류: "+d.tech_orig) : "");
-    return '<tr class="ns-drow" data-ns-id="'+esc(d.id)+'">' +
+    const isPreF = !!NS_ST.preFid;
+    const isKrF = !!NS_ST.kr;
+    const rowCls = (isPreF && isKrF) ? "ns-drow ns-row-both" : (isKrF ? "ns-drow ns-row-kr" : (isPreF ? "ns-drow ns-row-prefid" : "ns-drow"));
+    return '<tr class="'+rowCls+'" data-ns-id="'+esc(d.id)+'">' +
       '<td><span class="ns-track-badge" style="background:'+tc+'" title="'+esc(d.track)+'">'+esc(NS_TRACK_SHORT[d.track]||d.track)+'</span></td>' +
       '<td><span class="ns-win">'+esc(d.window)+'</span></td>' +
       '<td><div class="ns-country" title="'+esc(d.country)+'">'+esc(d.country)+'</div><span class="cm-reg">'+esc(d.region)+'</span></td>' +
       '<td><div class="ns-proj">'+esc(d.name)+'</div><div class="ns-tech">기술: '+esc(techTxt)+'</div></td>' +
       '<td><div class="ns-sponsor ns-clamp">'+esc(d.sponsor||"—")+'</div></td>' +
-      '<td><span class="badge stage" style="background:'+sc+'">'+esc(d.stage)+'</span></td>' +
+      '<td><span class="badge stage" style="background:'+(isPreF?'#6d28d9':sc)+'">'+esc(d.stage)+'</span></td>' +
       '<td><div class="ns-date" title="'+esc(d.date||"")+'">'+esc(dateFirst)+'</div></td>' +
       '<td><div class="ns-amt ns-clamp" title="'+esc(d.dfi||"")+'">'+esc(d.dfi||"—")+'</div></td>' +
       '<td><div class="ns-amt ns-clamp" title="'+esc(d.total||"")+'">'+esc(d.total||"—")+'</div></td>' +
