@@ -1811,7 +1811,7 @@ window.__EMBEDDED_NONSOVEREIGN_GZ__ = "H4sIAAAAAAACA+y9e1MbV7o3+lVWud6MW2VJqHXh5
       </div>
       <div class="cmp-filter-row2">
         <input id="cfSearch" type="search" placeholder="업체명 · 프로젝트명 · 국가 · JV 검색" aria-label="경쟁사 검색">
-        <button type="button" class="cmp-chip chip-kr" id="chipKorea" aria-pressed="false">🇰🇷 한국만</button>
+        <button type="button" class="cmp-chip chip-kr" id="chipKorea" aria-pressed="false">한국(KR)만</button>
         <button type="button" class="cmp-chip chip-gs" id="chipGs" aria-pressed="false">🏗️ GS건설만</button>
         <button type="button" class="btn-ghost" id="cmpReset">초기화</button>
       </div>
@@ -1887,7 +1887,7 @@ window.__EMBEDDED_NONSOVEREIGN_GZ__ = "H4sIAAAAAAACA+y9e1MbV7o3+lVWud6MW2VJqHXh5
       <div class="ns-filter-row2">
         <input id="nfSearch" type="search" placeholder="프로젝트명 · 스폰서 · 국가 · 창구 · 비고 검색" aria-label="비주권 딜 검색">
         <button type="button" class="ns-chip chip-prefid" id="nsChipPreFid" aria-pressed="false">⚡ Pre-FID만</button>
-        <button type="button" class="ns-chip chip-kr" id="nsChipKr" aria-pressed="false">🇰🇷 한국·ECA 사실 연계</button>
+        <button type="button" class="ns-chip chip-kr" id="nsChipKr" aria-pressed="false">한국(KR)·ECA 사실 연계</button>
         <button type="button" class="btn-ghost" id="nsReset">초기화</button>
       </div>
       <details class="prov-toggle" id="nsDedupDetails">
@@ -5159,7 +5159,7 @@ function cmpRenderKpis(){
     {l:"프로필 업체 수", v:cos.size, s:"현재 조건 매칭 프로필 (전체 "+CMP_DATA.companies.length+"개사)"},
     {l:"검증 낙찰 건수", v:res.length.toLocaleString(), s:"수집 표본 "+CMP_DATA.awards.length.toLocaleString()+"건 내"},
     {l:"표본 총 금액 (USD 공시분)", v:cmpFmtUsd(usd), s:"USD가 공시된 사례만 합산"+(fwN?(" · ⚠ 다년·프레임워크 총액 "+fwN+"건 포함"):"")},
-    {l:"한국계 건수", v:kr.toLocaleString(), s:"국적군 ‘한국계’ 기준"},
+    {l:"한국 건수", v:kr.toLocaleString(), s:"국적군 ‘한국’ 기준"},
     {l:"참여 국가 수", v:countries.size, s:"낙찰 국가 기준"}
   ];
   $("cmpKpis").innerHTML = cards.map(c=>'<div class="cmp-kpi"><div class="ck-label">'+esc(c.l)+'</div><div class="ck-val">'+esc(String(c.v))+'</div><div class="ck-sub">'+esc(c.s)+'</div></div>').join("");
@@ -5904,7 +5904,7 @@ function nsRenderDeals(){
     if(d.vc_tags && d.vc_tags.length){
       vc += '<div>' + d.vc_tags.map(t=>'<span class="ns-vc-chip" title="'+esc(t)+'">'+esc(NS_VC_SHORT[t]||t)+'</span>').join("") + '</div>';
     }
-    if(d.kr_fact) vc += '<span class="ns-kr-fact" title="'+esc(d.korean)+'">🇰🇷 한국·ECA [사실]</span> ';
+    if(d.kr_fact) vc += '<span class="ns-kr-fact" title="'+esc(d.korean)+'">한국(KR)·ECA [사실]</span> ';
     const brief = nsKoreanBrief(d);
     if(brief) vc += '<div class="ns-kr-txt'+(d.kr_fact?' fact':'')+' ns-clamp2" title="'+esc(d.korean)+'">'+esc(brief)+'</div>';
     const techTxt = d.tech + (d.tech_orig ? (" · 원 분류: "+d.tech_orig) : "");
@@ -5941,7 +5941,7 @@ function openNsModal(id){
   h += '<span class="badge sub">'+esc(d.region)+'</span>';
   h += '<span class="badge stage" style="background:'+sc+'">'+esc(d.stage)+'</span>';
   h += '<span class="badge" style="background:#f1f5f9;color:#475569;border:1px solid #cbd5e1">'+esc(d.id)+'</span>';
-  if(d.kr_fact) h += '<span class="ns-kr-fact">🇰🇷 한국·ECA [사실]</span>';
+  if(d.kr_fact) h += '<span class="ns-kr-fact">한국(KR)·ECA [사실]</span>';
   if(NS_PRE_FID.indexOf(d.stage)>=0) h += '<span class="ns-vc-chip">⚡ Pre-FID</span>';
   h += '</div>';
   h += '<h3 id="nsModalTitle">'+esc(d.name)+'</h3>';
