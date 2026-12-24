@@ -5890,7 +5890,7 @@ function nsRenderSynergy(){
     const active = (NS_ST.country===r.c);
     const cls = ["ns-syn-row", r.active>=3 ? "ns-syn-strong" : (r.active>=2 ? "ns-syn-multi" : ""), active ? "ns-syn-active" : ""].filter(Boolean).join(" ");
     body += '<tr class="'+cls+'" data-ns-syn-country="'+esc(r.c)+'">';
-    body += '<td><button type="button" class="ns-syn-country" data-ns-syn-country="'+esc(r.c)+'" title="'+esc(r.c)+' — 누르면 아래 딜 목록 필터">'+esc(r.c)+'</button></td>';
+    body += '<td><button type="button" class="ns-syn-country" data-ns-syn-country="'+esc(r.c)+'" title="'+esc(r.c)+' (총 '+r.total+'건) — 누르면 아래 목록 필터">'+esc(r.c)+' <span style="color:#64748b;font-weight:600;font-size:11.5px">('+r.total+')</span></button></td>';
     body += '<td><span class="ns-syn-reg">'+esc(r.region||"—")+'</span></td>';
     NS_SYN_CATS.forEach(c=>{
       const v = r[c.k] || 0;
