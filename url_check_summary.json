@@ -1,13 +1,13 @@
 {
- "checked_at_kst": "2026-12-24 13:50:57",
+ "checked_at_kst": "2026-12-24 17:08:32",
  "total_records": 295,
  "unique_urls_checked": 272,
  "urls_requested_this_run": 272,
  "by_status": {
-  "ok": 196,
+  "ok": 197,
   "blocked": 70,
   "broken": 4,
-  "timeout": 19,
+  "timeout": 18,
   "unreachable": 4,
   "missing": 2
  },
@@ -50,10 +50,10 @@
   },
   "World Bank": {
    "total": 28,
-   "ok": 26,
+   "ok": 27,
    "blocked": 0,
    "broken": 0,
-   "timeout": 1,
+   "timeout": 0,
    "unreachable": 1,
    "missing": 0
   },
@@ -139,6 +139,6 @@
    "missing": 1
   }
  },
- "timeout_s": 8.0,
+ "timeout_s": 12.0,
  "note": "실제 HTTP 요청 결과(리다이렉트 추적, GET, 본문 미수신). blocked는 자동 확인만 차단된 경우로 브라우저에서는 열릴 수 있음."
 }
