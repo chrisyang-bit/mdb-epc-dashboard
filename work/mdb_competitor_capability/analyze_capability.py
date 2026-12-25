@@ -21,7 +21,7 @@ analyze_capability.py — MDB·EDCF 경쟁사 재무·역량(Capability) 자동�
   python3 analyze_capability.py --verify-only   # 계산·검증만 하고 파일 쓰지 않음
 
 재계산 규칙(임계치 고정):
-  · MDB 수주 강도   = 최근 3개 회계연도(2024–2026) MDB 표본 낙찰액 합계 ÷ 최신 결산 연매출 × 100
+  · MDB 경험도   = 최근 3개 회계연도(2024–2026) MDB 표본 낙찰액 합계 ÷ 최신 결산 연매출 × 100
                       (EU TED 다년·프레임워크 총액 fw=1 6건은 제외·별도 기록)
                       ≥10% 과다 / 2%≤x<10% 적정 / <2% 소극
   · 수주잔고 적정성 = 공시 수주잔고 ÷ 연매출   <1.5x 일감 부족 주의 / 1.5~3.5x 안정 / >3.5x 과밀·수행리스크 점검
@@ -128,7 +128,7 @@ RADAR_METHODOLOGY = {
             "null": "backlog_usd_b 미확인 또는 종합점수 산출 보류(D등급)",
         },
         "mdb": {
-            "label": "MDB 수주강도",
+            "label": "MDB 경험도",
             "formula": "subscores.mdb_intensity(0~15) ÷ 15 × 100 — 적정 100 · 과다 53.3 · 소극 40",
             "null": "원장 미등재(낙찰 원장에 프로필 없음) 또는 종합점수 산출 보류(D등급)",
         },
@@ -228,7 +228,7 @@ def analyse_company_ledger(rows):
         "framework_excluded": {
             "count": len(fw_rows),
             "usd_b": fnum(sum(float(a.get("u") or 0.0) for a in fw_rows) / 1e9, 3),
-            "note": "EU TED 다년·프레임워크 총액(fw=1)은 단건 EPC 계약과 비교 불가하여 강도·성장동력 계산에서 제외",
+            "note": "EU TED 다년·프레임워크 총액(fw=1)은 단건 EPC 계약과 비교 불가하여 경험도·성장동력 계산에서 제외",
         },
         "top_recent3": top_rows,
     }
@@ -417,9 +417,9 @@ def diagnose(c):
     mi = c["mdb_win_intensity"]
     if mi["value_pct"] is None:
         if mi.get("tag") == "원장 미등재":
-            parts.append("MDB 표본 원장에 프로필 미등재 — 수주 강도 산출 보류(0점).")
+            parts.append("MDB 표본 원장에 프로필 미등재 — 경험도 산출 보류(0점).")
         else:
-            parts.append("MDB 수주 강도 산출 불가(매출 미확인).")
+            parts.append("MDB 경험도 산출 불가(매출 미확인).")
     else:
         parts.append(
             f"MDB 표본 최근 3년(2024–2026) {mi['recent3_count']}건·${mi['recent3_usd_b']:.2f}십억 "
@@ -495,10 +495,10 @@ def build_profile_summary(c):
         parts.append(
             f"MDB 검증 낙찰 원장 등재(competitors.json 프로필 {'·'.join(c['profile_ids'])}) — "
             f"최근 3년(2024–2026) {mi.get('recent3_count', 0)}건·{(mi.get('recent3_usd_b') or 0.0):.2f}십억 달러, "
-            f"MDB 수주강도 {pct_txt}({mi.get('tag', '미확인')})."
+            f"MDB 경험도 {pct_txt}({mi.get('tag', '미확인')})."
         )
     else:
-        parts.append("MDB 검증 낙찰 원장 미등재 — MDB 수주강도 산출 보류(0점).")
+        parts.append("MDB 검증 낙찰 원장 미등재 — MDB 경험도 산출 보류(0점).")
 
     wm = c.get("win_momentum") or {}
     r2, p2 = wm.get("recent2") or {}, wm.get("prior2") or {}
@@ -776,10 +776,10 @@ def build_summary(companies):
         highlights.append(f"수주잔고 일감 부족 주의(<1.5x, {len(short)}개사): {', '.join(short)}")
     strong_mdb = names(lambda c: c["mdb_win_intensity"]["tag"] == "과다")
     if strong_mdb:
-        highlights.append(f"MDB 표본 수주 강도 '과다'(≥10%, {len(strong_mdb)}개사): {', '.join(strong_mdb)}")
+        highlights.append(f"MDB 경험도 '과다'(≥10%, {len(strong_mdb)}개사): {', '.join(strong_mdb)}")
     no_prof = names(lambda c: c["mdb_win_intensity"]["tag"] == "원장 미등재")
     if no_prof:
-        highlights.append(f"MDB 표본 원장 미등재(수주강도 산출 보류·0점, {len(no_prof)}개사): {', '.join(no_prof)}")
+        highlights.append(f"MDB 표본 원장 미등재(경험도 산출 보류·0점, {len(no_prof)}개사): {', '.join(no_prof)}")
     up = names(lambda c: c["win_momentum"]["label"] == "확대")
     down = names(lambda c: c["win_momentum"]["label"] == "축소")
     highlights.append(f"수주 성장동력 확대: {', '.join(up) if up else '없음'} / 축소: {', '.join(down) if down else '없음'}")
@@ -956,7 +956,7 @@ def build_markdown(report, data):
     L.append(f"- 기준일: {meta['as_of_kst']} · 작성: 규칙 기반 Python 엔진(`analyze_capability.py`)")
     L.append(f"- 원천: MDB 낙찰 원장 `work/mdb_standalone_v3/competitors.json` ({meta['ledger_awards']:,}건·프로필 {meta['ledger_profiles']}개사) + 공개 재무데이터 {s['n_companies']}개사(`capability_data.json`)")
     L.append(f"- 환율(2026-12-24, exchangerate-api): " + ", ".join(f"{k} {v:,.2f}/USD" for k, v in meta["fx_rates_per_usd"].items()))
-    L.append("- 주의: MDB 수주는 13개 재원 공개 낙찰 공시 **표본**(3,383건) 기준이며 전체 시장점유율이 아님. EU TED 다년·프레임워크 총액(fw=1) 6건은 강도·성장동력 계산에서 제외.")
+    L.append("- 주의: MDB 수주는 13개 재원 공개 낙찰 공시 **표본**(3,383건) 기준이며 전체 시장점유율이 아님. EU TED 다년·프레임워크 총액(fw=1) 6건은 경험도·성장동력 계산에서 제외.")
     L.append("")
     L.append("## 1. 공시 확보율·등급 분포")
     L.append("")
@@ -978,7 +978,7 @@ def build_markdown(report, data):
     L.append("")
     L.append("| 지표 | 계산 | 구간 |")
     L.append("|---|---|---|")
-    L.append("| MDB 수주 강도 | 최근 3년(2024–2026) MDB 표본 낙찰액 ÷ 최신 결산 연매출 ×100 | ≥10% 과다 / 2~10% 적정 / <2% 소극 |")
+    L.append("| MDB 경험도 | 최근 3년(2024–2026) MDB 표본 낙찰액 ÷ 최신 결산 연매출 ×100 | ≥10% 과다 / 2~10% 적정 / <2% 소극 |")
     L.append("| 수주잔고 적정성 | 공시 수주잔고 ÷ 연매출 | <1.5x 일감 부족 주의 / 1.5~3.5x 안정 / >3.5x 과밀·수행리스크 점검 |")
     L.append("| 재무 건전성 | 부채비율(부채총계÷자본총계) + 영업이익률 | 부채비율 <100% 우수·100~200% 보통·>200% 경고 / 영업이익률 ≥7% 우수·1~7% 보통·<1% 경고 → 합산 우수·양호·보통·주의·위험 |")
     L.append("| 수주 성장동력 | 최근 2년(2025–2026) vs 이전 2년(2023–2024) 건수·금액 | 합산 <3건 표본 부족 / 금액비 ≥1.2 확대 / ≤0.8 축소 / 그 외 유지 (건수 병기) |")
@@ -1065,8 +1065,8 @@ def build_markdown(report, data):
     L.append("")
     L.append("## 6. 미확인·한계")
     L.append("")
-    L.append("- MDB 수주 강도·성장동력은 `competitors.json` 3,383건 표본 기준이며 13개 재원 전체 발주·전체 시장점유율이 아님(ADB $20M+, AIIB $10M+, EU TED €10M+ 등 재원별 수집 컷오프 상이).")
-    L.append("- EU TED의 다년·프레임워크 총액 6건(fw=1, 예: Strabag 슬로바키아 병원 €35bn)은 단건 EPC와 비교 불가하여 강도·성장동력에서 제외하고 `framework_excluded`에 별도 기록.")
+    L.append("- MDB 경험도·성장동력은 `competitors.json` 3,383건 표본 기준이며 13개 재원 전체 발주·전체 시장점유율이 아님(ADB $20M+, AIIB $10M+, EU TED €10M+ 등 재원별 수집 컷오프 상이).")
+    L.append("- EU TED의 다년·프레임워크 총액 6건(fw=1, 예: Strabag 슬로바키아 병원 €35bn)은 단건 EPC와 비교 불가하여 경험도·성장동력에서 제외하고 `framework_excluded`에 별도 기록.")
     L.append("- 기업 프로필 매칭은 이름 정규식 기반이며 JV·컨소시엄은 양사에 계상. 그룹 합산은 `profile_ids`로 명시한 경우만(예: CCCC = c04+c03+c05, PowerChina = c01+c11, CRCC = c02).")
     L.append("- 부채비율은 연결 부채총계÷자본총계. 금융·투자자회사가 연결된 L&T·Vinci·Acciona 등은 부채비율이 구조적으로 높게 나타남(각사 notes 참조).")
     L.append("- 영업이익률 정의가 회사별로 다를 수 있음(중국 营业利润, 일본·한국 영업이익, 인도 PBDIT−감가상각, 동서남아시아 각국 공시 영업이익). 각사 `operating_margin_basis`에 명시.")
@@ -1074,7 +1074,7 @@ def build_markdown(report, data):
     L.append("- 일부 항목은 공시·검색 범위에서 확인되지 않아 `미확인`으로 남김:")
     for m in s["missing_fields"]:
         L.append(f"  - {m}")
-    L.append("- 낙찰 원장(`competitors.json`, 프로필 95개사)에 프로필이 없는 기업은 MDB 수주 강도를 산출하지 않고 '원장 미등재'(0점)로 표시했다 — 이는 실제 MDB 수주 부재가 아니라 표본 수집 범위 밖이라는 뜻이다. v5.1 확장 24개사 중 원장 프로필이 있는 곳은 Gülermak(c28) 1개사, v5.2 확장 15개사 중에는 Mota-Engil(c38)·Adhi Karya(c89) 2개사다.")
+    L.append("- 낙찰 원장(`competitors.json`, 프로필 95개사)에 프로필이 없는 기업은 MDB 경험도를 산출하지 않고 '원장 미등재'(0점)로 표시했다 — 이는 실제 MDB 수주 부재가 아니라 표본 수집 범위 밖이라는 뜻이다. v5.1 확장 24개사 중 원장 프로필이 있는 곳은 Gülermak(c28) 1개사, v5.2 확장 15개사 중에는 Mota-Engil(c38)·Adhi Karya(c89) 2개사다.")
     L.append("- 낙찰 원장에 프로필이 없어 제외한 후보: JGC·Chiyoda·Bouygues(구 검토)·Limak·Çalık Enerji(비상장·재무 비공개), Enter Engineering(우즈벡, 감사재무 비공개·Fitch 등급 2021 철회), 이란 업체(MAPNA 등 — 국제제재·MDB 조달 부적격·이중환율), 남아공 Murray & Roberts(2025-10 최종 파산명령·2026-01 상장폐지), Stefanutti Stocks(연간 실적이 '검토(reviewed)' 수준).")
     if meta.get("excluded_candidates"):
         L.append("- v5.2·v5.3 권역 점검에서 검증 후 제외한 후보:")
@@ -1234,7 +1234,7 @@ def main():
             "현지통화(십억) ÷ USD당 환율 = report의 모든 USD 값(반올림 0.002 이내)",
             "부채비율 = 부채총계÷자본총계×100, 공시 부채비율과 ±0.6%p 이내",
             "수주잔고/매출 비율 재계산 일치(±0.011)",
-            "수주 강도·성장동력은 competitors.json awards(cid 매칭, fw=1 제외)에서 직접 집계",
+            "경험도·성장동력은 competitors.json awards(cid 매칭, fw=1 제외)에서 직접 집계",
             "모든 profile_ids가 competitors.json companies 95개사에 실재",
             "모든 기업 nat_group이 12개 권역(한국·일본·중국·튀르키예·유럽·CIS·중동(MENA)·아프리카·동서남아시아·북미·중남미·오세아니아) 중 하나이며 원천과 일치",
             "v5.4 5축 레이더: 모든 radar 값이 0~100(소수 1자리) 또는 null — 범위 이탈·키 누락 0건",

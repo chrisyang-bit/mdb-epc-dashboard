@@ -1,0 +1,3345 @@
+{
+ "meta": {
+  "generated_at_kst": "2026-12-26 06:53:34",
+  "target_count": 175,
+  "verified_count": 158,
+  "source_policy": "공식 홈페이지·연차보고서·신뢰 언론 기반 검증분만 수록, 미확인 null",
+  "target_definition": "capability.json에서 (listing_status=='상장' or enr_intl_rank) and not profile_ids 인 기업 전원 (175개사)",
+  "notes": "hq·founded·official_url은 Wikidata/위키백과·공식 홈페이지·연차보고서·거래소 공시로 확인. founded가 null인 기업은 설립연도를 확인하지 못한 경우. key_projects는 확인된 대표 프로젝트만 수록(미확인 시 빈 배열).",
+  "partial_count": 17
+ },
+ "profiles": {
+  "my_ijm": {
+   "hq": "Petaling Jaya(셀랑고르), 말레이시아",
+   "founded": 1983,
+   "core_segments": [
+    "고속도로·교량",
+    "항만·해양 인프라",
+    "건축",
+    "부동산 개발",
+    "인프라 양허"
+   ],
+   "key_projects": [],
+   "competitive_edge": "말레이시아 대형 건설·인프라 그룹(1983, Bursa: IJM)으로 도로·고속도로·항만 양허와 시공을 결합, 말레이시아·인도·호주·UAE·인도네시아 등 10개국 진출.",
+   "gs_note": "말레이시아·인도 인프라에서 현지 경쟁사·파트너 후보 — GS건설은 플랜트·대형 토목 EPC 역량으로 차별화 필요.",
+   "official_url": "https://www.ijm.com/",
+   "sources": [
+    "https://www.ijm.com/",
+    "https://en.wikipedia.org/wiki/IJM_Corporation",
+    "https://www.wikidata.org/wiki/Q5971541"
+   ]
+  },
+  "mx_carso": {
+   "hq": "멕시코시티, 멕시코",
+   "founded": 1990,
+   "core_segments": [
+    "유통·소매",
+    "산업제조",
+    "인프라·건설(CICSA)",
+    "소재",
+    "복합기업"
+   ],
+   "key_projects": [],
+   "competitive_edge": "카를로스 슬림 그룹 계열 멕시코 복합기업(1990)으로 건설 자회사 CICSA가 멕시코 인프라·플랜트를 수주하는 그룹 현금력·정책 연계 구조.",
+   "gs_note": "멕시코 공공 인프라·에너지 프로젝트에서 CICSA와 JV·지분 파트너 후보 — GS건설은 플랜트 설계·시공 역량 중심으로 접근.",
+   "official_url": "http://www.gcarso.com.mx/",
+   "sources": [
+    "http://www.gcarso.com.mx/",
+    "https://en.wikipedia.org/wiki/Grupo_Carso",
+    "https://www.wikidata.org/wiki/Q1396455"
+   ]
+  },
+  "ee_merko": {
+   "hq": "Tallinn, 에스토니아",
+   "founded": 1990,
+   "core_segments": [
+    "주거 개발",
+    "상업·공공 건축",
+    "인프라 건설",
+    "부동산"
+   ],
+   "key_projects": [],
+   "competitive_edge": "발트 3국 대표 건설사(1990, Nasdaq Tallinn: MRK), 주거 개발·시공 일체형, FY2025 매출 EUR 310.9m·영업이익률 11.0%.",
+   "gs_note": "발트해·북유럽 EU펀드 발주 사업에서 경쟁 가능 — GS건설은 해상풍력 기초·송전 EPC로 접근.",
+   "official_url": "https://merko.ee/",
+   "sources": [
+    "https://merko.ee/",
+    "https://en.wikipedia.org/wiki/Merko_Ehitus",
+    "https://www.wikidata.org/wiki/Q4044031"
+   ]
+  },
+  "hr_koncar": {
+   "hq": "Zagreb, 크로아티아",
+   "founded": 1921,
+   "core_segments": [
+    "전력기기(변압기·스위치기어)",
+    "전력 인프라 EPC",
+    "철도차량·견인"
+   ],
+   "key_projects": [],
+   "competitive_edge": "1921년 창업 크로아티아 전력기기·전력 인프라 그룹(ZSE: KOEI)으로 변압기·스위치기어 제조와 발전소·전력망 엔지니어링을 수직 결합, 100개국 수출 이력.",
+   "gs_note": "송배전·재생에너지에서 기자재·EPC 파트너 — GS건설은 변압기 등 장비 조달·송전 EPC에서 협력 여지.",
+   "official_url": "https://www.koncar.hr/",
+   "sources": [
+    "https://www.koncar.hr/",
+    "https://en.wikipedia.org/wiki/KONČAR_Group",
+    "https://www.wikidata.org/wiki/Q1509011"
+   ]
+  },
+  "gr_gek_terna": {
+   "hq": "아테네, 그리스",
+   "founded": 1969,
+   "core_segments": [
+    "건설",
+    "양허(고속도로)",
+    "발전·재생에너지(Terna Energy)",
+    "가스발전(Heron)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "그리스 인프라 그룹(1969, ATHEX: GEKTERNA)으로 건설(Terna)·양허(Attiki Odos)·재생에너지(Terna Energy)·가스발전(Heron)을 결합.",
+   "gs_note": "그리스·발칸 PPP 사업에서 경쟁·JV 후보 — GS건설은 교통·환경 플랜트 EPC 역량으로 접근.",
+   "official_url": "https://www.gekterna.com/",
+   "sources": [
+    "https://www.gekterna.com/",
+    "https://en.wikipedia.org/wiki/GEK_Terna",
+    "https://www.wikidata.org/wiki/Q19344211"
+   ]
+  },
+  "gr_aktor": {
+   "hq": "아테네, 그리스",
+   "founded": 1987,
+   "core_segments": [
+    "건설(토목·인프라)",
+    "PPP·시설관리",
+    "재생에너지",
+    "부동산"
+   ],
+   "key_projects": [],
+   "competitive_edge": "구 Intrakat(1987), 2024년 AKTOR(구 Ellaktor 건설) 인수 후 사명 변경한 그리스 2위권 건설그룹(ATHEX: AKTR) — PPP·시설관리·재생에너지 포함, FY2025 매출 EUR 1.395bn.",
+   "gs_note": "그리스·키프로스 공공사업·PPP 입찰에서 경쟁 — GS건설은 기술 제안형 대형 인프라로 차별화.",
+   "official_url": "https://www.aktor.gr/",
+   "sources": [
+    "https://www.aktor.gr/",
+    "https://en.wikipedia.org/wiki/Aktor_Group",
+    "https://www.wikidata.org/wiki/Q30643907"
+   ]
+  },
+  "gr_avax": {
+   "hq": "Marousi(아테네), 그리스",
+   "founded": 1986,
+   "core_segments": [
+    "건설",
+    "양허",
+    "부동산 개발"
+   ],
+   "key_projects": [
+    "Attiki Odos (그리스, 아테네 국제공항 연결 고속도로)",
+    "Athens Metro (그리스, 아테네)",
+    "Rio–Antirrio Bridge (그리스, 2004)",
+    "The Mall Athens (그리스)"
+   ],
+   "competitive_edge": "그리스 최오래·최대 건설그룹급(1986, ATHEX: AVAX), 아테네 대표 랜드마크(아티키오도스·리오-안티리오 교량·아테네 메트로) 시공 트랙레코드, 진행 프로젝트 약 EUR 2.2bn.",
+   "gs_note": "그리스·발칸 교통 인프라 입찰에서 경쟁 — GS건설은 EDCF 등 공적수출신용 연계 패키지로 차별화.",
+   "official_url": "https://avax.gr/",
+   "sources": [
+    "https://avax.gr/",
+    "https://en.wikipedia.org/wiki/Avax_Group",
+    "https://www.wikidata.org/wiki/Q1676222"
+   ]
+  },
+  "ng_julius_berger": {
+   "hq": "Abuja, 나이지리아",
+   "founded": 1950,
+   "core_segments": [
+    "건축",
+    "인프라(도로·교량)",
+    "산업플랜트",
+    "O&M"
+   ],
+   "key_projects": [],
+   "competitive_edge": "나이지리아 최대 상장 건설사(NGX: JBERGER, 1950, 아부자)로 연방정부·석유가스 인프라 시공에서 독점적 지위, FY2025 매출 NGN 759.9B(+34.1%)·지배순이익 +96%.",
+   "gs_note": "나이지리아 EDCF·AfDB 사업에서 현지 최대 시공사로 JV 파트너 후보 — GS건설은 플랜트·고급 건축 설계시공으로 협력.",
+   "official_url": "https://www.julius-berger.com/",
+   "sources": [
+    "https://www.julius-berger.com/",
+    "https://en.wikipedia.org/wiki/Julius_Berger_(company)",
+    "https://www.wikidata.org/wiki/Q6309678"
+   ]
+  },
+  "za_rbx": {
+   "hq": "Centurion(하우텡), 남아프리카공화국",
+   "founded": 1974,
+   "core_segments": [
+    "도로·토목",
+    "에너지(재생에너지)",
+    "광업 인프라",
+    "건자재(골재·아스팔트)",
+    "호주 도로·풍력"
+   ],
+   "key_projects": [
+    "Senqu Bridge (남아프리카공화국, 대표 교량 프로젝트)"
+   ],
+   "competitive_edge": "남아공 도로·토목 1군급(1974 설립, JSE: RBX 2007 상장)으로 도로·토목 시공과 골재·아스팔트 제조를 수직 결합, 남부아프리카 7개국·호주 진출, 직원 9,500명.",
+   "gs_note": "남아공 도로·에너지 사업에서 현지 경쟁사 — GS건설은 대형 플랜트·수자원 EPC로 포지션 분리.",
+   "official_url": "https://raubex.com/",
+   "sources": [
+    "https://raubex.com/",
+    "https://raubex.com/company-profile/",
+    "https://raubex.com/our-history/"
+   ]
+  },
+  "za_ssk": {
+   "hq": "Kempton Park(요하네스버그), 남아프리카공화국",
+   "founded": 1971,
+   "core_segments": [
+    "건축(산업·상업·데이터센터)",
+    "토목·수자원",
+    "지반(파일링)",
+    "도로·광산 인프라",
+    "재생에너지 BOP",
+    "정유·가스(탱크·배관)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "남부아프리카 다분야 건설그룹(1971 설립, JSE: SSK, CIDB Category 9) — 건축·토목·지반·광산·정유가스까지 포트폴리오, 5,400여 명; 구조조정 이후 회복 중(부채비율 868%).",
+   "gs_note": "남아공·광산 인프라(플랜트 토목)에서 잠재 파트너 — GS건설은 플랜트 EPC와의 결합으로 접근.",
+   "official_url": "https://stefanuttistocks.com/",
+   "sources": [
+    "https://stefanuttistocks.com/",
+    "https://stefanuttistocks.com/wp-content/uploads/Stefanutti-Stocks-Integrated-Annual-Report-2024.pdf"
+   ]
+  },
+  "nl_bam": {
+   "hq": "Bunnik, 네덜란드",
+   "founded": 1869,
+   "core_segments": [
+    "건축",
+    "인프라(토목)",
+    "기술서비스",
+    "PPP"
+   ],
+   "key_projects": [],
+   "competitive_edge": "네덜란드 최대 건설·인프라 그룹(1869 뿌리, Euronext: BAMNB, 본닉) — 네덜란드·영국·아일랜드 중심, FY2025 매출 EUR 7.04B·순이익 EUR 211M.",
+   "gs_note": "네덜란드·북서유럽 공공 인프라(수자원·교통)에서 경쟁 — GS건설의 유럽 진출 시 현지 파트너 후보.",
+   "official_url": "https://www.bam.com/",
+   "sources": [
+    "https://www.bam.com/",
+    "https://en.wikipedia.org/wiki/Royal_BAM_Group",
+    "https://www.wikidata.org/wiki/Q1572363"
+   ]
+  },
+  "my_gamuda": {
+   "hq": "Petaling Jaya(셀랑고르), 말레이시아",
+   "founded": 1976,
+   "core_segments": [
+    "인프라 EPC(지하철·철도·도로)",
+    "건설",
+    "부동산 개발",
+    "해외(호주·대만·베트남)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "말레이시아 최대 인프라 EPC(지하철·철도·고속도로) 및 부동산 그룹(1976, Bursa: GAMUDA) — 호주·대만·싱가포르·베트남·인도·카타르 확장, FY2025 매출 RM15.97B·수주잔고 RM38B.",
+   "gs_note": "말레이시아 MRT·호주 인프라 입찰에서 경쟁 — GS건설은 플랜트·대형 토목 기술 제안으로 차별화.",
+   "official_url": "https://www.gamuda.com.my/",
+   "sources": [
+    "https://www.gamuda.com.my/",
+    "https://en.wikipedia.org/wiki/Gamuda",
+    "https://www.wikidata.org/wiki/Q5520412"
+   ]
+  },
+  "my_muhibbah": {
+   "hq": "셀랑고르, 말레이시아",
+   "founded": null,
+   "core_segments": [
+    "인프라·해양",
+    "공항",
+    "석유화학",
+    "크레인 제조(Favelle Favco)",
+    "양허"
+   ],
+   "key_projects": [],
+   "competitive_edge": "말레이시아 해양·공항·석유화학 EPC와 크레인 제조(Favelle Favco)·양허를 결합한 중견그룹(Bursa: MUHIBAH), FY2025 매출 RM1.33B·영업이익률 6.0%.",
+   "gs_note": "말레이시아 석유화학·항만 EPC에서 경쟁·협력 후보 — GS건설은 플랜트 설계·조달 역량으로 접근.",
+   "official_url": "https://www.muhibbah.com/",
+   "sources": [
+    "https://www.muhibbah.com/",
+    "https://www.wikidata.org/wiki/Q139387948"
+   ]
+  },
+  "my_kimlun": {
+   "hq": "셀랑고르, 말레이시아",
+   "founded": null,
+   "core_segments": [
+    "인프라(도로·교량)",
+    "건축",
+    "콘크리트 제품",
+    "터널링 라이닝"
+   ],
+   "key_projects": [],
+   "competitive_edge": "말레이시아 인프라·건축 시공과 콘크리트 제품·터널 세그먼트 제조를 수직 결합(Bursa: KIMLUN), FY2025 매출 RM1.93B(+59%)·순이익 +97%.",
+   "gs_note": "말레이시아 인프라·건축 하도급·자재 공급 후보 — 대형 EPC 경쟁 상대는 아님.",
+   "official_url": "https://www.kimlun.com/",
+   "sources": [
+    "https://www.kimlun.com/",
+    "https://www.wikidata.org/wiki/Q139387831"
+   ]
+  },
+  "ma_tgcc": {
+   "hq": "Casablanca, 모로코",
+   "founded": 1991,
+   "core_segments": [
+    "건축(주거·호텔·상업·산업)",
+    "공공·산업 플랜트",
+    "토목(2025 STAM VIAS 인수)"
+   ],
+   "key_projects": [
+    "Fez Stadium (모로코, 1999 — 첫 대형 계약)"
+   ],
+   "competitive_edge": "모로코 1위 상장 건설사(1991 설립, Casablanca: TGC) — 8,000명·1,200대 장비·1,000개 프로젝트 수행, FY2025 매출 MAD 11.93B(+57%)·EBITDA 마진 21.3%.",
+   "gs_note": "모로코·서아프리카 공공 인프라 입찰에서 경쟁 — GS건설은 플랜트·교통 EPC로 차별화.",
+   "official_url": "https://tgcc.ma/",
+   "sources": [
+    "https://tgcc.ma/",
+    "https://tgcc.ma/pdf/PLAQUETTE_30_ans-TGCC.pdf",
+    "https://www.ammc.ma/sites/default/files/R%C3%A9sum%C3%A9_PR_TGCC_026_2025_EN.pdf.pdf"
+   ]
+  },
+  "us_kbr": {
+   "hq": "Houston, 미국",
+   "founded": 1998,
+   "core_segments": [
+    "정부·국방·우주(Mission Technology)",
+    "에너지·석유화학(Sustainable Technology)",
+    "지속가능기술"
+   ],
+   "key_projects": [],
+   "competitive_edge": "미국 휴스턴 기반(NYSE: KBR, 1998) 정부·국방·우주 서비스와 에너지·석유화학 기술 EPC를 병행하는 글로벌 엔지니어링사.",
+   "gs_note": "미국 정부·에너지 프로젝트에서 경쟁 — GS건설은 화공 플랜트 EPC·FEED에서 KBR과 경쟁·협력 양면.",
+   "official_url": "https://www.kbr.com/",
+   "sources": [
+    "https://www.kbr.com/",
+    "https://en.wikipedia.org/wiki/KBR,_Inc.",
+    "https://www.wikidata.org/wiki/Q596499"
+   ]
+  },
+  "us_aecom": {
+   "hq": "Dallas, 미국",
+   "founded": 1990,
+   "core_segments": [
+    "인프라·교통 설계",
+    "수자원·환경",
+    "에너지",
+    "PM·컨설팅"
+   ],
+   "key_projects": [],
+   "competitive_edge": "세계 최대 인프라·설계 컨설팅(NYSE: ACM, 1990, 댈러스, 약 51,000명) — 설계·PM·엔지니어링 서비스형, FY2025 매출 $16.14B·영업이익 $1,026.5M.",
+   "gs_note": "인프라 설계·PM 시장에서 GS건설의 시공과 보완 관계 — 대형 인프라 설계-시공 팀업 후보.",
+   "official_url": "https://aecom.com/",
+   "sources": [
+    "https://aecom.com/",
+    "https://en.wikipedia.org/wiki/AECOM",
+    "https://www.wikidata.org/wiki/Q2825507"
+   ]
+  },
+  "us_jacobs": {
+   "hq": "Dallas, 미국",
+   "founded": 1947,
+   "core_segments": [
+    "인프라·수자원",
+    "첨단제조",
+    "에너지·환경",
+    "기술컨설팅(PA Consulting)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "미국 댈러스 기반 글로벌 엔지니어링·기술서비스(NYSE: J, 1947), ENR Top 500 Design Firms 1위 다수, FY2025 매출 $12.03B·영업이익 마진 7.2%.",
+   "gs_note": "미국·영국 공공 인프라 설계·PM에서 보완적 파트너 — 플랜트 EPC에선 경쟁.",
+   "official_url": "https://www.jacobs.com/",
+   "sources": [
+    "https://www.jacobs.com/",
+    "https://en.wikipedia.org/wiki/Jacobs_Solutions",
+    "https://www.wikidata.org/wiki/Q3157622"
+   ]
+  },
+  "us_quanta": {
+   "hq": "Houston, 미국",
+   "founded": 1997,
+   "core_segments": [
+    "전력 송배전",
+    "재생에너지 인프라",
+    "파이프라인",
+    "통신·지중 인프라"
+   ],
+   "key_projects": [],
+   "competitive_edge": "미국·캐나다·호주 전력 송배전·재생에너지 인프라 전문 시공사(NYSE: PWR, 1997, 휴스턴) — FY2025 매출 $28.5B(+20%), 200여 개 기업 인수로 규모 확대, 약 62,000명.",
+   "gs_note": "미국 전력망·데이터센터 전력 시공 시장의 강자 — GS건설의 송배전 역량과 직접 경쟁·파트너 가능성.",
+   "official_url": "https://www.quantaservices.com/",
+   "sources": [
+    "https://www.quantaservices.com/",
+    "https://en.wikipedia.org/wiki/Quanta_Services",
+    "https://www.wikidata.org/wiki/Q7268886"
+   ]
+  },
+  "vn_pc1": {
+   "hq": "Hanoi, 베트남",
+   "founded": 1963,
+   "core_segments": [
+    "송배전 EPC(500kV)",
+    "발전(수력·풍력)",
+    "해저케이블",
+    "산업단지 인프라",
+    "부동산"
+   ],
+   "key_projects": [
+    "500kV Lào Cai–Vĩnh Yên 송전선 (베트남, 2025 준공)",
+    "Côn Đảo 해저케이블 (베트남, 2025 — 동남아 최장 해저케이블)",
+    "500kV 3회선 (베트남, 2024)"
+   ],
+   "competitive_edge": "베트남 송배전 EPC 1위급(1963 설립, HOSE: PC1) — 500kV 송전·GIS 변전소·해저케이블·재생에너지 EPC를 자체 케이블 부설선·로봇으로 수행, FY2025 매출 VND 13.08T(+30%). ⚠ 2026년 회장 등 경영진 수사 리스크.",
+   "gs_note": "베트남 전력망 EPC 입찰에서 정면 경쟁 — GS건설은 해외 송전·변전 EPC와 결합한 컨소시엄 검토 필요.",
+   "official_url": "https://pc1group.vn/",
+   "sources": [
+    "https://pc1group.vn/",
+    "https://static2.vietstock.vn/vietstock/2026/4/23/20260420___pc1___annual_report_2025.pdf"
+   ]
+  },
+  "vn_ctd": {
+   "hq": "Ho Chi Minh City, 베트남",
+   "founded": null,
+   "core_segments": [
+    "건축(고층·상업·주거)",
+    "인프라",
+    "산업설비"
+   ],
+   "key_projects": [],
+   "competitive_edge": "베트남 최대 민간 건설사(HOSE: CTD, 2004) — FY2026 매출 VND 34.3T(+38%)·수주잔고 VND 70T, 고층·상업 프로젝트 트랙레코드.",
+   "gs_note": "베트남 건축·EPC 시장 경쟁 — GS건설은 고급 건축·플랜트 역량으로 차별화.",
+   "official_url": "https://coteccons.vn/",
+   "sources": [
+    "https://coteccons.vn/",
+    "https://www.wikidata.org/wiki/Q61130900"
+   ]
+  },
+  "vn_vcg": {
+   "hq": "Hanoi, 베트남",
+   "founded": 1988,
+   "core_segments": [
+    "건설(토목·교통)",
+    "부동산 개발",
+    "수력·발전",
+    "투자"
+   ],
+   "key_projects": [
+    "Nội Bài–Lào Cai 고속도로 (베트남)",
+    "Nội Bài 국제공항 T2 터미널 (베트남)",
+    "Nhật Tân 교량 (베트남, 하노이)"
+   ],
+   "competitive_edge": "베트남 국영 유래 종합 건설·부동산(1988 설립, HOSE: VCG) — 하노이 핵심 교통 인프라(노이바이 T2·뗀탄 교량·고속도로) 시공, FY2025 매출 VND 16.07T(+25%).",
+   "gs_note": "베트남 교통·부동산에서 경쟁 — GS건설은 EPC·신도시 개발 경험으로 협력.",
+   "official_url": "https://www.vinaconex.com.vn/",
+   "sources": [
+    "https://www.vinaconex.com.vn/",
+    "https://manufacturing.com.vn/en/verified-brands/tong-cong-ty-cp-xnk-xay-dung-viet-nam-vinaconex"
+   ]
+  },
+  "be_deme": {
+   "hq": "Zwijndrecht, 벨기에",
+   "founded": 1974,
+   "core_segments": [
+    "준설·매립",
+    "해상풍력(기초·케이블)",
+    "해양에너지",
+    "환경정화"
+   ],
+   "key_projects": [],
+   "competitive_edge": "벨기에 준설·해양 엔지니어링 글로벌 선두(1974, Euronext Brussels: DEME) — FY2025 매출 EUR 4.21B·영업이익 EUR 432.8M(10.4%), 해상풍력·준설 선단 세계적.",
+   "gs_note": "해상풍력·항만 준설에서 경쟁 — GS건설은 항만·수자원 EPC에 준설 파트너로 협력 가능.",
+   "official_url": "https://www.deme-group.com/",
+   "sources": [
+    "https://www.deme-group.com/",
+    "https://en.wikipedia.org/wiki/DEME",
+    "https://www.wikidata.org/wiki/Q2265286"
+   ]
+  },
+  "be_cfe": {
+   "hq": "Auderghem(브뤼셀), 벨기에",
+   "founded": 1880,
+   "core_segments": [
+    "건축·리노베이션",
+    "멀티테크닉(VMA·MOBIX)",
+    "부동산 개발(BPI)",
+    "투자"
+   ],
+   "key_projects": [],
+   "competitive_edge": "벨기에 건설·개발그룹(Euronext: CFE, 1880) — 아커만스앤반하렌 62.12% 지배·VINCI 12.11%, 건축·기술설비·부동산 3축, FY2025 매출 EUR 1.04bn.",
+   "gs_note": "벨기에·룩셈부르크 공공 인프라에서 경쟁 — GS건설은 유럽 진출 시 현지 파트너 후보.",
+   "official_url": "https://www.cfe.be/",
+   "sources": [
+    "https://www.cfe.be/",
+    "https://en.wikipedia.org/wiki/CFE_(Belgium)",
+    "https://www.wikidata.org/wiki/Q1137796"
+   ]
+  },
+  "me_acwa": {
+   "hq": "Riyadh, 사우디아라비아",
+   "founded": 2002,
+   "core_segments": [
+    "발전 IPP(태양광·CSP·풍력·가스)",
+    "담수화",
+    "수소·암모니아"
+   ],
+   "key_projects": [
+    "Mohammed bin Rashid Al Maktoum Solar Park (UAE, 태양광·CSP 단계별 개발)"
+   ],
+   "competitive_edge": "사우디 상장 IPP 개발·투자·운영사(TADAWUL: 2082, 2002, 리야드) — 14개국, 78.85GW 발전·담수 950만㎥/일, 투자·개발·소유·운영 모델의 EPC 발주자.",
+   "gs_note": "ACWA Power는 GS건설의 잠재 EPC 발주 고객 — 사우디·중동 태양광·담수·수소 프로젝트 입찰에서 EPC 파트너로 접근.",
+   "official_url": "https://www.acwapower.com/",
+   "sources": [
+    "https://www.acwapower.com/",
+    "https://en.wikipedia.org/wiki/ACWA_Power",
+    "https://www.wikidata.org/wiki/Q20850809"
+   ]
+  },
+  "rs_energoprojekt": {
+   "hq": "Belgrade, 세르비아",
+   "founded": 1951,
+   "core_segments": [
+    "수력·발전",
+    "산업플랜트",
+    "도로·인프라",
+    "건축"
+   ],
+   "key_projects": [],
+   "competitive_edge": "세르비아 대표 EPC·엔지니어링 그룹(1951, BELEX: ENHL, 베오그라드) — 수력발전·산업플랜트 트랙레코드, FY2025 영업이익 RSD 1.51B로 흑자전환.",
+   "gs_note": "세르비아·발칸 발전·인프라 EPC에서 경쟁 — GS건설은 설계·조달 EPC 역량으로 차별화.",
+   "official_url": "https://www.energoprojekt.rs/",
+   "sources": [
+    "https://www.energoprojekt.rs/",
+    "https://en.wikipedia.org/wiki/Energoprojekt_holding",
+    "https://www.wikidata.org/wiki/Q1341538"
+   ]
+  },
+  "rs_jedinstvo": {
+   "hq": "Sevojno(Užice), 세르비아",
+   "founded": 1947,
+   "core_segments": [
+    "산업설비(MEP·플랜트)",
+    "강구조",
+    "에너지",
+    "인프라"
+   ],
+   "key_projects": [],
+   "competitive_edge": "세르비아 Sevojno 기반 산업설비·에너지·인프라 시공(1947, BELEX: JESV), 국내 매출 비중 95%, FY2025 매출 RSD 8.07B(+7.1%).",
+   "gs_note": "발칸 플랜트 하도급·제작 파트너 후보 — 대형 EPC 경쟁력은 제한적.",
+   "official_url": "https://www.mppjedinstvo.co.rs/",
+   "sources": [
+    "https://www.mppjedinstvo.co.rs/",
+    "https://en.wikipedia.org/wiki/MPP_Jedinstvo",
+    "https://www.wikidata.org/wiki/Q3176362"
+   ]
+  },
+  "ch_implenia": {
+   "hq": "Opfikon(취리히), 스위스",
+   "founded": 2006,
+   "core_segments": [
+    "건축",
+    "토목·터널",
+    "부동산 개발",
+    "엔지니어링 서비스"
+   ],
+   "key_projects": [],
+   "competitive_edge": "스위스 최대 건설·토목 그룹(SIX: IMPN, 2006 합병) — 알프스 터널·인프라 터널링 강점, 스위스·독일·오스트리아·프랑스·북유럽, FY2025 매출 CHF 3.47B.",
+   "gs_note": "스위스·알프스 터널·철도 인프라에서 경쟁 — GS건설은 터널·토목 기술로 접근.",
+   "official_url": "https://www.implenia.com/",
+   "sources": [
+    "https://www.implenia.com/",
+    "https://en.wikipedia.org/wiki/Implenia",
+    "https://www.wikidata.org/wiki/Q685685"
+   ]
+  },
+  "sg_keppel": {
+   "hq": "Singapore, 싱가포르",
+   "founded": 1968,
+   "core_segments": [
+    "인프라(발전·폐자원·환경 EPC)",
+    "부동산",
+    "커넥티비티",
+    "펀드·자산운용"
+   ],
+   "key_projects": [],
+   "competitive_edge": "싱가포르 글로벌 자산운용·인프라 그룹(SGX: BN4, 1968) — 인프라 플랫폼에서 발전·폐자원·환경 EPC·운영, FY2025 매출 SGD 5.98B.",
+   "gs_note": "싱가포르·동남아 에너지·환경 EPC 발주·투자자 — GS건설은 폐자원·수소 플랜트 협력 후보.",
+   "official_url": "https://www.keppel.com/",
+   "sources": [
+    "https://www.keppel.com/",
+    "https://en.wikipedia.org/wiki/Keppel_Ltd.",
+    "https://www.wikidata.org/wiki/Q1585610"
+   ]
+  },
+  "sg_lumchang": {
+   "hq": "Singapore, 싱가포르",
+   "founded": null,
+   "core_segments": [
+    "건축",
+    "인테리어(핏아웃)",
+    "부동산 개발·투자"
+   ],
+   "key_projects": [],
+   "competitive_edge": "싱가포르 건설·인테리어·부동산 그룹(SGX: L19, 1940년대 창업, 1984 상장) — 싱가포르·말레이시아, FY2026 매출 SGD 645.9M(+40%).",
+   "gs_note": "싱가포르 건축·핏아웃 시장 경쟁 — GS건설의 동남아 진출 시 협력 후보.",
+   "official_url": "https://www.lumchang.com.sg/",
+   "sources": [
+    "https://www.lumchang.com.sg/",
+    "https://www.wikidata.org/wiki/Q11105840"
+   ]
+  },
+  "sg_hocklianseng": {
+   "hq": "Singapore, 싱가포르",
+   "founded": 1969,
+   "core_segments": [
+    "토목(지하철·고속도로)",
+    "건축",
+    "산업부지 개발"
+   ],
+   "key_projects": [
+    "Marina Bay Station 및 연결 터널 (싱가포르, Downtown Line Stage 1)",
+    "Marina Coastal Expressway — Marina Wharf 구간 (싱가포르)"
+   ],
+   "competitive_edge": "싱가포르 토목·건축 시공(1969 설립, SGX: J2T 2009 상장) — LTA 지하철·고속도로 공사 트랙레코드, FY2025 매출 SGD 186.3M.",
+   "gs_note": "싱가포르 LTA 지하철·토목 입찰에서 경쟁 — GS건설은 대형 터널·교통 EPC로 접근.",
+   "official_url": "https://hlsgroup.com.sg/",
+   "sources": [
+    "https://hlsgroup.com.sg/",
+    "https://www.wikidata.org/wiki/Q17030084"
+   ]
+  },
+  "sg_soilbuild": {
+   "hq": "Singapore, 싱가포르",
+   "founded": 1976,
+   "core_segments": [
+    "산업·상업 건축",
+    "주거 건축",
+    "설계·시공",
+    "프리캐스트"
+   ],
+   "key_projects": [],
+   "competitive_edge": "싱가포르 산업·주거 건축 시공(1976 설립, SGX: ZQM) — FY2025 매출 SGD 590.7M(+51%)·순이익 +126%, 설계·시공·프리캐스트 수직결합.",
+   "gs_note": "싱가포르 건축 하도급·파트너 후보 — 대형 EPC 경쟁 상대는 아님.",
+   "official_url": "https://www.soilbuildconstruction.com/",
+   "sources": [
+    "https://www.soilbuildconstruction.com/",
+    "https://www.soilbuildconstruction.com/corporate-information"
+   ]
+  },
+  "me_nmdc": {
+   "hq": "Abu Dhabi, 아랍에미리트",
+   "founded": 1976,
+   "core_segments": [
+    "해상·육상 에너지 EPC(NMDC Energy)",
+    "준설·매립(NMDC D&M)",
+    "해양 엔지니어링",
+    "프리캐스트(NMDC Infra)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "UAE 아부다비 EPC·해양 준설 그룹(ADX: NMDC; NPCC 1973·NMDC 1976 → 2022 그룹 통합) — FY2025 매출 AED 28.81B(+10%)·순이익 AED 4.00B, NMDC Energy(ADX: NMDCENR) 보유.",
+   "gs_note": "중동 해상 EPC·준설 입찰에서 정면 경쟁 — GS건설은 육상 플랜트·교통 인프라에 집중.",
+   "official_url": "https://www.nmdc-group.com/",
+   "sources": [
+    "https://www.nmdc-group.com/",
+    "https://www.nmdc-group.com/en/about-us/"
+   ]
+  },
+  "ar_ieb": {
+   "hq": "Buenos Aires, 아르헨티나",
+   "founded": 1968,
+   "core_segments": [
+    "건축(개발사업)",
+    "도로·교통 인프라",
+    "수리·위생",
+    "원전 토목",
+    "철도·지하철"
+   ],
+   "key_projects": [
+    "Central Nuclear Atucha II 토목·수리 (아르헨티나, 1981)",
+    "Torre Catalinas (아르헨티나, 2015)",
+    "Viaducto FFCC Belgrano Sur (아르헨티나, 2021)"
+   ],
+   "competitive_edge": "아르헨티나 상장 건설사(1968 DYCASA 창업, BYMA: IEB, 2024년 Grupo IEB 피인수·사명 변경) — 55년+·200여 공사·15개주 수행, 2025년 매출 97.3%가 단일 개발사업(Puerto Nizuc)으로 집중.",
+   "gs_note": "아르헨티나 시장 진입 시 현지 법인 후보이나 단일 프로젝트 집중 리스크 큼.",
+   "official_url": "https://iebc.com.ar/",
+   "sources": [
+    "https://iebc.com.ar/"
+   ]
+  },
+  "uk_balfour": {
+   "hq": "London, 영국",
+   "founded": 1909,
+   "core_segments": [
+    "인프라(교통·에너지)",
+    "건설서비스",
+    "지원서비스",
+    "인프라 투자"
+   ],
+   "key_projects": [],
+   "competitive_edge": "영국·미국·홍콩(감몬) 인프라 그룹(FTSE 100: BBY, 1909, 런던) — FY2025 매출 GBP 10.77B(+8%)·수주잔고 GBP 22.7B, 인프라 투자 포트폴리오 보유.",
+   "gs_note": "영·미 교통·에너지 인프라에서 정면 경쟁 — GS건설은 기술 제안·EDCF 연계로 차별화.",
+   "official_url": "https://www.balfourbeatty.com/",
+   "sources": [
+    "https://www.balfourbeatty.com/",
+    "https://en.wikipedia.org/wiki/Balfour_Beatty",
+    "https://www.wikidata.org/wiki/Q804920"
+   ]
+  },
+  "uk_morgan_sindall": {
+   "hq": "London, 영국",
+   "founded": 1977,
+   "core_segments": [
+    "핏아웃",
+    "건설서비스",
+    "파트너십(주택·인프라)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "영국 공공·민간 턴키·재생 건설사(LSE: MGNS, 1977, 런던, 약 6,700명) — FY2025 매출 GBP 5.02bn·영업이익 +39%·secured workload GBP 11.97bn.",
+   "gs_note": "영국 건축·재생 사업 경쟁 — GS건설은 해외 시장에서 직접 경쟁 낮음.",
+   "official_url": "https://www.morgansindall.com/",
+   "sources": [
+    "https://www.morgansindall.com/",
+    "https://en.wikipedia.org/wiki/Morgan_Sindall",
+    "https://www.wikidata.org/wiki/Q6911836"
+   ]
+  },
+  "uk_galliford_try": {
+   "hq": "London, 영국",
+   "founded": 1908,
+   "core_segments": [
+    "건축",
+    "인프라(상하수도·고속도로)",
+    "PPP"
+   ],
+   "key_projects": [],
+   "competitive_edge": "영국 공공·규제 인프라 계약업체(LSE: GFT, 1908) — AMP8 상하수도·고속도로·교육·국방, FY2026 매출 GBP 1.93bn·수주잔고 GBP 4.3bn.",
+   "gs_note": "영국 상하수도·도로 자산관리(AMP8) 시장 경쟁 — GS건설의 수처리·인프라 역량과 접점.",
+   "official_url": "https://www.gallifordtry.co.uk/",
+   "sources": [
+    "https://www.gallifordtry.co.uk/",
+    "https://en.wikipedia.org/wiki/Galliford_Try",
+    "https://www.wikidata.org/wiki/Q5519051"
+   ]
+  },
+  "uk_costain": {
+   "hq": "Maidenhead, 영국",
+   "founded": 1865,
+   "core_segments": [
+    "교통(철도·도로)",
+    "천연자원(에너지·국방·수자원)"
+   ],
+   "key_projects": [
+    "HS2 (영국, Skanska·Costain·STRABAG JV 참여)"
+   ],
+   "competitive_edge": "영국 장기 프레임워크·타깃코스트 계약 중심(LSE: COST, 1865) — HS2·수자원·에너지, FY2025 매출 GBP 1.05bn(HS2 일정 조정으로 -16.4%).",
+   "gs_note": "영국 철도·수자원 인프라에서 경쟁 — GS건설은 턴키 시공 중심으로 차별화.",
+   "official_url": "https://www.costain.com/",
+   "sources": [
+    "https://www.costain.com/",
+    "https://en.wikipedia.org/wiki/Costain_Group",
+    "https://www.wikidata.org/wiki/Q5174993"
+   ]
+  },
+  "uk_kier": {
+   "hq": "Manchester, 영국",
+   "founded": 1928,
+   "core_segments": [
+    "인프라",
+    "건설",
+    "부동산"
+   ],
+   "key_projects": [],
+   "competitive_edge": "영국 인프라·건설 그룹(LSE: KIE, 1928, 맨체스터) — FY2026 매출 GBP 4.35bn(+7.5%)·수주잔고 GBP 11.9bn 사상 최고.",
+   "gs_note": "영국 공공 건축·인프라 입찰 경쟁 — GS건설은 해외 EPC·고급 건축으로 접근.",
+   "official_url": "https://www.kier.co.uk/",
+   "sources": [
+    "https://www.kier.co.uk/",
+    "https://en.wikipedia.org/wiki/Kier_Group",
+    "https://www.wikidata.org/wiki/Q3196454"
+   ]
+  },
+  "uz_uzel": {
+   "hq": "Tashkent, 우즈베키스탄",
+   "founded": 1941,
+   "core_segments": [
+    "전력기기(개폐장치·변압기)",
+    "전력설비 EPC(변전소·송전)",
+    "0.4–500kV 턴키"
+   ],
+   "key_projects": [],
+   "competitive_edge": "우즈베키스탄 전력기기 제조+전력 EPC 상장사(UZSE: UZEL, 1941년 기원, 타슈켄트; 85년 제조 경력) — 0.4~500kV 변전소 턴키, AIIB·ADB·World Bank 조달 낙찰 이력, FY2025 매출 UZS 1,782.7B.",
+   "gs_note": "CIS 송배전 EPC에서 기자재·시공 파트너 후보 — GS건설은 EDCF·ADB 연계 발주에서 협력 가능.",
+   "official_url": "https://uzea.uz/en",
+   "sources": [
+    "https://uzea.uz/en"
+   ]
+  },
+  "it_saipem": {
+   "hq": "Milan, 이태리",
+   "founded": 1956,
+   "core_segments": [
+    "해상·해저 파이프라인",
+    "LNG·가스 플랜트",
+    "해상풍력",
+    "드릴링·FSRU"
+   ],
+   "key_projects": [
+    "Blue Stream 가스파이프라인 (흑해·러시아–튀르키예, 1999–2002 — Saipem 7000 심해 J-lay)",
+    "Coral South FLNG 시추·완결 (모잠비크, Saipem 12000 리그 — 6개 해저 생산정)"
+   ],
+   "competitive_edge": "이태리 해상·LNG EPC 글로벌(Euronext Milan: SPM, 1956, 밀라노) — FY2025 매출 EUR 15.5B(+6.5%)·EBIT EUR 679M·순이익 EUR 310M, 2026년 S&P BBB-로 투자등급 복귀.",
+   "gs_note": "해상 가스·해저관로·해상풍력에서 정면 경쟁 — GS건설은 육상 플랜트·해상풍력 기초로 보완.",
+   "official_url": "https://www.saipem.com/",
+   "sources": [
+    "https://www.saipem.com/",
+    "https://en.wikipedia.org/wiki/Saipem",
+    "https://www.wikidata.org/wiki/Q2213203",
+    "https://www.saipem.com/en/saipem-worldwide-projects/blue-stream-gas-pipeline",
+    "https://www.eni.com/content/dam/enicom/documents/ita/azioni/attivita-mondo/mozambico/mediakit/ENI_Coral_FLNG_2021_ESE_WEB.pdf"
+   ]
+  },
+  "in_ircon": {
+   "hq": "New Delhi, 인도",
+   "founded": 1976,
+   "core_segments": [
+    "철도(인도·해외)",
+    "고속도로·교량",
+    "송배전",
+    "건축"
+   ],
+   "key_projects": [],
+   "competitive_edge": "인도 철도부 산하 Navratna PSU(1976 설립, NSE: IRCON, 철도부 65.17% 보유) — 인도·해외 철도 EPC 트랙레코드, FY26 매출 INR 9,071cr·순이익 INR 592cr.",
+   "gs_note": "인도·아프리카 철도 EPC에서 경쟁 — GS건설은 EDCF 연계 아프리카·아시아 철도 EPC로 접근.",
+   "official_url": "https://www.ircon.org/",
+   "sources": [
+    "https://www.ircon.org/",
+    "https://en.wikipedia.org/wiki/Ircon_International",
+    "https://www.wikidata.org/wiki/Q5973433"
+   ]
+  },
+  "in_dbl": {
+   "hq": "Bhopal, 인도",
+   "founded": 1987,
+   "core_segments": [
+    "도로 EPC·HAM",
+    "광산(MDO)",
+    "관개",
+    "송전"
+   ],
+   "key_projects": [],
+   "competitive_edge": "인도 도로 EPC 대형사(1987 설립, NSE: DBL, 보팔) — FY26 매출 INR 8,984cr·EBIT 마진 16.3%, 광산·관개·송전으로 다변화.",
+   "gs_note": "인도 도로 EPC 입찰에서 경쟁 — GS건설은 인도 내 직접 경쟁보다 제3국 인프라.",
+   "official_url": "https://dilipbuildcon.com/",
+   "sources": [
+    "https://dilipbuildcon.com/",
+    "https://en.wikipedia.org/wiki/Dilip_Buildcon",
+    "https://www.wikidata.org/wiki/Q108131546"
+   ]
+  },
+  "in_hginfra": {
+   "hq": "Jaipur, 인도",
+   "founded": 2003,
+   "core_segments": [
+    "도로 EPC·HAM",
+    "철도·메트로",
+    "태양광·BESS",
+    "송배전(T&D)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "인도 도로 EPC/HAM 중심에서 철도·BESS·태양광·T&D로 다변화(2003 설립, NSE: HGINFRA, 자이푸르) — FY26 매출 INR 5,235cr·EBIT 마진 16.2%, 15개주+ 수행.",
+   "gs_note": "인도 도로·태양광 EPC에서 경쟁 — GS건설은 BESS·송전 분야 협력 가능.",
+   "official_url": "https://www.hginfra.com/",
+   "sources": [
+    "https://www.hginfra.com/",
+    "https://www.hginfra.com/intro"
+   ]
+  },
+  "in_ashoka": {
+   "hq": "Nashik, 인도",
+   "founded": 1976,
+   "core_segments": [
+    "도로 EPC/BOT·HAM",
+    "송배전",
+    "철도"
+   ],
+   "key_projects": [],
+   "competitive_edge": "인도 도로 EPC·BOT·HAM 통합 플레이어(1976년부터, NSE: ASHOKA, 나시크) — FY26 매출 INR 7,520cr·EBIT 22.9%(자산매각이익 포함), NHAI 입찰참여 정지처분 소송 중.",
+   "gs_note": "인도 도로 입찰에서 경쟁 — GS건설과의 직접 경쟁은 제한적.",
+   "official_url": "https://www.ashokabuildcon.com/",
+   "sources": [
+    "https://www.ashokabuildcon.com/"
+   ]
+  },
+  "in_pnc": {
+   "hq": "Agra, 인도",
+   "founded": 1999,
+   "core_segments": [
+    "도로 EPC·HAM",
+    "광산",
+    "수자원"
+   ],
+   "key_projects": [],
+   "competitive_edge": "인도 도로 EPC/HAM·광산·수자원(1999, NSE: PNCINFRA) — FY26 매출 INR 5,368cr·EBIT 18.9%; NHAI 3년 입찰배제 통보로 리스크.",
+   "gs_note": "인도 도로 EPC 경쟁사 — GS건설의 지리적 직접 경쟁은 낮음.",
+   "official_url": "https://www.pncinfratech.com/",
+   "sources": [
+    "https://www.pncinfratech.com/"
+   ]
+  },
+  "in_swsol": {
+   "hq": "Mumbai, 인도",
+   "founded": null,
+   "core_segments": [
+    "태양광 EPC",
+    "BESS EPC",
+    "남아공·중동·호주"
+   ],
+   "key_projects": [],
+   "competitive_edge": "인도·남아프리카 태양광·BESS EPC(Reliance 계열, NSE: SWSOLAR) — 30개국+ 프로젝트, FY26 매출 INR 7,548cr(+20%)·순손실.",
+   "gs_note": "태양광 EPC에서 경쟁 — GS건설은 신재생 EPC 파트너로 협력 여지.",
+   "official_url": "https://www.sterlingandwilson.com/",
+   "sources": [
+    "https://www.sterlingandwilson.com/",
+    "https://en.wikipedia.org/wiki/Sterling_&_Wilson",
+    "https://www.wikidata.org/wiki/Q135512170"
+   ]
+  },
+  "in_power_mech": {
+   "hq": "Hyderabad, 인도",
+   "founded": 1999,
+   "core_segments": [
+    "발전설비 ETC(설치·시운전)",
+    "O&M",
+    "토목·EPC",
+    "광산 MDO"
+   ],
+   "key_projects": [],
+   "competitive_edge": "인도 발전설비 설치·시험·시운전·O&M 1위급(1999, NSE: POWERMECH, 하이데라바드) — MDO 2건(KBP·Tasra) 포함 수주잔고 INR 55,151cr, FY26 매출 INR 6,062cr(+16%).",
+   "gs_note": "인도 발전소 ETC·O&M 경쟁·파트너 후보 — GS건설은 EPC와 O&M 결합 패키지로 접근.",
+   "official_url": "https://powermechprojects.com/",
+   "sources": [
+    "https://powermechprojects.com/"
+   ]
+  },
+  "id_jayakonstruksi": {
+   "hq": "Jakarta, 인도네시아",
+   "founded": null,
+   "core_segments": [
+    "건축·인프라",
+    "부동산",
+    "해양·교량"
+   ],
+   "key_projects": [],
+   "competitive_edge": "인도네시아 Jaya Group 건설 계열 상장사(IDX: JKON) — 인프라·건축·부동산, FY2025 매출 IDR 3.85T.",
+   "gs_note": "인도네시아 건설 시장 현지 파트너 후보 — GS건설은 플랜트·교통 EPC로 접근.",
+   "official_url": "https://www.jayakonstruksi.com/",
+   "sources": [
+    "https://www.jayakonstruksi.com/",
+    "https://www.wikidata.org/wiki/Q96100351"
+   ]
+  },
+  "zw_masimba": {
+   "hq": "Harare, 짐바브웨",
+   "founded": 1951,
+   "core_segments": [
+    "도로·토목",
+    "건축",
+    "광산 인프라",
+    "골재",
+    "부동산"
+   ],
+   "key_projects": [],
+   "competitive_edge": "짐바브웨 상장 건설·엔지니어링 그룹(ZSE: MSHL, 1934년 기원·1951 등록, 하라레) — 도로·토목·건축·광산·골재, FY2025 매출 US$61.5m·오더북 US$278m(매출 4.5배), 민간 비중 54%.",
+   "gs_note": "짐바브웨 인프라(EDCF·AfDB)에서 현지 파트너 후보 — 규모 제한.",
+   "official_url": "https://masimbagroup.com/",
+   "sources": [
+    "https://masimbagroup.com/",
+    "https://masimbagroup.com/faqs/"
+   ]
+  },
+  "ca_wsp": {
+   "hq": "Montreal, 캐나다",
+   "founded": 1959,
+   "core_segments": [
+    "교통",
+    "수자원·환경",
+    "에너지",
+    "빌딩·첨단제조",
+    "자문"
+   ],
+   "key_projects": [],
+   "competitive_edge": "캐나다 몬트리올 글로벌 엔지니어링·설계(TSX: WSP, 1959, 약 74,400명·500개 사무소) — FY2025 매출 C$18.29B(+13.1%), Parsons Brinckerhoff 인수로 세계 최대급.",
+   "gs_note": "설계·PM 시장의 글로벌 강자 — GS건설과 설계-시공 팀업 가능, 직접 경쟁은 제한적.",
+   "official_url": "https://www.wsp.com/",
+   "sources": [
+    "https://www.wsp.com/",
+    "https://en.wikipedia.org/wiki/WSP_Global",
+    "https://www.wikidata.org/wiki/Q1333162"
+   ]
+  },
+  "co_conconcreto": {
+   "hq": "Medellín, 콜롬비아",
+   "founded": 1961,
+   "core_segments": [
+    "인프라(공항·교통)",
+    "건축(병원·산업·상업)",
+    "주거 개발",
+    "양허·투자"
+   ],
+   "key_projects": [],
+   "competitive_edge": "콜롬비아 건설·투자사(1961, BVC: CONCONCRETO, 메데인) — 62년+·2,600여 공사 수행, 콜롬비아·파나마·미국(플로리다) 사업, FY2025 매출 COP 617.5B·수주잔고 COP 2.1조.",
+   "gs_note": "콜롬비아·중남미 인프라에서 현지 파트너 후보 — GS건설은 교통·수처리 EPC로 접근.",
+   "official_url": "https://conconcreto.com/",
+   "sources": [
+    "https://conconcreto.com/",
+    "https://conconcreto.com/nosotros/"
+   ]
+  },
+  "tw_ruentex_eng": {
+   "hq": "Taipei, 타이완",
+   "founded": null,
+   "core_segments": [
+    "민간 건축·공장·주택",
+    "프리캐스트",
+    "BIM"
+   ],
+   "key_projects": [],
+   "competitive_edge": "타이완 루엔텍스 그룹 건설 계열(TWSE: 2597, 2010 상장, 타이베이) — 민간 건축·공장·주택, 프리캐스트·BIM 강점, 2025 매출 NT$31.48bn(+20%).",
+   "gs_note": "타이완 반도체 공장·건축 시장 경쟁 — GS건설은 첨단 제조시설 EPC로 접근.",
+   "official_url": "https://www.rtc.com.tw/",
+   "sources": [
+    "https://www.rtc.com.tw/",
+    "https://www.wikidata.org/wiki/Q141888339",
+    "https://wwwc.twse.com.tw/pdf/en/2597_en.pdf"
+   ]
+  },
+  "tw_continental": {
+   "hq": "Taipei, 타이완",
+   "founded": 2010,
+   "core_segments": [
+    "건설(Continental Engineering)",
+    "부동산 개발",
+    "환경·수처리(HDEC)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "타이완 상장 지주(2010, TWSE: 3703; 1945년 Continental Engineering 기원) — 건설·부동산·수처리 3부문, 2025 매출 NT$34.38bn·대만 매출 비중 96.7%.",
+   "gs_note": "타이완 수처리·건설 입찰에서 경쟁·파트너 후보 — GS건설은 수처리·플랜트로 접근.",
+   "official_url": "https://www.continental-holdings.com/",
+   "sources": [
+    "https://www.continental-holdings.com/",
+    "https://www.continental-holdings.com/en/"
+   ]
+  },
+  "tr_gesan": {
+   "hq": "Ankara, 튀르키예",
+   "founded": 1999,
+   "core_segments": [
+    "전력설비 제조",
+    "태양광·ESS EPC",
+    "변압기(Europower)",
+    "변전소"
+   ],
+   "key_projects": [
+    "Konya Karapınar YEKA-1 1,300MW 태양광 (튀르키예, 전기공사 — 세계 최대급 태양광)"
+   ],
+   "competitive_edge": "튀르키예 전력설비·태양광·ESS EPC 및 변압기 제조(1999, BIST: GESAN, 앙카라) — 태양광 1,000MW 자체 시공, 풍력 3,500MW+, 고압 변전소 수백기, 80개국 수출·1,000여 명.",
+   "gs_note": "튀르키예·중동·아프리카 태양광·변전소 EPC에서 경쟁 — GS건설은 기자재 조달 파트너로도 협력 가능.",
+   "official_url": "https://girisimelk.com.tr/",
+   "sources": [
+    "https://girisimelk.com.tr/",
+    "https://girisimelk.com.tr/en/hakkimizda-genel-bakis.php"
+   ]
+  },
+  "pe_aenza": {
+   "hq": "Lima, 페루",
+   "founded": 1933,
+   "core_segments": [
+    "인프라 양허",
+    "건설",
+    "에너지(발전·광산 서비스)",
+    "수도·고속도로 O&M"
+   ],
+   "key_projects": [],
+   "competitive_edge": "페루 최고(最古)·최대 인프라·건설 그룹(BVL: AENZAC1, 1933, 리마; 구 Graña y Montero, 2020년 사명 변경) — 양허·에너지·광산 서비스, FY2025 매출 S/1,767.5M.",
+   "gs_note": "페루 인프라(도로·수도) 양허에서 경쟁 — GS건설은 정부 발주 EPC·플랜트로 접근.",
+   "official_url": "https://www.aenza.com.pe/",
+   "sources": [
+    "https://www.aenza.com.pe/",
+    "https://en.wikipedia.org/wiki/Aenza",
+    "https://www.wikidata.org/wiki/Q5596984"
+   ]
+  },
+  "fi_yit": {
+   "hq": "Helsinki, 핀란드",
+   "founded": 1940,
+   "core_segments": [
+    "주거 개발·건설",
+    "비주거 건축",
+    "인프라(도로·기초)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "핀란드 최대 건설사(1940, Nasdaq Helsinki: YIT) — 주거·비주거·인프라, 북유럽 8개국, FY2025 매출 EUR 1.76bn·수주잔고 보유.",
+   "gs_note": "핀란드·동유럽 주거·인프라에서 경쟁 — GS건설과의 직접 경쟁은 낮음.",
+   "official_url": "https://www.yit.fi/",
+   "sources": [
+    "https://www.yit.fi/",
+    "https://en.wikipedia.org/wiki/YIT",
+    "https://www.wikidata.org/wiki/Q2300228"
+   ]
+  },
+  "ph_dmci": {
+   "hq": "Makati(메트로 마닐라), 필리핀",
+   "founded": 1995,
+   "core_segments": [
+    "건설(D.M. Consunji)",
+    "발전(Semirara)",
+    "수도(Maynilad 지분)",
+    "부동산",
+    "채광",
+    "시멘트"
+   ],
+   "key_projects": [],
+   "competitive_edge": "필리핀 다각화 그룹(PSE: DMC, 1995 지주사 설립, 마카티; D.M. Consunji 1954년 기원) — 건설·발전·수도·광업·부동산, FY25 매출 PHP 108.65B(+6%).",
+   "gs_note": "필리핀 EDCF·ADB 인프라에서 건설 계열(DMCI)과 경쟁·협력 가능.",
+   "official_url": "https://www.dmciholdings.com/",
+   "sources": [
+    "https://www.dmciholdings.com/",
+    "https://edge.pse.com.ph/companyInformation/form.do?cmpy_id=188"
+   ]
+  },
+  "au_downer": {
+   "hq": "Sydney, 호주",
+   "founded": 1933,
+   "core_segments": [
+    "교통(철도·도로)",
+    "에너지·유틸리티",
+    "시설관리",
+    "광업 서비스"
+   ],
+   "key_projects": [],
+   "competitive_edge": "호주·뉴질랜드 교통·에너지·유틸리티 서비스 대형사(ASX: DOW, 1933, 시드니, 약 26,000명) — FY25 매출 A$10.48B·EBIT A$283.2M(+56.9%).",
+   "gs_note": "호주 자산유지·교통 서비스에서 경쟁 — GS건설은 신규 건설 EPC로 포지션 분리.",
+   "official_url": "https://www.downergroup.com/",
+   "sources": [
+    "https://www.downergroup.com/",
+    "https://en.wikipedia.org/wiki/Downer_Group",
+    "https://www.wikidata.org/wiki/Q5303114"
+   ]
+  },
+  "hk_build_king": {
+   "hq": "홍콩",
+   "founded": 1980,
+   "core_segments": [
+    "토목·건축(홍콩 정부)",
+    "환경시설(중국 본토)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "홍콩 상장 토목·건축 시공사(HKEX: 0240, 1980 설립) — 정부 토목·건축 공사 중심, 2025 매출 HK$13.84bn(-4%)·지배순이익 HK$0.45bn.",
+   "gs_note": "홍콩 공공 토목 입찰에서 경쟁 — GS건설은 해외 시장에서 직접 경쟁 낮음.",
+   "official_url": "https://www.buildking.hk/",
+   "sources": [
+    "https://www.buildking.hk/",
+    "https://www.wikidata.org/wiki/Q7256174"
+   ]
+  },
+  "hk_aai": {
+   "hq": "홍콩",
+   "founded": 1968,
+   "core_segments": [
+    "토목·건축(Chun Wo)",
+    "전문서비스",
+    "헬스케어"
+   ],
+   "key_projects": [],
+   "competitive_edge": "홍콩 상장 인프라 그룹(HKEX: 0711) — Chun Wo 브랜드(1968)로 공공 토목·건축, FY2026 매출 HK$9.92bn(+9.5%).",
+   "gs_note": "홍콩 공공 인프라 입찰 경쟁 — GS건설은 기술·규모로 차별화.",
+   "official_url": "https://www.chunwo.com/",
+   "sources": [
+    "https://www.chunwo.com/",
+    "https://en.wikipedia.org/wiki/Chun_Wo_Development_Holdings",
+    "https://www.wikidata.org/wiki/Q110537776"
+   ]
+  },
+  "hk_able": {
+   "hq": "홍콩(Kwun Tong)",
+   "founded": 1976,
+   "core_segments": [
+    "건축(공공)",
+    "RMAA",
+    "파일링",
+    "프리캐스트"
+   ],
+   "key_projects": [
+    "No.7 Lai Yip Street 재개발 (홍콩 Kwun Tong, 2026 완공 — 자사 신사옥)"
+   ],
+   "competitive_edge": "홍콩 상장 건축 메인컨트랙터(HKEX: 1627, 1976 설립) — 공공 건축 중심, FY2026 매출 HK$9.18bn(+15.2%)·잔여 수주잔고 HK$25.0bn.",
+   "gs_note": "홍콩 건축 시장 경쟁·하도급 후보 — GS건설과 직접 경쟁 제한적.",
+   "official_url": "https://www.ableeng.com.hk/",
+   "sources": [
+    "https://www.ableeng.com.hk/",
+    "https://www.ableeng.com.hk/eng/home"
+   ]
+  },
+  "gr_metlen": {
+   "hq": "Marousi(아테네), 그리스",
+   "founded": 1990,
+   "core_segments": [
+    "에너지(발전·재생에너지·EPC)",
+    "금속(알루미늄)",
+    "인프라·양허"
+   ],
+   "key_projects": [],
+   "competitive_edge": "그리스 에너지·금속 그룹(Mytilineos에서 2024년 사명 변경, ATHEX·LSE: METLEN, 1990) — EPC·재생에너지·금속 수직결합, FY2025 매출 EUR 5.9bn대.",
+   "gs_note": "그리스·동남유럽 태양광·발전 EPC에서 경쟁 — GS건설은 플랜트 EPC로 접근.",
+   "official_url": "https://www.metlengroup.com/",
+   "sources": [
+    "https://www.metlengroup.com/",
+    "https://en.wikipedia.org/wiki/Metlen_Energy_&_Metals",
+    "https://www.wikidata.org/wiki/Q1605646"
+   ]
+  },
+  "za_wbho": {
+   "hq": "Sandton(요하네스버그), 남아프리카공화국",
+   "founded": 1970,
+   "core_segments": [
+    "건축",
+    "토목·도로",
+    "영국(건축·토목)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "남아공 최대 건설사(JSE: WBO, 1970, 샌튼) — 아프리카 12개국+영국, 약 10,000명, FY2026 매출 R28.33B·수주잔고 R37.57B.",
+   "gs_note": "남아공·사하라이남 대형 인프라 입찰에서 정면 경쟁 — GS건설은 플랜트·수자원 EPC로 차별화.",
+   "official_url": "https://www.wbho.co.za/",
+   "sources": [
+    "https://www.wbho.co.za/",
+    "https://en.wikipedia.org/wiki/WBHO",
+    "https://www.wikidata.org/wiki/Q135185186"
+   ]
+  },
+  "za_aeg": {
+   "hq": "Johannesburg, 남아프리카공화국",
+   "founded": null,
+   "core_segments": [
+    "인프라(호주·NZ·동남아 — McConnell Dowell)",
+    "건축(Built Environs)",
+    "광업(Moolmans)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "남아공 Aveng(JSE: AEG) — 호주 McConnell Dowell·Built Environs·Moolmans 보유(호주·NZ·동남아·남아공), 기능통화 AUD, FY2026 매출 A$2.30B.",
+   "gs_note": "호주·동남아 인프라(McConnell Dowell)에서 경쟁 — GS건설은 교통·수자원 EPC로 접근.",
+   "official_url": "https://www.aveng.co.za/",
+   "sources": [
+    "https://www.aveng.co.za/",
+    "https://en.wikipedia.org/wiki/Aveng",
+    "https://www.wikidata.org/wiki/Q24234048"
+   ]
+  },
+  "nl_heijmans": {
+   "hq": "Rosmalen, 네덜란드",
+   "founded": 1923,
+   "core_segments": [
+    "주거",
+    "비주거",
+    "인프라(연결)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "네덜란드 주거·인프라 건설사(Euronext Amsterdam: HEIJM, 1923, 로스말런) — FY2025 매출 EUR 2.77B·EBIT EUR 162.2M(5.9%)·수주잔고 EUR 3.68B(+34%).",
+   "gs_note": "네덜란드 공공 인프라·주거에서 경쟁 — GS건설은 유럽 진출 시 파트너 후보.",
+   "official_url": "https://www.heijmans.nl/",
+   "sources": [
+    "https://www.heijmans.nl/",
+    "https://en.wikipedia.org/wiki/Heijmans",
+    "https://www.wikidata.org/wiki/Q572770"
+   ]
+  },
+  "no_af_gruppen": {
+   "hq": "Oslo, 노르웨이",
+   "founded": 1985,
+   "core_segments": [
+    "토목",
+    "건설",
+    "에너지·환경",
+    "부동산",
+    "해양(Offshore)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "노르웨이 3위 건설·환경·해양 EPC(1985, Oslo Børs: AFG) — FY2025 매출 NOK 31.99B(+4.4%)·EBIT NOK 1,662M·수주잔고 NOK 44.7bn.",
+   "gs_note": "노르웨이 해양·에너지·환경 프로젝트에서 경쟁·파트너 후보 — GS건설은 해상풍력·수소로 접근.",
+   "official_url": "https://afgruppen.no/",
+   "sources": [
+    "https://afgruppen.no/",
+    "https://en.wikipedia.org/wiki/AF_Gruppen",
+    "https://www.wikidata.org/wiki/Q3743456"
+   ]
+  },
+  "no_veidekke": {
+   "hq": "Oslo, 노르웨이",
+   "founded": 1936,
+   "core_segments": [
+    "건설(노르웨이·스웨덴)",
+    "인프라",
+    "덴마크",
+    "아스팔트·골재"
+   ],
+   "key_projects": [],
+   "competitive_edge": "노르웨이 최대 건설·인프라(1936, Oslo Børs: VEI) — 북유럽 4개국, FY2025 매출 NOK 43.14B·EBIT 4.5%·수주잔고 NOK 47.3bn.",
+   "gs_note": "북유럽 건설 경쟁 — GS건설의 직접 경쟁은 제한적.",
+   "official_url": "https://www.veidekke.no/",
+   "sources": [
+    "https://www.veidekke.no/",
+    "https://en.wikipedia.org/wiki/Veidekke",
+    "https://www.wikidata.org/wiki/Q7918631"
+   ]
+  },
+  "no_aker_solutions": {
+   "hq": "Fornebu(오슬로), 노르웨이",
+   "founded": 2004,
+   "core_segments": [
+    "해상 석유가스 설계·EPC",
+    "해상풍력",
+    "CCS",
+    "라이프사이클 서비스"
+   ],
+   "key_projects": [],
+   "competitive_edge": "노르웨이 해상·에너지 설계·EPC(2004 재편, Oslo Børs: AKSO, 포네부) — FY2025 매출 NOK 63.2B(+18.8%)·EBIT 5.6%·수주잔고 확대.",
+   "gs_note": "노르웨이 해상·CCS·해상풍력 EPC에서 정면 경쟁 — GS건설은 육상 플랜트·해상풍력 기초로 보완.",
+   "official_url": "https://www.akersolutions.com/",
+   "sources": [
+    "https://www.akersolutions.com/",
+    "https://en.wikipedia.org/wiki/Aker_Solutions",
+    "https://www.wikidata.org/wiki/Q417431"
+   ]
+  },
+  "nz_fletcher": {
+   "hq": "Auckland, 뉴질랜드",
+   "founded": 2001,
+   "core_segments": [
+    "건자재·제조",
+    "건설",
+    "배관·플라스틱",
+    "개발"
+   ],
+   "key_projects": [],
+   "competitive_edge": "뉴질랜드 최대 건자재·건설 그룹(NZX/ASX: FBU, 2001, 오클랜드) — FY25 계속영업 매출 NZ$7.0B·statutory 순손실 -NZ$419M, 2025년 NZ$679M 유상증자.",
+   "gs_note": "뉴질랜드 건설·건자재 시장 경쟁 — GS건설과 직접 경쟁 낮음.",
+   "official_url": "https://www.fletcherbuilding.co.nz/",
+   "sources": [
+    "https://www.fletcherbuilding.co.nz/",
+    "https://en.wikipedia.org/wiki/Fletcher_Building",
+    "https://www.wikidata.org/wiki/Q246946"
+   ]
+  },
+  "dk_mt_hojgaard": {
+   "hq": "Gladsaxe(코펜하겐), 덴마크",
+   "founded": 2001,
+   "core_segments": [
+    "건설",
+    "토목",
+    "리모델링",
+    "서비스"
+   ],
+   "key_projects": [],
+   "competitive_edge": "덴마크 건설사(Nasdaq Copenhagen: MTHH, 2001 합병 — MT Højgaard Danmark·Enemærke & Petersen) — FY2025 매출 DKK 10.23bn·EBIT 4.2%.",
+   "gs_note": "덴마크 공공 건설 경쟁 — GS건설과 직접 경쟁 낮음.",
+   "official_url": "https://mth.com/",
+   "sources": [
+    "https://mth.com/",
+    "https://en.wikipedia.org/wiki/MT_Højgaard",
+    "https://www.wikidata.org/wiki/Q12325556"
+   ]
+  },
+  "my_suncon": {
+   "hq": "Subang Jaya(셀랑고르), 말레이시아",
+   "founded": null,
+   "core_segments": [
+    "데이터센터·건축",
+    "인프라",
+    "프리캐스트",
+    "지역(싱가포르·인도)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "말레이시아 Sunway 그룹 건설 계열(Bursa: SUNCON) — 데이터센터·건축·인프라·프리캐스트, FY2025 매출 RM5.34B(+52%)·수주잔고 RM5.67B.",
+   "gs_note": "말레이시아 데이터센터·건축 EPC에서 경쟁 — GS건설은 첨단 제조·데이터센터 EPC로 접근.",
+   "official_url": "http://www.suncon.com.my/",
+   "sources": [
+    "http://www.suncon.com.my/",
+    "https://www.wikidata.org/wiki/Q139388141"
+   ]
+  },
+  "my_wct": {
+   "hq": "Petaling Jaya(셀랑고르), 말레이시아",
+   "founded": null,
+   "core_segments": [
+    "건설",
+    "부동산 개발·투자(공항·고속도로·병원)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "말레이시아 건설·부동산 그룹(Bursa: WCT) — 공항·고속도로·병원 양허 포함, FY2025 매출 RM2.01B·영업이익률 6.6%.",
+   "gs_note": "말레이시아 인프라·양허 입찰에서 경쟁 — GS건설은 교통 EPC로 접근.",
+   "official_url": "https://www.wct.com.my/",
+   "sources": [
+    "https://www.wct.com.my/",
+    "https://www.wikidata.org/wiki/Q110132693"
+   ]
+  },
+  "my_mrcb": {
+   "hq": "Kuala Lumpur, 말레이시아",
+   "founded": 1968,
+   "core_segments": [
+    "도시개발(교통 허브)",
+    "인프라(고속도로)",
+    "건설"
+   ],
+   "key_projects": [
+    "KL Sentral 교통 허브·비즈니스 지구 (말레이시아, 마스터 디벨로퍼)"
+   ],
+   "competitive_edge": "말레이시아 도시개발·인프라·건설사(Bursa: MRCB, 1968, 쿠알라룸푸르) — KL Sentral 마스터디벨로퍼, EPF 38% 대주주 공기업 성격.",
+   "gs_note": "말레이시아 도시개발·교통허브에서 경쟁·협력 후보 — GS건설은 신도시·교통 EPC로 접근.",
+   "official_url": "https://www.mrcb.com.my/",
+   "sources": [
+    "https://www.mrcb.com.my/",
+    "https://en.wikipedia.org/wiki/MRCB",
+    "https://www.wikidata.org/wiki/Q21006062"
+   ]
+  },
+  "my_ytl": {
+   "hq": "Kuala Lumpur, 말레이시아",
+   "founded": 1955,
+   "core_segments": [
+    "유틸리티(발전·수도)",
+    "시멘트",
+    "건설",
+    "호텔·부동산",
+    "데이터센터"
+   ],
+   "key_projects": [],
+   "competitive_edge": "말레이시아 복합기업(1955 설립, Bursa: YTL) — 유틸리티·시멘트·건설·데이터센터, FY2026 매출 RM31.61B·영업이익률 18.6%.",
+   "gs_note": "말레이시아 발전·수도·데이터센터 발주자·경쟁사 — GS건설은 EPC·데이터센터 협력 후보.",
+   "official_url": "https://www.ytl.com/",
+   "sources": [
+    "https://www.ytl.com/",
+    "https://en.wikipedia.org/wiki/YTL_Corporation",
+    "https://www.wikidata.org/wiki/Q842437"
+   ]
+  },
+  "bd_mirakhter": {
+   "hq": "Dhaka, 방글라데시",
+   "founded": 1968,
+   "core_segments": [
+    "도로·교량",
+    "건축(호텔)",
+    "발전소",
+    "철도"
+   ],
+   "key_projects": [],
+   "competitive_edge": "방글라데시 상장 EPC(1968 설립, DSE: MIRAKHTER 2021 상장, 다카) — 도로·교량·건축(5성급 호텔)·발전소·철도 시공; FY2025 매출 BDT 133.96cr(-50%).",
+   "gs_note": "방글라데시 EDCF·ADB 인프라에서 현지 파트너 후보 — 규모 제한.",
+   "official_url": "https://mirakhter.com/",
+   "sources": [
+    "https://mirakhter.com/",
+    "https://mirakhter.com/company-profile/"
+   ]
+  },
+  "vn_fcn": {
+   "hq": "Hanoi, 베트남",
+   "founded": 2004,
+   "core_segments": [
+    "지반·기초",
+    "지하구조물(지하철·터널)",
+    "항만",
+    "재생에너지"
+   ],
+   "key_projects": [
+    "하노이 메트로 5호선 (베트남, 수주)",
+    "Lào Cai–Hải Phòng 고속철 (베트남, 수주)"
+   ],
+   "competitive_edge": "베트남 지반·지하공간 전문 EPC(2004 설립, HOSE: FCN, 하노이) — 하노이 메트로·고속철 수주로 지하·교통 인프라 확장, 2025 매출 VND 4,863B(+44%) 역대 최고.",
+   "gs_note": "베트남 지하철·지반공사에서 경쟁·협력 후보 — GS건설은 지하철·터널 EPC 파트너로 접근.",
+   "official_url": "https://fecon.com.vn/",
+   "sources": [
+    "https://fecon.com.vn/",
+    "https://fecon.com.vn/gioi-thieu"
+   ]
+  },
+  "vn_tv2": {
+   "hq": "Ho Chi Minh City, 베트남",
+   "founded": 1985,
+   "core_segments": [
+    "전력 엔지니어링·설계",
+    "발전 EPC",
+    "O&M"
+   ],
+   "key_projects": [
+    "Ô Môn IV 발전 (베트남, 2025 컨소시엄 수주)",
+    "Yên Bái·Tuyên Quang 바이오매스 (베트남, 2025)",
+    "Tân Thuận 풍력 (베트남, 2025)"
+   ],
+   "competitive_edge": "EVN 자회사(51.26%) 전력 엔지니어링·EPC·O&M(1985 창업, HOSE: TV2, 호찌민) — 2025년 하반기 발전 EPC 수주로 2026년부터 외형 확장.",
+   "gs_note": "베트남 발전 EPC에서 경쟁·파트너 후보 — GS건설은 발전 플랜트 EPC로 접근.",
+   "official_url": "https://www.pecc2.com/",
+   "sources": [
+    "https://www.pecc2.com/",
+    "https://static2.vietstock.vn/vietstock/2025/4/21/20250421_tv2_250421_annual_report_2024.pdf"
+   ]
+  },
+  "vn_hhv": {
+   "hq": "Đà Nẵng, 베트남",
+   "founded": 1975,
+   "core_segments": [
+    "교통 인프라 투자(BOT)",
+    "터널 운영",
+    "건설·설치"
+   ],
+   "key_projects": [
+    "Hải Vân 터널 (베트남, 운영·관리 — HAMADECO)"
+   ],
+   "competitive_edge": "베트남 Deo Ca 그룹 교통 인프라 투자·BOT·터널 운영 상장사(HOSE: HHV, 1975 기원) — FY2025 매출 VND 3.80T(+15%)·영업이익률 40.5%.",
+   "gs_note": "베트남 BOT·터널 사업 발주·투자자 — GS건설은 터널 시공 EPC 파트너로 접근.",
+   "official_url": "https://hhv.com.vn/",
+   "sources": [
+    "https://hhv.com.vn/",
+    "https://hhv.com.vn/en/history/"
+   ]
+  },
+  "vn_hbc": {
+   "hq": "Ho Chi Minh City, 베트남",
+   "founded": 1987,
+   "core_segments": [
+    "건축(주거·상업)",
+    "인프라",
+    "산업설비"
+   ],
+   "key_projects": [],
+   "competitive_edge": "베트남 대형 민간 건설사(1987 설립, UPCoM: HBC — 2024년 HOSE 상장폐지) — FY2025 순매출 VND 4,620B(-28%)·부채비율 722%, 2028년 재상장 목표.",
+   "gs_note": "베트남 건축 시장에서 경쟁·하도급 후보이나 재무 리스크 고려.",
+   "official_url": "https://hbcg.vn/",
+   "sources": [
+    "https://hbcg.vn/"
+   ]
+  },
+  "vn_pvs": {
+   "hq": "Ho Chi Minh City, 베트남",
+   "founded": 1976,
+   "core_segments": [
+    "석유가스 서비스",
+    "해양 EPC(FSO/FPSO)",
+    "해상풍력 기초",
+    "항만·공급기지"
+   ],
+   "key_projects": [],
+   "competitive_edge": "베트남 석유가스 서비스·해양 EPC(PetroVietnam 계열, 1976 기원, HOSE: PVS, 호찌민) — FY2025 매출 VND 32.72T(+38%)·순이익 +73%.",
+   "gs_note": "베트남 해양·석유가스 EPC에서 경쟁·파트너 후보 — GS건설은 해상풍력 기초·FSO 협력 여지.",
+   "official_url": "https://www.ptsc.com.vn/",
+   "sources": [
+    "https://www.ptsc.com.vn/",
+    "https://www.ptsc.com.vn/en-US/about-us/petrovietnam-technical-services-corporation-ptsc"
+   ]
+  },
+  "bg_trace": {
+   "hq": "Sofia, 불가리아",
+   "founded": 1993,
+   "core_segments": [
+    "도로·고속도로",
+    "철도·터널",
+    "메트로"
+   ],
+   "key_projects": [
+    "Trakia Motorway LOT 2 (불가리아, 2010~)"
+   ],
+   "competitive_edge": "불가리아 상장 도로·철도 건설사(BSE-Sofia: TRACE, 1993 설립, 소피아; K100 건설 2위권) — 불가리아·세르비아·루마니아·체코, FY2025 매출 BGN 435.9m.",
+   "gs_note": "불가리아·발칸 EU펀드 인프라 입찰에서 경쟁 — GS건설은 터널·교량 기술로 차별화.",
+   "official_url": "https://www.tracebg.com/",
+   "sources": [
+    "https://www.tracebg.com/",
+    "https://www.tracebg.com/en/content/history"
+   ]
+  },
+  "lk_access": {
+   "hq": "Colombo, 스리랑카",
+   "founded": 2001,
+   "core_segments": [
+    "토목·건설",
+    "건자재",
+    "자동차 유통",
+    "재생에너지",
+    "제약"
+   ],
+   "key_projects": [
+    "Sangupiddy Bridge (스리랑카)"
+   ],
+   "competitive_edge": "스리랑카 상장 건설·건자재·유통 그룹(2001 설립, CSE: AEL 2012 상장, 콜롬보) — FY2026 매출 LKR 49.66B(+44%)·지배순이익 LKR 7.17B.",
+   "gs_note": "스리랑카 EDCF·ADB 인프라에서 현지 파트너 후보.",
+   "official_url": "https://www.accesseng.com/",
+   "sources": [
+    "https://www.accesseng.com/",
+    "https://en.wikipedia.org/wiki/Access_Engineering",
+    "https://www.wikidata.org/wiki/Q107299155"
+   ]
+  },
+  "se_ncc": {
+   "hq": "Solna(스톡홀름), 스웨덴",
+   "founded": 1988,
+   "core_segments": [
+    "건축(북유럽)",
+    "인프라",
+    "산업(골재·아스팔트)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "스웨덴 최대급 건설사(1988, Nasdaq Stockholm: NCC B, 솔나; Nordic Construction Company) — 북유럽 4개국, 약 11,800명, FY2025 순매출 SEK 55.72bn·statutory EBIT SEK 768m.",
+   "gs_note": "북유럽 건설 경쟁 — GS건설의 직접 경쟁은 제한적.",
+   "official_url": "https://www.ncc.se/",
+   "sources": [
+    "https://www.ncc.se/",
+    "https://en.wikipedia.org/wiki/NCC_(company)",
+    "https://www.wikidata.org/wiki/Q558699"
+   ]
+  },
+  "se_peab": {
+   "hq": "Förslöv, 스웨덴",
+   "founded": 1959,
+   "core_segments": [
+    "건설",
+    "토목",
+    "산업(골재·아스팔트)",
+    "프로젝트 개발"
+   ],
+   "key_projects": [],
+   "competitive_edge": "스웨덴·노르웨이·핀란드·덴마크 건설사(1959, Nasdaq Stockholm: PEAB B, 포르슬뢰브) — FY2025 매출 SEK 58.58bn·영업이익률 4.6%·수주잔고 SEK 48.5bn, 약 14,600명.",
+   "gs_note": "북유럽 건설·토목 경쟁 — GS건설의 직접 경쟁은 제한적.",
+   "official_url": "https://www.peab.com/",
+   "sources": [
+    "https://www.peab.com/",
+    "https://en.wikipedia.org/wiki/Peab",
+    "https://www.wikidata.org/wiki/Q4356297"
+   ]
+  },
+  "se_afry": {
+   "hq": "Solna(스톡홀름), 스웨덴",
+   "founded": 1895,
+   "core_segments": [
+    "에너지",
+    "산업",
+    "인프라",
+    "교통·플레이스"
+   ],
+   "key_projects": [],
+   "competitive_edge": "스웨덴·핀란드 엔지니어링·설계 컨설팅(1895 기원, Nasdaq Stockholm: AFY B, ÅF·Pöyry 합병, 약 17,900명) — FY2025 순매출 SEK 25.76bn·EBIT SEK 1,387M.",
+   "gs_note": "북유럽 에너지·인프라 설계 컨설팅 — GS건설의 FEED·설계 파트너 후보.",
+   "official_url": "https://afry.com/",
+   "sources": [
+    "https://afry.com/",
+    "https://en.wikipedia.org/wiki/AFRY",
+    "https://www.wikidata.org/wiki/Q3429427"
+   ]
+  },
+  "sg_sembcorp": {
+   "hq": "Singapore, 싱가포르",
+   "founded": 1998,
+   "core_segments": [
+    "가스·재생에너지 발전",
+    "도시솔루션",
+    "수처리"
+   ],
+   "key_projects": [],
+   "competitive_edge": "싱가포르 에너지·인프라 그룹(SGX: U96, 1998) — 12,600MW+ 발전 포트폴리오(재생 2,600MW+), 도시·수처리 개발, FY2025 매출 SGD 5.80B.",
+   "gs_note": "동남아·중동 에너지 발주자 — GS건설은 발전·수처리 EPC 파트너로 접근.",
+   "official_url": "https://www.sembcorp.com/",
+   "sources": [
+    "https://www.sembcorp.com/",
+    "https://en.wikipedia.org/wiki/Sembcorp",
+    "https://www.wikidata.org/wiki/Q60788291"
+   ]
+  },
+  "sg_tiongseng": {
+   "hq": "Singapore, 싱가포르",
+   "founded": 1959,
+   "core_segments": [
+    "건축·토목",
+    "중국 부동산 개발",
+    "프리캐스트"
+   ],
+   "key_projects": [],
+   "competitive_edge": "싱가포르 건축·토목 시공(1959, SGX: BFI) — 중국 부동산 개발 병행, FY2025 매출 SGD 301.9M(-44%)·영업손실·부채비율 697%.",
+   "gs_note": "싱가포르 건축 하도급 후보이나 재무 리스크 유의.",
+   "official_url": "https://www.tiongseng.com.sg/",
+   "sources": [
+    "https://www.tiongseng.com.sg/"
+   ]
+  },
+  "ee_nordecon": {
+   "hq": "Tallinn, 에스토니아",
+   "founded": 1989,
+   "core_segments": [
+    "건축",
+    "인프라(도로·교량)",
+    "우크라이나·스웨덴"
+   ],
+   "key_projects": [
+    "AHHAA Centre (에스토니아, 타르투)",
+    "Lõunakeskus (에스토니아)",
+    "Tigutorn (에스토니아)"
+   ],
+   "competitive_edge": "에스토니아 상장 건설사(1989, Nasdaq Tallinn: NCN) — 에스토니아·우크라이나·스웨덴, FY2025 매출 EUR 208.3m·영업손실.",
+   "gs_note": "발트국 건설 경쟁 — GS건설은 우크라이나 재건(EDCF 등)에서 파트너 후보.",
+   "official_url": "https://www.nordecon.com/",
+   "sources": [
+    "https://www.nordecon.com/",
+    "https://en.wikipedia.org/wiki/Nordecon",
+    "https://www.wikidata.org/wiki/Q11117373"
+   ]
+  },
+  "uk_keller": {
+   "hq": "London, 영국",
+   "founded": 1950,
+   "core_segments": [
+    "지반공학(그라우팅·말뚝·어스앵커)",
+    "딥소일믹싱",
+    "북미 60%"
+   ],
+   "key_projects": [],
+   "competitive_edge": "세계 최대 지반공학 전문 시공사(LSE: KLR, 1950, 런던) — 북미 매출 60%, FY2025 매출 GBP 3.09B·statutory 영업이익률 6.7%.",
+   "gs_note": "지반 전문 시공사 — GS건설 대형 프로젝트의 지반 하도급·JV 파트너 후보.",
+   "official_url": "https://www.keller.co.uk/",
+   "sources": [
+    "https://www.keller.co.uk/",
+    "https://en.wikipedia.org/wiki/Keller_Group",
+    "https://www.wikidata.org/wiki/Q6385678"
+   ]
+  },
+  "it_prysmian": {
+   "hq": "Milan, 이태리",
+   "founded": 2011,
+   "core_segments": [
+    "전력 케이블",
+    "HVDC 케이블",
+    "통신 케이블",
+    "해저케이블"
+   ],
+   "key_projects": [],
+   "competitive_edge": "세계 최대 케이블 제조사(Euronext Milan: PRY, 2011 Pirelli 분사) — HVDC·해저케이블 턴키 공급, FY2025 매출 EUR 19.65B(+15%)·EBIT EUR 1.93B.",
+   "gs_note": "케이블·HVDC 공급사 — GS건설 송전·해상풍력 프로젝트의 핵심 기자재 파트너(경쟁사 아님).",
+   "official_url": "https://www.prysmian.com/",
+   "sources": [
+    "https://www.prysmian.com/",
+    "https://en.wikipedia.org/wiki/Prysmian_Group",
+    "https://www.wikidata.org/wiki/Q1964784"
+   ]
+  },
+  "it_trevi": {
+   "hq": "Cesena, 이태리",
+   "founded": null,
+   "core_segments": [
+    "기초공사(지중연속벽·말뚝)",
+    "터널",
+    "드릴링 장비(Trevi·Soiltech·Petreven)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "이태리 기초·지반공학 및 굴착장비 글로벌 전문사(Borsa Italiana: TFIN, 65년+·90개국) — FY2025 매출 EUR 624M·EBIT EUR 47.8M, 재무구조조정 후 유상증자 추진.",
+   "gs_note": "지반·기초 전문 파트너 후보(해상풍력 기초·지중연속벽) — GS건설과 보완적 관계.",
+   "official_url": "https://trevifin.com/",
+   "sources": [
+    "https://trevifin.com/",
+    "https://trevifin.com/en/"
+   ]
+  },
+  "in_ncc": {
+   "hq": "Hyderabad, 인도",
+   "founded": null,
+   "core_segments": [
+    "건축",
+    "교통",
+    "수자원·환경",
+    "송배전",
+    "광산",
+    "관개",
+    "철도"
+   ],
+   "key_projects": [],
+   "competitive_edge": "인도 하이데라바드 종합 토목 EPC(NSE: NCC) — 건축·교통·수자원·T&D·광산·철도, FY26 매출 INR 20,823cr·수주잔고 INR 83,004cr(매출 4.0배).",
+   "gs_note": "인도 토목 EPC 대형사 — GS건설의 인도 사업 파트너·경쟁 후보.",
+   "official_url": "https://ncclimited.com/",
+   "sources": [
+    "https://ncclimited.com/"
+   ]
+  },
+  "in_rvnl": {
+   "hq": "New Delhi, 인도",
+   "founded": 2003,
+   "core_segments": [
+    "철도 인프라(레일·전철화·역)",
+    "고속철",
+    "교량"
+   ],
+   "key_projects": [],
+   "competitive_edge": "인도 철도부 산하 Navratna PSU(2003, NSE: RVNL, 철도부 72.84% 보유) — 철도 프로젝트 실행기관(개념~설계·시공), FY26 매출 INR 20,412cr·순이익 INR 870.7cr.",
+   "gs_note": "인도 철도 EPC(EDCF·ADB 지원)에서 발주·경쟁 — GS건설의 철도·교통 역량 접점.",
+   "official_url": "https://www.rvnl.org/",
+   "sources": [
+    "https://www.rvnl.org/",
+    "https://en.wikipedia.org/wiki/Rail_Vikas_Nigam",
+    "https://www.wikidata.org/wiki/Q3630472"
+   ]
+  },
+  "in_nbcc": {
+   "hq": "New Delhi, 인도",
+   "founded": 1960,
+   "core_segments": [
+    "PMC(정부 재개발)",
+    "EPC",
+    "부동산 개발"
+   ],
+   "key_projects": [],
+   "competitive_edge": "인도 주택도시부 산하 Navratna PSU(1960, NSE: NBCC, 뉴델리) — 정부 프로젝트 PMC·EPC·재개발, FY26 매출 INR 12,889cr·수주잔고 INR 1.27 lakh cr대.",
+   "gs_note": "인도 정부 PMC·재개발 시장에서 경쟁·파트너 후보.",
+   "official_url": "https://www.nbccindia.in/",
+   "sources": [
+    "https://www.nbccindia.in/",
+    "https://en.wikipedia.org/wiki/NBCC_(India)_Limited",
+    "https://www.wikidata.org/wiki/Q6971143"
+   ]
+  },
+  "in_bhel": {
+   "hq": "New Delhi, 인도",
+   "founded": 1964,
+   "core_segments": [
+    "발전설비(BTG) 제조",
+    "송배전",
+    "철도·국방·원자력",
+    "EPC"
+   ],
+   "key_projects": [],
+   "competitive_edge": "인도 중공업부 PSU 최대 발전설비 제조·EPC(1964, NSE: BHEL, 뉴델리) — 16개 제조공장·90개국 수출 이력, FY26 매출 INR 33,782cr(+19%)·수주잔고 대형.",
+   "gs_note": "발전설비 기자재·EPC — GS건설 발전 플랜트의 기자재 조달 파트너 후보.",
+   "official_url": "https://www.bhel.com/",
+   "sources": [
+    "https://www.bhel.com/",
+    "https://en.wikipedia.org/wiki/Bharat_Heavy_Electricals_Limited",
+    "https://www.wikidata.org/wiki/Q854820"
+   ]
+  },
+  "id_pp": {
+   "hq": "Jakarta, 인도네시아",
+   "founded": 1953,
+   "core_segments": [
+    "건축",
+    "토목·인프라",
+    "EPC",
+    "투자(인프라·부동산·에너지)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "인도네시아 국영 종합건설(1953, IDX: PTPP, 자카르타) — FY2025 매출 IDR 16.27T(-18%)·순손실 IDR 6.08T(대규모 손상차손)·부채비율 898.6%.",
+   "gs_note": "인도네시아 국영 발주·시공사 — 재무 리스크 크며, GS건설은 EPC 파트너 접근 시 신용 유의.",
+   "official_url": "https://www.ptpp.co.id/",
+   "sources": [
+    "https://www.ptpp.co.id/",
+    "https://www.wikidata.org/wiki/Q12522164"
+   ]
+  },
+  "id_totalbangun": {
+   "hq": "Jakarta, 인도네시아",
+   "founded": 1970,
+   "core_segments": [
+    "고층 건축",
+    "상업·주거 건축"
+   ],
+   "key_projects": [],
+   "competitive_edge": "인도네시아 고층 건축 전문 시공사(IDX: TOTL, 1970, 자카르타) — FY2025 매출 IDR 3.90T(+26%)·영업이익률 9.5%·순이익 IDR 414B.",
+   "gs_note": "인도네시아 건축 시장 경쟁·하도급 후보 — GS건설과 직접 경쟁 제한적.",
+   "official_url": "http://www.totalbp.com/",
+   "sources": [
+    "http://www.totalbp.com/",
+    "https://www.wikidata.org/wiki/Q12522164"
+   ]
+  },
+  "co_elcondor": {
+   "hq": "Medellín, 콜롬비아",
+   "founded": 1979,
+   "core_segments": [
+    "도로·터널·교량",
+    "양허(BOT)"
+   ],
+   "key_projects": [
+    "Magdalena 2 (콜롬비아, 2025 준공)",
+    "Antioquia–Bolívar (콜롬비아, 2025 준공)",
+    "Santana–Mocoa–Neiva (콜롬비아, EPC 부담계약)",
+    "Ruta al Sur (콜롬비아)"
+   ],
+   "competitive_edge": "콜롬비아 메데인 도로·터널·양허 시공사(BVC: ELCONDOR, 1979~) — 2025년 대형 프로젝트 준공·부담계약 충당으로 순손실 -COP 267.5B·부채비율 311%, Pacífico 3 매각.",
+   "gs_note": "콜롬비아 도로·터널 양허에서 경쟁 — GS건설은 정부 발주 EPC로 접근.",
+   "official_url": "https://elcondor.com/",
+   "sources": [
+    "https://elcondor.com/"
+   ]
+  },
+  "hr_dalekovod": {
+   "hq": "Zagreb, 크로아티아",
+   "founded": 1949,
+   "core_segments": [
+    "송전선·변전소",
+    "철도 전철화",
+    "도로(전기·기계)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "크로아티아 송전·전력 인프라 EPC 상장사(ZSE: DLKV, 1949, 자그레브) — FY2025 매출 EUR 278.2m(+43%)·수주잔고 EUR 414m.",
+   "gs_note": "크로아티아·발칸 송배전 EPC에서 경쟁·협력 후보 — GS건설은 송전 EPC로 접근.",
+   "official_url": "https://www.dalekovod.hr/",
+   "sources": [
+    "https://www.dalekovod.hr/",
+    "https://en.wikipedia.org/wiki/Dalekovod",
+    "https://www.wikidata.org/wiki/Q3012336"
+   ]
+  },
+  "tw_bes": {
+   "hq": "Taipei, 타이완",
+   "founded": 1950,
+   "core_segments": [
+    "도로·교량",
+    "항만",
+    "공공주택"
+   ],
+   "key_projects": [],
+   "competitive_edge": "타이완 상장 건설사(TWSE: 2515, 1950) — 공공공사 매출 비중 90.8%, 2025 매출 NT$20.72bn(-13%)·지배순이익 NT$0.64bn.",
+   "gs_note": "타이완 공공 토목 입찰 경쟁 — GS건설은 해외 시장에서 직접 경쟁 낮음.",
+   "official_url": "https://www.bes.com.tw/",
+   "sources": [
+    "https://www.bes.com.tw/",
+    "https://www.wikidata.org/wiki/Q9384590"
+   ]
+  },
+  "th_ck": {
+   "hq": "Bangkok, 태국",
+   "founded": 1972,
+   "core_segments": [
+    "교통(지하철·철도)",
+    "전력(수력·발전)",
+    "건축·수처리"
+   ],
+   "key_projects": [
+    "MRT 오렌지·퍼플 라인 (태국, 방콕)",
+    "루앙프라방 수력발전 (라오스)",
+    "뎬차이–치앙라이 철도 (태국)"
+   ],
+   "competitive_edge": "태국 2위 건설사(SET: CK, 1972 설립, 방콕) — 메트로·철도·수력 등 대형 인프라 EPC, FY25 매출 THB 45.54B·지배순이익 +130.2%.",
+   "gs_note": "태국·라오스 대형 교통·수력 EPC에서 정면 경쟁 — GS건설은 기술 제안·EDCF 연계로 차별화.",
+   "official_url": "https://www.ch-karnchang.co.th/",
+   "sources": [
+    "https://www.ch-karnchang.co.th/",
+    "https://en.wikipedia.org/wiki/CH._Karnchang",
+    "https://www.wikidata.org/wiki/Q13014323"
+   ]
+  },
+  "th_itd": {
+   "hq": "Bangkok, 태국",
+   "founded": 1958,
+   "core_segments": [
+    "공항",
+    "지하철·고속도로",
+    "발전·산업플랜트",
+    "건축"
+   ],
+   "key_projects": [
+    "Suvarnabhumi Airport (태국, 2006)",
+    "BTS Skytrain 원 구간 (태국, 방콕)"
+   ],
+   "competitive_edge": "태국 대표 건설사(SET: ITD, 1958 설립, 방콕) — 대형 정부 프로젝트(수완나품 공항·BTS 스카이트레인) 시공; FY2025 매출 THB 35.88B(-49%)·영업손실 -THB 14.55B·자본잠식 우려.",
+   "gs_note": "태국 대형 인프라 경쟁사이나 재무 리스크 큼 — GS건설은 재무 건전성으로 차별화.",
+   "official_url": "http://www.itd.co.th/",
+   "sources": [
+    "http://www.itd.co.th/",
+    "https://en.wikipedia.org/wiki/Italian-Thai_Development",
+    "https://www.wikidata.org/wiki/Q6093589"
+   ]
+  },
+  "th_stecon": {
+   "hq": "Bangkok, 태국",
+   "founded": 1962,
+   "core_segments": [
+    "건설(인프라·건축)",
+    "지주회사(Sino-Thai 계열 STECON Group)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "태국 대표 건설사(1962 Sino-Thai 창업, 2024-10-29 지주회사 STECON Group으로 재편·SET: STECON) — 건설 자회사 STE.",
+   "gs_note": "태국 인프라·건축 입찰에서 경쟁 — GS건설은 대형 EPC로 접근.",
+   "official_url": "https://www.stecongroup.co.th/",
+   "sources": [
+    "https://www.stecongroup.co.th/",
+    "https://www.wikidata.org/wiki/Q13014600"
+   ]
+  },
+  "th_uniq": {
+   "hq": "Nonthaburi(방콕권), 태국",
+   "founded": 1994,
+   "core_segments": [
+    "고속도로",
+    "철도",
+    "교량",
+    "주거 개발"
+   ],
+   "key_projects": [],
+   "competitive_edge": "태국 인프라 건설(1994, SET: UNIQ, 논타부리) — 고속도로·철도·교량 중심, FY2025 매출 THB 11.06B·영업이익률 15.4%·부채비율 380%.",
+   "gs_note": "태국 교통 인프라 입찰 경쟁 — GS건설은 교량·터널 기술로 접근.",
+   "official_url": "https://www.unique.co.th/",
+   "sources": [
+    "https://www.unique.co.th/",
+    "https://www.set.or.th/en/market/product/stock/quote/uniq/factsheet"
+   ]
+  },
+  "fr_eiffage": {
+   "hq": "Asnières-sur-Seine(파리), 프랑스",
+   "founded": 1992,
+   "core_segments": [
+    "건설(토목·건축)",
+    "에너지 시스템",
+    "금속·도로",
+    "양허(APRR 등)"
+   ],
+   "key_projects": [
+    "Viaduc de Millau (프랑스, 2004 — 시공·양허)"
+   ],
+   "competitive_edge": "프랑스 2위 건설·양허 그룹(Euronext Paris: FGR, CAC 40, 1992) — APRR 고속도로 양허와 에너지·금속 결합, FY2025 매출 EUR 25.31B(+8%)·영업이익 EUR 2.60B.",
+   "gs_note": "프랑스·유럽 교통·에너지 EPC에서 정면 경쟁 — GS건설은 플랜트·철도 기술로 차별화.",
+   "official_url": "https://www.eiffage.com/",
+   "sources": [
+    "https://www.eiffage.com/",
+    "https://en.wikipedia.org/wiki/Eiffage",
+    "https://www.wikidata.org/wiki/Q1302944"
+   ]
+  },
+  "fi_srv": {
+   "hq": "Helsinki, 핀란드",
+   "founded": 1987,
+   "core_segments": [
+    "비주거 건축",
+    "인프라",
+    "주거"
+   ],
+   "key_projects": [],
+   "competitive_edge": "핀란드 건설사(1987, Nasdaq Helsinki: SRV) — 비주거·주거·인프라, FY2025 매출 EUR 705.6m·SRV Infra 매각(2025)으로 인프라 축소.",
+   "gs_note": "핀란드 건설 경쟁 — GS건설과 직접 경쟁 낮음.",
+   "official_url": "https://www.srv.fi/",
+   "sources": [
+    "https://www.srv.fi/",
+    "https://www.wikidata.org/wiki/Q18689178"
+   ]
+  },
+  "fi_kreate": {
+   "hq": "Vantaa(헬싱키권), 핀란드",
+   "founded": 2014,
+   "core_segments": [
+    "인프라(철도·도로·교량)",
+    "기초공사",
+    "지하 암반"
+   ],
+   "key_projects": [],
+   "competitive_edge": "핀란드 인프라 전문 건설사(2014 등록, Nasdaq Helsinki: KREATE, 반타) — 2025년 SRV Infra 인수로 지하 암반 확장, FY2025 매출 EUR 315m·수주잔고 +127%·800명.",
+   "gs_note": "핀란드 철도·교량 인프라 경쟁 — GS건설의 직접 경쟁은 낮음.",
+   "official_url": "https://kreategroup.fi/",
+   "sources": [
+    "https://kreategroup.fi/",
+    "https://kreategroup.fi/en/about-us/history/"
+   ]
+  },
+  "ph_eei": {
+   "hq": "Makati(메트로 마닐라), 필리핀",
+   "founded": 1931,
+   "core_segments": [
+    "건축",
+    "인프라",
+    "부동산"
+   ],
+   "key_projects": [],
+   "competitive_edge": "필리핀 대표 건설사(PSE: EEI, 1931 설립, Yuchengco 그룹) — FY2025 매출 PHP 15.14B(+11%)·영업손실 -PHP 771M·자산매각 이익으로 순이익.",
+   "gs_note": "필리핀 건설 시장 경쟁·파트너 후보 — GS건설은 플랜트·교통 EPC로 접근.",
+   "official_url": "https://www.eei.com.ph/",
+   "sources": [
+    "https://www.eei.com.ph/",
+    "https://en.wikipedia.org/wiki/EEI_Corporation",
+    "https://www.wikidata.org/wiki/Q136449837"
+   ]
+  },
+  "ph_megawide": {
+   "hq": "Quezon City(메트로 마닐라), 필리핀",
+   "founded": 1997,
+   "core_segments": [
+    "건설·EPC",
+    "공항(운송 인프라)",
+    "철도·교통지향 개발"
+   ],
+   "key_projects": [],
+   "competitive_edge": "필리핀 건설·인프라(PSE: MWIDE, 1997, 케손시티) — 공항·교통 프로젝트 포함, FY2025 매출 PHP 17.68B(-20%)·영업이익률 13.0%.",
+   "gs_note": "필리핀 공항·교통 인프라에서 경쟁·JV 후보 — GS건설은 교통 EPC로 접근.",
+   "official_url": "https://www.megawide.com.ph/",
+   "sources": [
+    "https://www.megawide.com.ph/",
+    "https://en.wikipedia.org/wiki/Megawide",
+    "https://www.wikidata.org/wiki/Q17068822"
+   ]
+  },
+  "au_monadelphous": {
+   "hq": "Perth, 호주",
+   "founded": null,
+   "core_segments": [
+    "광업·에너지 E&C",
+    "유지보수",
+    "인프라"
+   ],
+   "key_projects": [],
+   "competitive_edge": "호주 광업·에너지·인프라 엔지니어링·유지보수(ASX: MND, 퍼스) — FY25 매출 A$2.15B(+7%)·EBITDA 마진 7.0%·NPAT A$83.7M(+34.6%).",
+   "gs_note": "호주 광업·에너지 서비스에서 경쟁 — GS건설은 신규 플랜트 EPC로 포지션 분리.",
+   "official_url": "https://www.monadelphous.com.au/",
+   "sources": [
+    "https://www.monadelphous.com.au/",
+    "https://www.wikidata.org/wiki/Q109627054"
+   ]
+  },
+  "hk_csci": {
+   "hq": "홍콩",
+   "founded": 1979,
+   "core_segments": [
+    "홍콩·마카오 EPC",
+    "중국 본토(PPP·이전보상주택)",
+    "외벽·인프라"
+   ],
+   "key_projects": [],
+   "competitive_edge": "홍콩 최대 건설사(CSCEC 계열, HKEX: 3311, 1979) — 2025 매출 RMB 100.45bn·영업이익 RMB 14.17bn, 홍콩 정부·공공 프로젝트 지배력.",
+   "gs_note": "홍콩·마카오 인프라 최강 경쟁자 — GS건설은 해외 시장에서 직접 경쟁 낮음.",
+   "official_url": "http://www.csci.com.hk/",
+   "sources": [
+    "http://www.csci.com.hk/",
+    "https://en.wikipedia.org/wiki/China_State_Construction_International_Holdings",
+    "https://www.wikidata.org/wiki/Q5099926"
+   ]
+  },
+  "us_orion": {
+   "hq": "Houston, 미국",
+   "founded": null,
+   "core_segments": [
+    "해양 건설(항만·준설·해군 기지)",
+    "콘크리트(텍사스·플로리다)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "미국 해양·콘크리트 전문 시공사(NYSE: ORN, 휴스턴, 2,000명+) — 해군 조선소·항만 현대화 수혜, FY2025 매출 $852.3m·영업이익률 1.7%; 2026년 J.E. McAmis 인수.",
+   "gs_note": "미국 해군·항만 해양공사 경쟁 — GS건설은 해양·항만 EPC 역량으로 접근.",
+   "official_url": "https://www.oriongroupholdingsinc.com/",
+   "sources": [
+    "https://www.oriongroupholdingsinc.com/",
+    "https://www.oriongroupholdingsinc.com/~/media/Files/O/Orion/annual-reports-and-proxy-statement/orion-2025-annual-report.pdf"
+   ]
+  },
+  "us_matrix_service": {
+   "hq": "Tulsa, 미국",
+   "founded": 1984,
+   "core_segments": [
+    "저장탱크·터미널",
+    "공정·산업설비",
+    "전력·유틸리티 인프라"
+   ],
+   "key_projects": [],
+   "competitive_edge": "미국 중공업 EPC·정비(NASDAQ: MTRX, 1984, 털사) — 탱크·터미널·에너지설비, FY2026 매출 $873.6m·영업손실 -$9.6m.",
+   "gs_note": "미국 탱크·터미널 EPC 경쟁 — GS건설은 해외 플랜트 EPC로 차별화.",
+   "official_url": "https://matrixservicecompany.com/",
+   "sources": [
+    "https://matrixservicecompany.com/",
+    "http://matrixservicecompany.com/"
+   ]
+  },
+  "us_southland": {
+   "hq": "Grapevine(댈러스권), 미국",
+   "founded": null,
+   "core_segments": [
+    "교통(교량)",
+    "수도·배관",
+    "터널",
+    "해양"
+   ],
+   "key_projects": [],
+   "competitive_edge": "북미 대형 인프라(자회사 American Bridge(1900)·Johnson Bros(1929)·Oscar Renda(1974)·Mole(1973)·Southland Contracting(1981)) — FY2025 매출 $772.2m·순손실 -$306.5m·자본잠식.",
+   "gs_note": "미국 교량·터널·수도 시장 경쟁 — GS건설은 수자원·교통 EPC로 접근.",
+   "official_url": "https://www.southlandholdings.com/",
+   "sources": [
+    "https://www.southlandholdings.com/",
+    "https://www.southlandholdings.com/history/"
+   ]
+  },
+  "it_icm": {
+   "hq": "Vicenza, 이태리",
+   "founded": 1921,
+   "core_segments": [
+    "토목·인프라(도로·공항·철도)",
+    "건축",
+    "수처리·환경",
+    "부동산·금융"
+   ],
+   "key_projects": [],
+   "competitive_edge": "이태리 비첸차 건설그룹(1921 기원, ENR 200위) — 도로·교량·공항·터널·댐, 2025 매출 EUR 804m(+12.8%)·EBIT EUR 36.2M(4.5%).",
+   "gs_note": "이태리·유럽 인프라 EPC 경쟁·하도급 후보 — GS건설은 터널·교량 기술로 접근.",
+   "official_url": "https://www.gruppoicm.com/",
+   "sources": [
+    "https://www.gruppoicm.com/",
+    "https://www.gruppoicm.com/en/profile"
+   ]
+  },
+  "dk_ramboll": {
+   "hq": "Copenhagen, 덴마크",
+   "founded": 1945,
+   "core_segments": [
+    "에너지",
+    "빌딩",
+    "교통",
+    "수자원·환경",
+    "경영자문"
+   ],
+   "key_projects": [],
+   "competitive_edge": "덴마크 엔지니어링·건축 자문(1945, 코펜하겐) — 35개국+·18,000명+, 2025 gross revenue DKK 17.28B.",
+   "gs_note": "북유럽 에너지·인프라 설계 자문 — GS건설 FEED·설계 파트너 후보.",
+   "official_url": "https://www.ramboll.com/",
+   "sources": [
+    "https://www.ramboll.com/",
+    "https://en.wikipedia.org/wiki/Ramboll",
+    "https://www.wikidata.org/wiki/Q1497807"
+   ]
+  },
+  "us_mastec": {
+   "hq": "Coral Gables(마이애미), 미국",
+   "founded": 1994,
+   "core_segments": [
+    "전력 송배전",
+    "통신·파이버",
+    "에너지·배관",
+    "재생에너지"
+   ],
+   "key_projects": [],
+   "competitive_edge": "미국·캐나다·호주 에너지·유틸리티·통신 인프라 시공(NYSE: MTZ, 1994, 코랄게이블스) — FY2025 매출 $14.3B(인수효과 포함).",
+   "gs_note": "미국 전력·통신 인프라 시공 경쟁 — GS건설은 해외 시장에서 보완.",
+   "official_url": "https://www.mastec.com/",
+   "sources": [
+    "https://www.mastec.com/",
+    "https://en.wikipedia.org/wiki/MasTec",
+    "https://www.wikidata.org/wiki/Q6782217"
+   ]
+  },
+  "us_parsons": {
+   "hq": "Chantilly(워싱턴DC권), 미국",
+   "founded": 1944,
+   "core_segments": [
+    "국방·정보(정부)",
+    "인프라(교통·수자원)",
+    "첨단기술"
+   ],
+   "key_projects": [],
+   "competitive_edge": "미국 국방·정보·인프라 기술 엔지니어링(NYSE: PSN, 1944, 센틸리) — 30개국+, FY2025 매출 $6.36B·영업이익 $418M.",
+   "gs_note": "미국 정부·인프라 엔지니어링 경쟁 — GS건설은 시공 EPC로 보완.",
+   "official_url": "https://www.parsons.com/",
+   "sources": [
+    "https://www.parsons.com/",
+    "https://en.wikipedia.org/wiki/Parsons_Corporation",
+    "https://www.wikidata.org/wiki/Q3896512"
+   ]
+  },
+  "kr_lt_sambo": {
+   "hq": "서울, 한국",
+   "founded": 1976,
+   "core_segments": [
+    "지하연속벽",
+    "현장타설말뚝",
+    "해양공사",
+    "터널",
+    "도로·철도",
+    "플랜트 토목",
+    "지반개량",
+    "건축"
+   ],
+   "key_projects": [
+    "Marina Bay Sands Integrated Resort 2 기초공사 (싱가포르, 2024–2026)",
+    "LG복지재단 청년자립지원센터 신축 (한국, 2025–2027)",
+    "LX판토스 신항에코물류센터 (한국)"
+   ],
+   "competitive_edge": "국내 기초토목 전문 1군(1976 삼보지질 창업, 희성그룹 계열, 서울) — 해외 매출 비중 46.1%(싱가포르·홍콩·중동), 2026 시공능력평가 50위(시평액 7,886억원), 2025 영업이익 368억원 흑자전환.",
+   "gs_note": "국내 기초·지하연속벽 경쟁사이자 해외 대형 프로젝트의 지반 파트너 — GS건설과 하도급·JV 접점 큼.",
+   "official_url": "https://www.ltsambo.co.kr/",
+   "sources": [
+    "https://www.ltsambo.co.kr/"
+   ]
+  },
+  "ca_atkinsrealis": {
+   "hq": "Montreal, 캐나다",
+   "founded": 1911,
+   "core_segments": [
+    "원자력",
+    "인프라·교통",
+    "광업·야금",
+    "환경·수자원",
+    "청정에너지"
+   ],
+   "key_projects": [],
+   "competitive_edge": "캐나다 몬트리올 엔지니어링·EPC(TSX: ATRL, 1911; 구 SNC-Lavalin, 2023 사명 변경, 약 37,000명) — 원자력·광업·인프라, FY2025 매출 C$11.00B(+13.8%)·EBIT C$3.15B.",
+   "gs_note": "원자력·광업·인프라 엔지니어링 경쟁 — GS건설은 원전(체코·UAE·폴란드) 시공 파트너로 협력 여지.",
+   "official_url": "https://www.atkinsrealis.com/",
+   "sources": [
+    "https://www.atkinsrealis.com/",
+    "https://en.wikipedia.org/wiki/AtkinsRéalis",
+    "https://www.wikidata.org/wiki/Q944608"
+   ]
+  },
+  "es_grupo_empresarial_jose": {
+   "hq": "Pontevedra, 스페인",
+   "founded": 1962,
+   "core_segments": [
+    "건축",
+    "인프라·교통",
+    "인더스트리얼",
+    "서비스·부동산"
+   ],
+   "key_projects": [],
+   "competitive_edge": "스페인 갈리시아 건설그룹(1962, BME: GSJ, 폰테베드라) — 건축·인프라·산업, 2025 매출 EUR 1.59B·EBIT EUR 58.4M·순현금 EUR 504M.",
+   "gs_note": "스페인·중남미 인프라 경쟁 — GS건설은 플랜트·교통 EPC로 접근.",
+   "official_url": "https://grupo-sanjose.com/",
+   "sources": [
+    "https://grupo-sanjose.com/",
+    "https://grupo-sanjose.com/english/historia.php"
+   ]
+  },
+  "tr_tekfen": {
+   "hq": "Istanbul, 튀르키예",
+   "founded": 1956,
+   "core_segments": [
+    "엔지니어링·건설(파이프라인·플랜트)",
+    "농업(비료)",
+    "투자"
+   ],
+   "key_projects": [
+    "Baku–Tbilisi–Ceyhan (BTC) 파이프라인 (튀르키예 구간)"
+   ],
+   "competitive_edge": "튀르키예 70년 기업(1956, BIST: TKFEN, 이스탄불) — 파이프라인·플랜트 E&C(매출 약 38%) + 비료(62%), 2025 연결 매출 TRY 53.91B·지배순손실; E&C 수주잔고 $585M로 축소.",
+   "gs_note": "튀르키예·CIS 파이프라인·플랜트 경쟁 — GS건설은 플랜트 EPC로 차별화.",
+   "official_url": "https://www.tekfen.com.tr/",
+   "sources": [
+    "https://www.tekfen.com.tr/",
+    "https://www.tekfen.com.tr/en/"
+   ]
+  },
+  "kr_ssangyong_engineering_construction": {
+   "hq": "서울, 한국",
+   "founded": 1977,
+   "core_segments": [
+    "주거(주택)",
+    "건축",
+    "토목",
+    "플랜트"
+   ],
+   "key_projects": [],
+   "competitive_edge": "국내 중견 건설사(1977 설립, 글로벌세아그룹 계열 비상장, 서울) — 2025 연결 매출 1조 8,717억원(+25.4%)·영업이익 643억원(+29.4%)·순이익 1,635억원(+147.6%).",
+   "gs_note": "국내 주거·건축 시장 정면 경쟁사 — GS건설과 국내외 건축·플랜트에서 경쟁.",
+   "official_url": "https://www.ssyenc.com/",
+   "sources": [
+    "https://www.ssyenc.com/",
+    "https://en.wikipedia.org/wiki/Ssangyong_Engineering_and_Construction",
+    "https://www.wikidata.org/wiki/Q7586640"
+   ]
+  },
+  "jp_kinden": {
+   "hq": "Osaka, 일본",
+   "founded": 1944,
+   "core_segments": [
+    "전기설비·MEP 공사",
+    "전력·통신·계장",
+    "공조·위생"
+   ],
+   "key_projects": [],
+   "competitive_edge": "일본 전기설비·MEP 전문 대형사(TSE: 1944, 오사카) — 2026년 3월기 매출 7,507억엔(+6.5%)·영업이익률 12.0%·순이익 694억엔(+47%).",
+   "gs_note": "일본 설비 전문사 — GS건설 일본 프로젝트 협력 후보, 직접 경쟁 제한적.",
+   "official_url": "https://www.kinden.co.jp/",
+   "sources": [
+    "https://www.kinden.co.jp/",
+    "https://www.wikidata.org/wiki/Q11265237"
+   ]
+  },
+  "us_tutor_perini": {
+   "hq": "Los Angeles, 미국",
+   "founded": 1894,
+   "core_segments": [
+    "교통·토목(교량·터널)",
+    "건축",
+    "전기·기계"
+   ],
+   "key_projects": [],
+   "competitive_edge": "미국 대형 건설사(NYSE: TPC, 1894 기원, 2008년 Tutor-Saliba와 합병, 실마) — FY2025 매출 $5.54B·영업이익 $232M(흑자전환)·순이익 $80.4M.",
+   "gs_note": "미국 교통·건축 대형 시공 경쟁 — GS건설과 직접 경쟁 제한적.",
+   "official_url": "https://www.tutorperini.com/",
+   "sources": [
+    "https://www.tutorperini.com/",
+    "https://en.wikipedia.org/wiki/Tutor_Perini",
+    "https://www.wikidata.org/wiki/Q7856971"
+   ]
+  },
+  "me_arab_contractors": {
+   "hq": "Cairo, 이집트",
+   "founded": 1955,
+   "core_segments": [
+    "건축",
+    "교통(교량·도로)",
+    "수자원·하수",
+    "발전·산업"
+   ],
+   "key_projects": [
+    "Rod El Farag Axis Bridge (이집트, 2019 — 카이로 나일강 교량)"
+   ],
+   "competitive_edge": "이집트 국영 종합건설(1955, 카이로; 아프리카 24개·아시아 8개 지사) — FY2024/25 매출 EGP 48.34B(약 $912M, 해외 13.9B EGP).",
+   "gs_note": "이집트·아프리카 대형 인프라 입찰 경쟁 — GS건설은 EDCF·AfDB 연계로 접근.",
+   "official_url": "https://www.arabcont.com/",
+   "sources": [
+    "https://www.arabcont.com/",
+    "https://en.wikipedia.org/wiki/Arab_Contractors",
+    "https://www.wikidata.org/wiki/Q4783172"
+   ]
+  },
+  "de_bauer": {
+   "hq": "Schrobenhausen, 독일",
+   "founded": 1790,
+   "core_segments": [
+    "특수기초(어스앵커·말뚝)",
+    "지반개량",
+    "지하굴착",
+    "건설장비 제조"
+   ],
+   "key_projects": [],
+   "competitive_edge": "독일 특수기초·건설장비 그룹(Bauer GmbH & Co. KGaA, 슈로벤하우젠, ENR 98위) — 2025 Total Group revenues EUR 1,725M·약 11,000명·70개국+.",
+   "gs_note": "지반·특수기초 전문 파트너 후보 — GS건설 대형 프로젝트 하도급·장비 접점.",
+   "official_url": "https://www.bauer.de/",
+   "sources": [
+    "https://www.bauer.de/",
+    "https://en.wikipedia.org/wiki/Bauer_AG",
+    "https://www.wikidata.org/wiki/Q811213"
+   ]
+  },
+  "ca_aecon": {
+   "hq": "Toronto, 캐나다",
+   "founded": 1877,
+   "core_segments": [
+    "원자력",
+    "토목·교통",
+    "유틸리티",
+    "산업",
+    "양허"
+   ],
+   "key_projects": [],
+   "competitive_edge": "캐나다 토론토 건설·EPC(TSX: ARE, 1877 기원) — 원자력·교통·유틸리티·산업, FY2025 매출 C$5.43B(+28%, 사상 최고).",
+   "gs_note": "캐나다 원자력·교통 인프라 경쟁·파트너 후보 — GS건설 원전·교통 역량과 접점.",
+   "official_url": "https://www.aecon.com/",
+   "sources": [
+    "https://www.aecon.com/",
+    "https://en.wikipedia.org/wiki/Aecon",
+    "https://www.wikidata.org/wiki/Q380498"
+   ]
+  },
+  "me_makharafi": {
+   "hq": "Kuwait City, 쿠웨이트",
+   "founded": 1956,
+   "core_segments": [
+    "건설",
+    "부동산",
+    "산업",
+    "호텔·통신 등 복합"
+   ],
+   "key_projects": [],
+   "competitive_edge": "쿠웨이트 알하라피 가문 복합그룹(1956, 쿠웨이트시티, 17개국) — ENR 2025 International 100위(해외매출 $691.2M·총 $860.5M).",
+   "gs_note": "쿠웨이트·중동 인프라 경쟁 — GS건설은 플랜트 EPC로 차별화.",
+   "official_url": "http://www.makharafi.net/",
+   "sources": [
+    "http://www.makharafi.net/",
+    "https://en.wikipedia.org/wiki/M._A._Kharafi_&_Sons",
+    "https://www.wikidata.org/wiki/Q1880763"
+   ]
+  },
+  "jp_toyo_engineering": {
+   "hq": "Chiba(도쿄권), 일본",
+   "founded": 1961,
+   "core_segments": [
+    "탄화수소·석유화학 EPC",
+    "비료·가스화학",
+    "모듈·신에너지"
+   ],
+   "key_projects": [],
+   "competitive_edge": "일본 석유가스·석유화학 EPC 전문(TSE: 6330, 1961, 지바) — 2026년 3월기 매출 1,829억엔(-34.2%)·영업손실 -190억엔(브라질 가스화력 사업 수지 악화).",
+   "gs_note": "화공 플랜트 EPC 정면 경쟁사 — GS건설과 중동·동남아 석유화학·비료 입찰 경쟁.",
+   "official_url": "https://www.toyo-eng.com/",
+   "sources": [
+    "https://www.toyo-eng.com/",
+    "https://en.wikipedia.org/wiki/Toyo_Engineering_Corporation",
+    "https://www.wikidata.org/wiki/Q7830625"
+   ]
+  },
+  "eg_petro_projects_tech": {
+   "hq": "New Cairo, 이집트",
+   "founded": 1975,
+   "core_segments": [
+    "석유가스 EPC(파이프라인·플랜트)",
+    "수처리·인프라"
+   ],
+   "key_projects": [],
+   "competitive_edge": "이집트 석유부 산하 석유프로젝트 시공사(1975, EGPC 계열, 뉴카이로) — 중동·아프리카 최대급, ENR 83위(2026).",
+   "gs_note": "이집트·아프리카 석유가스 EPC 경쟁·하도급 후보 — GS건설은 플랜트 EPC로 접근.",
+   "official_url": "https://petrojet.com.eg/",
+   "sources": [
+    "https://petrojet.com.eg/",
+    "https://en.wikipedia.org/wiki/Petrojet",
+    "https://www.wikidata.org/wiki/Q135640551"
+   ]
+  },
+  "tw_ctci": {
+   "hq": "Taipei, 타이완",
+   "founded": 1979,
+   "core_segments": [
+    "정유·석유화학 EPC",
+    "LNG·가스",
+    "전력",
+    "수처리",
+    "반도체 플랜트"
+   ],
+   "key_projects": [],
+   "competitive_edge": "타이완 최대 EPC 엔지니어링·건설(TWSE: 9933, 1979, 타이베이) — 2025 매출 NT$91.85bn(-23%)·영업이익 NT$4.05bn, 정유·LNG·수처리·반도체 플랜트.",
+   "gs_note": "타이완·동남아 정유·가스 플랜트 EPC 경쟁 — GS건설은 플랜트 EPC로 정면 경쟁.",
+   "official_url": "https://www.ctci.com/",
+   "sources": [
+    "https://www.ctci.com/",
+    "https://www.wikidata.org/wiki/Q24833758"
+   ]
+  },
+  "me_nesma": {
+   "hq": "Al Khobar, 사우디아라비아",
+   "founded": 1981,
+   "core_segments": [
+    "에너지(석유가스·발전)",
+    "인프라",
+    "건축"
+   ],
+   "key_projects": [
+    "The Red Sea International Airport (사우디 Tabuk, 2023)",
+    "Trojena Mountain Base Camp (사우디 Tabuk, 2023)",
+    "KAFD Package 1 – Phase D (사우디 Riyadh, 2015)",
+    "Jeddah Stormwater Drainage Program Phase 2 (사우디 Jeddah, 2012)"
+   ],
+   "competitive_edge": "사우디 알코바르 통합 건설·EPC(1981, PIF 포트폴리오, 65,000명·230+ 프로젝트) — ENR 2025 Global 99위·2026 International 79위, 2025년 매출 $5.6B+ 보도, 네옴·홍해 프로젝트 수행.",
+   "gs_note": "사우디 비전2030 메가프로젝트의 강력한 현지 경쟁자·JV 파트너 — GS건설은 플랜트·고급 건축 기술로 접근.",
+   "official_url": "https://www.nesmapartners.com/",
+   "sources": [
+    "https://www.nesmapartners.com/",
+    "https://en.wikipedia.org/wiki/Nesma_&_Partners",
+    "https://www.nesmapartners.com/en"
+   ]
+  },
+  "lb_contracting_trading_t": {
+   "hq": "Beirut, 레바논",
+   "founded": 1937,
+   "core_segments": [
+    "에너지(석유가스 파이프라인)",
+    "수자원",
+    "토목 인프라",
+    "산업플랜트"
+   ],
+   "key_projects": [],
+   "competitive_edge": "레바논 기원 국제 EPC(1937 설립, 베이루트) — 에너지·수자원·토목, ENR 2026 International 76위.",
+   "gs_note": "중동·아프리카 EPC 경쟁 — GS건설은 플랜트 EPC로 차별화.",
+   "official_url": "https://cat.me/",
+   "sources": [
+    "https://cat.me/",
+    "https://en.wikipedia.org/wiki/Contracting_and_Trading_Company",
+    "https://cat.me/branch/contracting-and-trading-company-c-a-t-lebanon-s-a-l/"
+   ]
+  },
+  "it_itinera": {
+   "hq": "Tortona, 이태리",
+   "founded": null,
+   "core_segments": [
+    "대형 인프라(교량·터널)",
+    "민간·산업 건축"
+   ],
+   "key_projects": [
+    "Storstrøm Bridge (덴마크, 교량)"
+   ],
+   "competitive_edge": "이태리 인프라·건축 EPC(ASTM 지배, 토르토나, 80년+ 역사) — 2025 수주잔고 EUR 6.68B·매출 EUR 2.31B·7,700명, 터널 100km+·도로·철도 1,000km+.",
+   "gs_note": "이태리·북유럽 교량·터널 EPC 경쟁 — GS건설은 터널·교량 기술로 접근.",
+   "official_url": "https://www.itinera-spa.it/",
+   "sources": [
+    "https://www.itinera-spa.it/"
+   ]
+  },
+  "eg_eng_g_petroleum": {
+   "hq": "Cairo, 이집트",
+   "founded": 1978,
+   "core_segments": [
+    "석유가스 FEED·EPC",
+    "EPCM",
+    "석유화학·비료·전력",
+    "해상 플랫폼"
+   ],
+   "key_projects": [
+    "Belayim Topside Facilities (이집트)",
+    "Ras Ghara Production Facilities Phase I·II (이집트)",
+    "SIDKY B Platform Topside Facilities (이집트)",
+    "Transgulf Gas Utilization Project Phase I (이집트)"
+   ],
+   "competitive_edge": "이집트 국영 엔지니어링·EPC(1978, EGPC 계열, 카이로) — 700+ 프로젝트·15개국+, FEED→EPC→EPCM 전 밸류체인, ENR 68위(2026).",
+   "gs_note": "이집트·중동 석유가스 EPC 경쟁·파트너 후보 — GS건설은 플랜트 EPC로 접근.",
+   "official_url": "https://www.enppi.com/",
+   "sources": [
+    "https://www.enppi.com/",
+    "https://en.wikipedia.org/wiki/Enppi"
+   ]
+  },
+  "dk_per_aarsleff": {
+   "hq": "Aarhus, 덴마크",
+   "founded": 1947,
+   "core_segments": [
+    "토목·기초(파일)",
+    "건설",
+    "배관·에너지",
+    "국제(영국·스웨덴 등)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "덴마크 기초·토목 건설사(1947, Nasdaq Copenhagen: AARSLEFF, 오르후스) — FY2025/26 매출 DKK 25.8B·EBIT DKK 1.32B(5.1%).",
+   "gs_note": "북유럽 기초·토목 경쟁 — GS건설과 직접 경쟁 낮음.",
+   "official_url": "https://www.aarsleff.com/",
+   "sources": [
+    "https://www.aarsleff.com/",
+    "https://en.wikipedia.org/wiki/Per_Aarsleff",
+    "https://www.wikidata.org/wiki/Q18199478"
+   ]
+  },
+  "me_elsewedy": {
+   "hq": "Cairo, 이집트",
+   "founded": 1938,
+   "core_segments": [
+    "전선·케이블",
+    "발전·송배전 EPC",
+    "인프라",
+    "신재생"
+   ],
+   "key_projects": [],
+   "competitive_edge": "이집트 전선·케이블 + EPC 그룹(1938, EGX: SWDY, 카이로) — 매출 EGP 281.0B(+21.2%)·E&C 매출 +51%, 7개 에너지 사업부문.",
+   "gs_note": "이집트·아프리카 전력 EPC·케이블 경쟁·기자재 파트너 후보 — GS건설은 송전·발전 EPC로 접근.",
+   "official_url": "https://www.elsewedyelectric.com/",
+   "sources": [
+    "https://www.elsewedyelectric.com/",
+    "https://en.wikipedia.org/wiki/Elsewedy_Electric",
+    "https://www.wikidata.org/wiki/Q5367528"
+   ]
+  },
+  "us_kiewit": {
+   "hq": "Omaha, 미국",
+   "founded": 1884,
+   "core_segments": [
+    "발전·에너지",
+    "교통(교량·철도)",
+    "수자원·환경",
+    "석유가스·산업",
+    "광업"
+   ],
+   "key_projects": [],
+   "competitive_edge": "미국 최대 비상장·직원 소유 건설·엔지니어링(1884, 오마하) — 2025 매출 $18.2B(+8.2%)·순이익 $1,616M.",
+   "gs_note": "미국 대형 인프라·에너지 시공의 최상위 경쟁자 — GS건설과 국제 입찰에서 경쟁.",
+   "official_url": "https://www.kiewit.com/",
+   "sources": [
+    "https://www.kiewit.com/",
+    "https://en.wikipedia.org/wiki/Kiewit_Corporation",
+    "https://www.wikidata.org/wiki/Q1741142"
+   ]
+  },
+  "in_shapoorji_pallonji_private": {
+   "hq": "Mumbai, 인도",
+   "founded": 1865,
+   "core_segments": [
+    "건설·엔지니어링",
+    "인프라",
+    "부동산",
+    "에너지",
+    "섬유"
+   ],
+   "key_projects": [],
+   "competitive_edge": "인도 뭄바이 대형 복합그룹(1865, 타타그룹 지분 보유) — 건설·인프라·부동산·에너지, ENR 2026 International 60위.",
+   "gs_note": "인도·중동 인프라 대형 경쟁자·JV 후보 — GS건설은 플랜트·고급 건축으로 접근.",
+   "official_url": "https://www.shapoorjipallonji.com/",
+   "sources": [
+    "https://www.shapoorjipallonji.com/",
+    "https://en.wikipedia.org/wiki/Shapoorji_Pallonji_Group",
+    "https://www.wikidata.org/wiki/Q2117643"
+   ]
+  },
+  "au_worley": {
+   "hq": "Sydney, 호주",
+   "founded": 1971,
+   "core_segments": [
+    "에너지",
+    "화학·정유",
+    "광업·자원",
+    "인프라·복합공정"
+   ],
+   "key_projects": [],
+   "competitive_edge": "호주 시드니 글로벌 에너지·화학·자원 엔지니어링/EPCM(ASX: WOR, 1971) — FY25 매출 A$11.24B·EBITA A$823M(+10%)·statutory 순이익 A$409M.",
+   "gs_note": "에너지·화학 EPCM 글로벌 강자 — GS건설과 경쟁·파트너 양면, FEED·EPCM 협력 여지.",
+   "official_url": "https://www.worley.com/",
+   "sources": [
+    "https://www.worley.com/",
+    "https://en.wikipedia.org/wiki/Worley_(company)",
+    "https://www.wikidata.org/wiki/Q3570041"
+   ]
+  },
+  "tr_renaissance_construction": {
+   "hq": "Ankara, 튀르키예",
+   "founded": 1993,
+   "core_segments": [
+    "건설(튀르키예·러시아·CIS)",
+    "부동산 개발",
+    "에너지",
+    "산업 플랜트",
+    "헬스케어"
+   ],
+   "key_projects": [],
+   "competitive_edge": "튀르키예 앙카라 건설·투자(1993, Rönesans Holding) — 아시아·유럽·아프리카, ENR 2026 International 50위.",
+   "gs_note": "CIS·튀르키예·아프리카 EPC 경쟁 — GS건설은 플랜트 EPC로 차별화.",
+   "official_url": "https://www.ronesans.com/",
+   "sources": [
+    "https://www.ronesans.com/",
+    "https://en.wikipedia.org/wiki/Rönesans_Holding",
+    "https://www.wikidata.org/wiki/Q19903611"
+   ]
+  },
+  "jp_chiyoda": {
+   "hq": "Yokohama, 일본",
+   "founded": 1948,
+   "core_segments": [
+    "LNG·가스처리",
+    "정유·석유화학",
+    "모듈·수소·CCS"
+   ],
+   "key_projects": [
+    "Cameron LNG (미국 루이지애나, Trains 1–3, 2019–2020 완공 — Chiyoda·McDermott JV EPC)"
+   ],
+   "competitive_edge": "일본 LNG·가스·정유 EPC 전문(TSE: 6366, 1948, 요코하마) — 2026년 3월기 매출 4,939억엔(+8.1%)·영업이익 821억엔(+236%)·순이익 846억엔(+214%), 해외 비중 높음.",
+   "gs_note": "LNG·가스플랜트 EPC 정면 경쟁사 — GS건설과 중동·호주·동남아 LNG 입찰 경쟁.",
+   "official_url": "https://www.chiyodacorp.com/",
+   "sources": [
+    "https://www.chiyodacorp.com/",
+    "https://en.wikipedia.org/wiki/Chiyoda_Corporation",
+    "https://www.wikidata.org/wiki/Q955596",
+    "https://www.chiyodacorp.com/en/projects/cameron-liquefaction.html"
+   ]
+  },
+  "me_hassan_allam": {
+   "hq": "Cairo, 이집트",
+   "founded": 1975,
+   "core_segments": [
+    "엔지니어링·건설 EPC",
+    "인프라 투자",
+    "재생에너지",
+    "수처리",
+    "물류"
+   ],
+   "key_projects": [],
+   "competitive_edge": "이집트·중동·아프리카 엔지니어링·건설·투자(1936 기원, 카이로, 비상장 가문 소유) — 2025 매출 $2.1B·수주잔고 $7.2B+ (Forbes ME 2026), ENR 47위.",
+   "gs_note": "이집트·사우디·UAE 인프라 경쟁·JV 후보 — GS건설은 플랜트·교통 EPC로 접근.",
+   "official_url": "https://www.hassanallam.com/",
+   "sources": [
+    "https://www.hassanallam.com/",
+    "https://en.wikipedia.org/wiki/Hassan_Allam_Holding",
+    "https://www.wikidata.org/wiki/Q5679580"
+   ]
+  },
+  "tr_enka": {
+   "hq": "Istanbul, 튀르키예",
+   "founded": 1957,
+   "core_segments": [
+    "건설·엔지니어링(플랜트·인프라)",
+    "발전·에너지",
+    "부동산·운영"
+   ],
+   "key_projects": [],
+   "competitive_edge": "튀르키예 건설·엔지니어링(1957, BIST: ENKAI, 이스탄불; 약 60개국) — USD 기능통화 연결 매출 $3.97B(+29%)·영업이익 $732.0M·지배순이익 흑자.",
+   "gs_note": "튀르키예·중동·CIS·아프리카 플랜트·인프라 EPC 정면 경쟁 — GS건설은 기술 제안으로 차별화.",
+   "official_url": "https://www.enka.com/",
+   "sources": [
+    "https://www.enka.com/",
+    "https://en.wikipedia.org/wiki/Enka_İnşaat_ve_Sanayi_A.Ş.",
+    "https://www.wikidata.org/wiki/Q1343184"
+   ]
+  },
+  "me_ccc": {
+   "hq": "Athens, 그리스",
+   "founded": 1952,
+   "core_segments": [
+    "석유가스·에너지 EPC",
+    "인프라(교통·수처리)",
+    "건축·산업플랜트"
+   ],
+   "key_projects": [],
+   "competitive_edge": "중동 최대 EPC(1952 베이루트 창업, 아테네 HQ, 비상장; 40개국+·36,000명, 1,500여 프로젝트·US$300B 수행 이력) — ENR 45위.",
+   "gs_note": "중동 EPC 최강 경쟁자 — GS건설과 중동·카타르·UAE 석유가스·인프라 입찰 정면 경쟁.",
+   "official_url": "http://www.ccc.gr/",
+   "sources": [
+    "http://www.ccc.gr/",
+    "https://en.wikipedia.org/wiki/Consolidated_Contractors_Company",
+    "https://www.wikidata.org/wiki/Q1127504"
+   ]
+  },
+  "be_besix": {
+   "hq": "브뤼셀, 벨기에",
+   "founded": 1909,
+   "core_segments": [
+    "건축(초고층)",
+    "인프라·해양",
+    "수처리·환경",
+    "PPP"
+   ],
+   "key_projects": [
+    "Burj Khalifa (UAE, 2010)",
+    "Grand Egyptian Museum (이집트, 기자)",
+    "유럽의회 건물 (벨기에, 브뤼셀)"
+   ],
+   "competitive_edge": "벨기에 브뤼셀 건설그룹(1909, 비상장, ENR 상위) — 벨기에 39%·호주 22%·중동 16%, FY2025 매출 EUR 4.16B(+20.6%)·영업이익 마진 0.9%·수주잔고 대형.",
+   "gs_note": "중동·호주·유럽 인프라 EPC 경쟁 — GS건설은 플랜트·교통으로 접근.",
+   "official_url": "https://www.besix.com/",
+   "sources": [
+    "https://www.besix.com/",
+    "https://en.wikipedia.org/wiki/Besix",
+    "https://www.wikidata.org/wiki/Q2749540"
+   ]
+  },
+  "es_ohla": {
+   "hq": "Madrid, 스페인",
+   "founded": 1999,
+   "core_segments": [
+    "인프라(도로·철도)",
+    "건축",
+    "양허(멕시코)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "스페인 인프라·건축 EPC(BME: OHLA, 1999, 마드리드) — 미국 34%·유럽 47%·중남미 18%, FY2025 매출 EUR 3.46B·EBIT EUR 128M·지배순이익 EUR 1.7M.",
+   "gs_note": "스페인·미국·중남미 인프라 경쟁 — GS건설은 플랜트·교통 EPC로 접근.",
+   "official_url": "http://www.ohl.es/",
+   "sources": [
+    "http://www.ohl.es/",
+    "https://en.wikipedia.org/wiki/Obrascón_Huarte_Lain",
+    "https://www.wikidata.org/wiki/Q924370"
+   ]
+  },
+  "us_bechtel": {
+   "hq": "Reston(버지니아), 미국",
+   "founded": 1906,
+   "core_segments": [
+    "에너지",
+    "인프라(교통·수자원)",
+    "제조·기술",
+    "광업·금속",
+    "정부(국방·우주)"
+   ],
+   "key_projects": [
+    "Hoover Dam (미국, 1936 — Six Companies 컨소시엄 참여)",
+    "Jubail Industrial City (사우디, 1970년대~)"
+   ],
+   "competitive_edge": "세계 최대 비상장 EPC(1898, 레스턴, 5대 가문 소유) — 에너지·인프라·광업·정부사업, ENR 2026 International 42위.",
+   "gs_note": "글로벌 EPC 최상위 경쟁자 — GS건설은 입찰에서 정면 경쟁하나 플랜트 기술·EDCF 연계로 차별화.",
+   "official_url": "https://www.bechtel.com/",
+   "sources": [
+    "https://www.bechtel.com/",
+    "https://en.wikipedia.org/wiki/Bechtel",
+    "https://www.wikidata.org/wiki/Q813639"
+   ]
+  },
+  "qa_urbacon_trading_contracting": {
+   "hq": "Doha, 카타르",
+   "founded": 2011,
+   "core_segments": [
+    "건설(호텔·스타디움·공항)",
+    "에너지·광업",
+    "양허",
+    "인프라"
+   ],
+   "key_projects": [
+    "Hamad International Airport Taxiway (카타르, 도하)",
+    "Mall of Qatar (카타르)",
+    "Lusail Islands (카타르)"
+   ],
+   "competitive_edge": "카타르 UCC Holding 계열 건설사(Grade A, 26개국·1,300+ 프로젝트, 2011년 카타르 재설립·1983년 시리아 KCT 기원) — ENR 2026 International 41위.",
+   "gs_note": "카타르·사우디 건설 경쟁·JV 후보 — GS건설은 플랜트·고급 건축으로 접근.",
+   "official_url": "https://www.uccholding.com/",
+   "sources": [
+    "https://www.uccholding.com/",
+    "https://portal.usqbc.org/organization/urbacon-trading-contracting-company/"
+   ]
+  },
+  "it_danieli": {
+   "hq": "Buttrio, 이태리",
+   "founded": 1914,
+   "core_segments": [
+    "제철·재강 플랜트 장비",
+    "압연·단조 설비",
+    "에너지·환경 설비"
+   ],
+   "key_projects": [],
+   "competitive_edge": "이태리 철강 플랜트·장비 세계 선두(1914, 부트리오, ENR 40위) — 25개 이상 해외 사업, 조강·압연 설비 글로벌 점유율 상위.",
+   "gs_note": "제철 플랜트 기자재·EPC 파트너 후보(철강·수소환원제철) — GS건설과 직접 경쟁 아님.",
+   "official_url": "https://www.danieli.com/",
+   "sources": [
+    "https://www.danieli.com/",
+    "https://en.wikipedia.org/wiki/Danieli",
+    "https://www.wikidata.org/wiki/Q367162"
+   ]
+  },
+  "jp_jgc": {
+   "hq": "Yokohama, 일본",
+   "founded": 1928,
+   "core_segments": [
+    "LNG·가스처리",
+    "정유·석유화학",
+    "수소·CCS",
+    "모듈"
+   ],
+   "key_projects": [
+    "LNG Canada (캐나다, 2025 1호선 수출 — Fluor와 JV)",
+    "Nghi Sơn Refinery (베트남, 2013–2017)"
+   ],
+   "competitive_edge": "일본 글로벌 EPC(TSE: 1963, 1928 창업, 요코하마) — LNG·가스처리 강점, 2026년 3월기 매출 7,453억엔(-13.1%)·영업이익 354억엔(흑자전환)·순이익 418억엔.",
+   "gs_note": "LNG·정유 EPC 정면 경쟁사 — GS건설과 중동·동남아 가스플랜트 입찰 경쟁.",
+   "official_url": "https://www.jgc.com/",
+   "sources": [
+    "https://www.jgc.com/",
+    "https://en.wikipedia.org/wiki/JGC_Holdings_Corporation",
+    "https://www.wikidata.org/wiki/Q5216057"
+   ]
+  },
+  "cn_metallurgical_china": {
+   "hq": "Beijing, 중국",
+   "founded": 2008,
+   "core_segments": [
+    "야금(제철·제강) 엔지니어링",
+    "공정 엔지니어링·EPC",
+    "자원개발",
+    "부동산"
+   ],
+   "key_projects": [],
+   "competitive_edge": "중국야금그룹(MCC) 상장사(SSE 601618·HKEX 1618, 2008 상장, 베이징) — 세계 최대급 야금공정 EPC, ENR 38위.",
+   "gs_note": "제철·야금 플랜트 EPC에서 중국계 저가 경쟁자 — GS건설은 플랜트 기술·품질로 차별화.",
+   "official_url": "https://www.mcc.com.cn/",
+   "sources": [
+    "https://www.mcc.com.cn/",
+    "https://en.wikipedia.org/wiki/Metallurgical_Corporation_of_China",
+    "https://www.wikidata.org/wiki/Q20051726"
+   ]
+  },
+  "es_sacyr": {
+   "hq": "Madrid, 스페인",
+   "founded": 2003,
+   "core_segments": [
+    "건설(인프라·건축)",
+    "양허(도로·병원·공항)",
+    "수처리",
+    "산업"
+   ],
+   "key_projects": [
+    "Torre PwC (스페인, 마드리드, 2008)"
+   ],
+   "competitive_edge": "스페인 상장 양허·인프라·수처리 그룹(BME: SCYR, 2003, 마드리드) — FY2025 매출 EUR 4.66B·EBITDA EUR 1.36B·지배순이익 EUR 86M(-24%).",
+   "gs_note": "스페인·중남미 양허·수처리 경쟁 — GS건설은 수처리·교통 EPC로 접근.",
+   "official_url": "https://www.sacyr.com/",
+   "sources": [
+    "https://www.sacyr.com/",
+    "https://en.wikipedia.org/wiki/Sacyr",
+    "https://www.wikidata.org/wiki/Q525955"
+   ]
+  },
+  "cn_china_national_machinery": {
+   "hq": "Beijing, 중국",
+   "founded": 1997,
+   "core_segments": [
+    "공작기계·농기계·건설장비",
+    "인프라 건설",
+    "국제 프로젝트(EPC)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "중국 국유 복합기업 시노마치(1997, 베이징) — 국제 건설 수주 상위권, ENR 36위.",
+   "gs_note": "중국 국유 EPC(정부 간 수주) 경쟁자 — GS건설은 EDCF·민간 발주로 시장 분리.",
+   "official_url": "https://www.sinomach.com.cn/",
+   "sources": [
+    "https://www.sinomach.com.cn/",
+    "https://en.wikipedia.org/wiki/China_National_Machinery_Industry_Corporation",
+    "https://www.wikidata.org/wiki/Q7524901"
+   ]
+  },
+  "kr_samsung_e": {
+   "hq": "서울, 한국",
+   "founded": 1970,
+   "core_segments": [
+    "석유화학·가스 플랜트 EPC",
+    "정유·발전",
+    "수소·암모니아",
+    "모듈러"
+   ],
+   "key_projects": [],
+   "competitive_edge": "국내 플랜트 EPC 1군(KRX: 028050, 1970 설립, 서울) — 2025 연결 매출 9조 288억원(-9.4%)·영업이익 7,921억원(8.8%)·순이익 6,483억원; 중동·동남아 화공플랜트.",
+   "gs_note": "국내 최대 플랜트 EPC 경쟁사 — GS건설과 중동·동남아 석유화학·가스플랜트 입찰 정면 경쟁.",
+   "official_url": "https://www.samsungena.com/",
+   "sources": [
+    "https://www.samsungena.com/",
+    "https://en.wikipedia.org/wiki/Samsung_E&A",
+    "https://www.wikidata.org/wiki/Q2998661"
+   ]
+  },
+  "cn_china_petroleum_engineering": {
+   "hq": "Beijing, 중국",
+   "founded": null,
+   "core_segments": [
+    "석유가스 공정·파이프라인 EPC",
+    "정유·석유화학",
+    "장비제조",
+    "기술서비스"
+   ],
+   "key_projects": [],
+   "competitive_edge": "CNPC 산하 석유공정 EPC 전문(베이징) — CNPC 대외 석유 프로젝트 시공 주체, ENR 2026 International 34위.",
+   "gs_note": "CNPC 계열 중국계 석유·가스 EPC 경쟁자 — GS건설은 중동·중앙아시아 플랜트 입찰에서 경쟁.",
+   "official_url": "http://cpecc.cnpc.com.cn/cpeccen/",
+   "sources": [
+    "http://cpecc.cnpc.com.cn/cpeccen/",
+    "http://www.cpecc.ca/about.html"
+   ]
+  },
+  "us_fluor": {
+   "hq": "Irving(댈러스권), 미국",
+   "founded": 1912,
+   "core_segments": [
+    "정유·석유화학·가스 EPC",
+    "인프라·산업",
+    "정부·발전",
+    "미션 솔루션"
+   ],
+   "key_projects": [
+    "LNG Canada (캐나다, 2025 1호선 수출 — Fluor·JGC JV, Phase 1 2트레인)",
+    "Tengizchevroil Future Growth Project (카자흐스탄, 2025 완공·가동 — Fluor 주도 JV)",
+    "KNPC Mina Abdullah MAB2 Clean Fuels (쿠웨이트, 2020 — 대우건설·현대중공업 JV)"
+   ],
+   "competitive_edge": "미국 텍사스 어빙 대형 EPC(NYSE: FLR, 1890/1912, ENR 33위) — FY2025 매출 $15.50B(-5.0%)·영업손실 -$378M, 3개 사업부.",
+   "gs_note": "정유·가스 EPC 정면 경쟁사 — GS건설과 중동·아시아 가스플랜트 입찰 경쟁.",
+   "official_url": "https://www.fluor.com/",
+   "sources": [
+    "https://www.fluor.com/",
+    "https://en.wikipedia.org/wiki/Fluor_Corporation",
+    "https://www.wikidata.org/wiki/Q653581",
+    "https://www.fluor.com/about-fluor/timeline"
+   ]
+  },
+  "nl_royal_boskalis": {
+   "hq": "Papendrecht, 네덜란드",
+   "founded": 1910,
+   "core_segments": [
+    "준설·매립",
+    "해양 인프라",
+    "해상풍력",
+    "헤비리프트(Smit·Dockwise)"
+   ],
+   "key_projects": [
+    "Maasvlakte 2 (네덜란드, 로테르담 항만 확장)",
+    "Suez Canal Expansion (이집트, 2014–2015 준설)"
+   ],
+   "competitive_edge": "네덜란드 준설·해양 인프라 글로벌 선두(1910, 비상장·HAL 지배, 파펜드레흐트) — 세계 최대급 준설선단·Smit International·Dockwise, 2025 매출 EUR 4.46B·EBIT EUR 886M·순이익 EUR 775M.",
+   "gs_note": "준설·해양 인프라 파트너·경쟁 — GS건설은 항만·매립 EPC 접점.",
+   "official_url": "https://boskalis.com/",
+   "sources": [
+    "https://boskalis.com/",
+    "https://en.wikipedia.org/wiki/Boskalis",
+    "https://www.wikidata.org/wiki/Q290661"
+   ]
+  },
+  "at_porr": {
+   "hq": "Vienna, 오스트리아",
+   "founded": 1869,
+   "core_segments": [
+    "건설(건축·토목)",
+    "터널·지하공사",
+    "환경시설",
+    "시설관리"
+   ],
+   "key_projects": [],
+   "competitive_edge": "오스트리아 2위 건설그룹(Wiener Börse: POS, 1869, 빈) — 폴란드·루마니아·체코 등 CEE·발칸에서 EBRD·EIB 발주 활발, FY2025 매출 EUR 6.30B·EBIT EUR 196.7M.",
+   "gs_note": "오스트리아·CEE 인프라·터널 EPC 경쟁 — GS건설은 터널·철도 기술로 접근.",
+   "official_url": "https://www.porr-group.com/",
+   "sources": [
+    "https://www.porr-group.com/",
+    "https://en.wikipedia.org/wiki/Porr",
+    "https://www.wikidata.org/wiki/Q1770478"
+   ]
+  },
+  "me_orascom": {
+   "hq": "Cairo, 이집트",
+   "founded": 1950,
+   "core_segments": [
+    "건설·EPC(이집트·UAE·사우디)",
+    "미국(44%)",
+    "산업·인프라"
+   ],
+   "key_projects": [],
+   "competitive_edge": "UAE 법인(ADX·EGX 이중상장: ORAS, Onsi Sawiris 계열, 카이로) — 매출 $5.05B(+55%)·영업이익 $272.2M·지배순이익 $194.8M(+65%), MEA 56%+미국 44%.",
+   "gs_note": "이집트·중동·미국 건설 EPC 경쟁 — GS건설은 플랜트·교통으로 접근.",
+   "official_url": "https://orascom.com/",
+   "sources": [
+    "https://orascom.com/",
+    "https://en.wikipedia.org/wiki/Orascom_Construction",
+    "https://www.wikidata.org/wiki/Q1370287"
+   ]
+  },
+  "lu_jandenul": {
+   "hq": "Capellen, 룩셈부르크",
+   "founded": 1938,
+   "core_segments": [
+    "준설·매립",
+    "해상풍력 설치",
+    "해양 건설",
+    "토양 정화"
+   ],
+   "key_projects": [],
+   "competitive_edge": "룩셈부르크 가문 비상장 준설·해양 에너지 그룹(Sofidra, 1938 기원, 카펠렌) — FY2025 매출 EUR 4.24B(+6%), 5대 준설 선단.",
+   "gs_note": "해상풍력·준설 대형 파트너·경쟁 — GS건설은 해상풍력 기초·설치 EPC로 접근.",
+   "official_url": "https://www.jandenul.com/",
+   "sources": [
+    "https://www.jandenul.com/",
+    "https://en.wikipedia.org/wiki/Jan_De_Nul",
+    "https://www.wikidata.org/wiki/Q1682405"
+   ]
+  },
+  "fr_technip_energies": {
+   "hq": "Nanterre(파리), 프랑스",
+   "founded": 2021,
+   "core_segments": [
+    "LNG·가스 처리",
+    "수소·CCS",
+    "정유·석유화학",
+    "해상·수심 에너지"
+   ],
+   "key_projects": [],
+   "competitive_edge": "프랑스 에너지 엔지니어링·EPC(2021 TechnipFMC 스핀오프, Euronext: TE, 낭테르) — IFRS 매출 EUR 7,203.8M·EBIT EUR 433.9M·recurring EBIT EUR 514.6M.",
+   "gs_note": "LNG·수소 EPC 글로벌 경쟁사 — GS건설과 LNG·수소 플랜트 입찰 경쟁.",
+   "official_url": "https://www.technipenergies.com/",
+   "sources": [
+    "https://www.technipenergies.com/",
+    "https://en.wikipedia.org/wiki/Technip_Energies",
+    "https://www.wikidata.org/wiki/Q106314555"
+   ]
+  },
+  "ca_pcl": {
+   "hq": "Edmonton, 캐나다",
+   "founded": 1906,
+   "core_segments": [
+    "건축(상업·의료·교육)",
+    "토목·인프라",
+    "산업"
+   ],
+   "key_projects": [],
+   "competitive_edge": "캐나다 최대 건설사(1906, 에드먼턴·덴버, 100% 직원 소유 비상장) — 2025 시공물량 US$9.9B(C$13.8B), ENR 2026 International 26위.",
+   "gs_note": "캐나다·미국 건축 시장 경쟁 — GS건설과의 직접 경쟁은 낮음.",
+   "official_url": "https://www.pcl.com/",
+   "sources": [
+    "https://www.pcl.com/",
+    "https://en.wikipedia.org/wiki/PCL_Construction",
+    "https://www.wikidata.org/wiki/Q7118612"
+   ]
+  },
+  "jp_kajima": {
+   "hq": "Tokyo, 일본",
+   "founded": 1840,
+   "core_segments": [
+    "건축",
+    "토목·인프라",
+    "개발·부동산",
+    "에너지·환경"
+   ],
+   "key_projects": [],
+   "competitive_edge": "일본 최대·최고(最古) 건설사(1840, TSE: 1812, 도쿄) — 2026년 3월기 매출 3조 672.8억엔(+5.3%)·영업이익 2,407.8억엔(+58.5%)·순이익 1,773.3억엔(+40.9%), ENR 21위.",
+   "gs_note": "일본·아시아 대형 건축·인프라 경쟁 — GS건설과 해외 시장에서 제한적 경쟁.",
+   "official_url": "https://www.kajima.co.jp/english/",
+   "sources": [
+    "https://www.kajima.co.jp/english/",
+    "https://en.wikipedia.org/wiki/Kajima",
+    "https://www.wikidata.org/wiki/Q1081154"
+   ]
+  },
+  "es_tr": {
+   "hq": "Madrid, 스페인",
+   "founded": 1960,
+   "core_segments": [
+    "정유·가스·석유화학 EPC",
+    "발전",
+    "정밀화학"
+   ],
+   "key_projects": [],
+   "competitive_edge": "스페인 정유·가스·정밀화학 EPC(BME: TRE, 1960, 마드리드) — 사우디·UAE·카타르 중심, FY2025 매출 EUR 6.47B(+45%)·EBIT EUR 291M·순이익 EUR 156M·수주잔고 EUR 10.55B.",
+   "gs_note": "정유·가스 EPC 정면 경쟁사 — GS건설과 중동 정유·가스 입찰 경쟁.",
+   "official_url": "https://www.tecnicasreunidas.es/",
+   "sources": [
+    "https://www.tecnicasreunidas.es/",
+    "https://en.wikipedia.org/wiki/Técnicas_Reunidas",
+    "https://www.wikidata.org/wiki/Q898851"
+   ]
+  },
+  "it_maire": {
+   "hq": "Milan, 이태리",
+   "founded": 2005,
+   "core_segments": [
+    "석유화학·비료 EPC(Tecnimont)",
+    "에너지전환(Nextchem)",
+    "수소·CCUS"
+   ],
+   "key_projects": [],
+   "competitive_edge": "이태리 석유화학·비료·에너지전환 EPC(Euronext: MAIRE, 2005, 밀라노) — 매출 EUR 7.10B(+20%)·EBIT EUR 431M·지배순이익 EUR 260.3M(사상 최대)·순현금.",
+   "gs_note": "석유화학·비료 플랜트 EPC 정면 경쟁사 — GS건설과 중동·아시아 입찰 경쟁.",
+   "official_url": "https://www.groupmaire.com/",
+   "sources": [
+    "https://www.groupmaire.com/",
+    "https://en.wikipedia.org/wiki/Maire_Tecnimont",
+    "https://www.wikidata.org/wiki/Q3278449"
+   ]
+  },
+  "us_mcdermott_international": {
+   "hq": "Houston, 미국",
+   "founded": 1923,
+   "core_segments": [
+    "해상·육상 에너지 EPC",
+    "LNG·가스",
+    "정유·석유화학",
+    "해양 건설선·제작야드"
+   ],
+   "key_projects": [],
+   "competitive_edge": "미국 휴스턴 에너지 EPC(1923, 2020 Chapter 11 이후 비상장·비SEC, 54개국+) — 2025 매출 $9.96B, ENR 18위, 해양 건설선·제작야드 보유.",
+   "gs_note": "해상·가스 EPC 경쟁사 — GS건설과 중동·아프리카 가스플랜트 입찰 경쟁.",
+   "official_url": "https://www.mcdermott.com/",
+   "sources": [
+    "https://www.mcdermott.com/",
+    "https://en.wikipedia.org/wiki/McDermott_International",
+    "https://www.wikidata.org/wiki/Q1915079"
+   ]
+  },
+  "cn_china_national_chemical": {
+   "hq": "Beijing, 중국",
+   "founded": 1984,
+   "core_segments": [
+    "화공·석유화학 EPC",
+    "산업 인프라",
+    "환경·신에너지"
+   ],
+   "key_projects": [],
+   "competitive_edge": "중국 화학공정 EPC 국유그룹 CNCEC(1984, 베이징) — 세계 최대 화공 EPC 중 하나, ENR 2026 International 14위.",
+   "gs_note": "중국계 화학플랜트 EPC 저가 경쟁자 — GS건설은 기술·품질·EDCF 연계로 차별화.",
+   "official_url": "https://www.cncec.com.cn/",
+   "sources": [
+    "https://www.cncec.com.cn/",
+    "https://en.wikipedia.org/wiki/China_National_Chemical_Engineering_Group_Corporation",
+    "https://www.wikidata.org/wiki/Q5099796"
+   ]
+  },
+  "it_webuild": {
+   "hq": "Milan, 이태리",
+   "founded": 1959,
+   "core_segments": [
+    "고속철·철도",
+    "댐·수력",
+    "터널·지하철",
+    "교량",
+    "에너지"
+   ],
+   "key_projects": [
+    "Genoa San Giorgio Bridge (이태리, 2020 — 모란디 교량 대체)",
+    "Panama Canal Third Set of Locks (파나마, 2016)",
+    "Lake Mead Intake No. 3 (미국, 2015)",
+    "Snowy 2.0 (호주 — Future Generation JV 참여)"
+   ],
+   "competitive_edge": "이태리 대형 인프라 EPC(Euronext Milan: WBD, Salini Impregilo, 50개국+) — FY2025 매출 EUR 13.57B(+15%)·EBIT EUR 704.7M·지배순이익 EUR 280.4M, ENR 12위.",
+   "gs_note": "터널·댐·고속철 글로벌 최상위 경쟁자 — GS건설과 터널·철도·수력 EPC 입찰 정면 경쟁.",
+   "official_url": "https://www.webuildgroup.com/",
+   "sources": [
+    "https://www.webuildgroup.com/",
+    "https://en.wikipedia.org/wiki/Webuild",
+    "https://www.wikidata.org/wiki/Q21693482"
+   ]
+  },
+  "es_ferrovial": {
+   "hq": "Amsterdam, 네덜란드",
+   "founded": 1952,
+   "core_segments": [
+    "고속도로 양허",
+    "공항 운영",
+    "건설(매출 80%)",
+    "에너지 인프라"
+   ],
+   "key_projects": [
+    "407 ETR (캐나다, 토론토 고속도로 양허)"
+   ],
+   "competitive_edge": "스페인 인프라 그룹(1952, 암스테르담 본사, Euronext·BME·NASDAQ: FER) — 고속도로(407 ETR 등)·공항 운영+건설(Ferrovial Construction·Webber·Budimex), FY2025 매출 EUR 9.63B(+5.2%)·영업이익 EUR 1.18B.",
+   "gs_note": "양허·공항 운영 모델의 선도 사업자 — GS건설은 시공 EPC 파트너로 접근, 경쟁은 제한적.",
+   "official_url": "https://www.ferrovial.com/",
+   "sources": [
+    "https://www.ferrovial.com/",
+    "https://en.wikipedia.org/wiki/Ferrovial",
+    "https://www.wikidata.org/wiki/Q1408037"
+   ]
+  },
+  "se_skanska": {
+   "hq": "Solna(스톡홀름), 스웨덴",
+   "founded": 1887,
+   "core_segments": [
+    "건설(북유럽·미국)",
+    "프로젝트 개발(주거·상업)",
+    "인프라"
+   ],
+   "key_projects": [
+    "30 St Mary Axe (The Gherkin) (영국, 런던, 2003)"
+   ],
+   "competitive_edge": "스웨덴·북유럽·미국 대형 건설·개발(1887, Nasdaq Stockholm: SKA-B) — FY2025 매출 SEK 179.3B(+1%)·영업이익 SEK 7.24B·순이익 SEK 6.30B, ENR 8위.",
+   "gs_note": "북유럽·미국 건설 경쟁 — GS건설은 플랜트·교통 EPC로 차별화.",
+   "official_url": "https://www.skanska.com/",
+   "sources": [
+    "https://www.skanska.com/",
+    "https://en.wikipedia.org/wiki/Skanska",
+    "https://www.wikidata.org/wiki/Q1537811"
+   ]
+  },
+  "fr_bouygues": {
+   "hq": "Paris, 프랑스",
+   "founded": 1952,
+   "core_segments": [
+    "건설(Bouygues Construction·Colas)",
+    "부동산 개발",
+    "에너지서비스(Equans)",
+    "텔레콤·미디어"
+   ],
+   "key_projects": [
+    "Stade de France (프랑스, 1998)"
+   ],
+   "competitive_edge": "프랑스 복합그룹(Euronext Paris: EN, CAC 40, 1952) — FY25 매출 EUR 56.88B·영업이익 EUR 2.33B·지배순이익 EUR 1.14B·백로그 EUR 60.45B; 건설·Colas·Equans·텔레콤·미디어.",
+   "gs_note": "프랑스·유럽·아프리카 대형 건설 경쟁 — GS건설은 플랜트·신재생으로 접근.",
+   "official_url": "https://www.bouygues.com/",
+   "sources": [
+    "https://www.bouygues.com/",
+    "https://en.wikipedia.org/wiki/Bouygues",
+    "https://www.wikidata.org/wiki/Q895325"
+   ]
+  },
+  "es_acs": {
+   "hq": "Madrid, 스페인",
+   "founded": 1942,
+   "core_segments": [
+    "인프라·건설(Hochtief·CIMIC·Turner·Dragados)",
+    "서비스·에너지",
+    "양허(Abertis)"
+   ],
+   "key_projects": [],
+   "competitive_edge": "스페인 최대·세계 1위급 건설그룹(BME: ACS, ENR 2026 International 1위) — FY25 매출 EUR 49.85B(+19.7%)·EBIT EUR 2.10B(+32.1%), Hochtief·CIMIC·Turner·Dragados·Abertis 보유.",
+   "gs_note": "글로벌 최상위 경쟁자 — GS건설은 대형 입찰에서 기술·조달 패키지로 차별화 필요.",
+   "official_url": "https://www.grupoacs.com/",
+   "sources": [
+    "https://www.grupoacs.com/",
+    "https://en.wikipedia.org/wiki/ACS_Group",
+    "https://www.wikidata.org/wiki/Q1550888"
+   ]
+  }
+ }
+}

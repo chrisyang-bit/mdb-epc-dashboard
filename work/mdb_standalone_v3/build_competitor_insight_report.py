@@ -208,7 +208,7 @@ def build_cap_blocks(cap):
         return "미확인" if v is None else ("%." + str(nd) + "f") % v + suffix
 
     B.append(("h2", "8. 핵심 경쟁사 Capability (재무·수행 역량 등 · %d개사)" % n_total))
-    B.append(("p", "핵심 경쟁사 %d개사의 연매출·영업이익률·부채비율·수주잔고/매출·신용등급과 MDB 표본 수주강도·성장동력을 "
+    B.append(("p", "핵심 경쟁사 %d개사의 연매출·영업이익률·부채비율·수주잔고/매출·신용등급과 MDB 경험도·성장동력을 "
                     "**규칙 기반 Python 엔진(analyze_capability.py)**이 100점으로 채점한 결과다. "
                     "미확인 항목은 추정 없이 ‘미확인’으로 표기한다. (기준 %s · 원문 출처·연도별 집계는 capability_report.json)" % (
                         n_total, meta.get("as_of_kst") or meta.get("generated_at_kst") or "—")))
@@ -221,7 +221,7 @@ def build_cap_blocks(cap):
          "위험 %d · 주의 %d" % (len(warn_risk), len(warn_care))),
         ("수주잔고 과밀 (>%.1fx)" % hi, "%d개사" % len(over), "수행 리스크 점검 구간"),
         ("일감 부족 (<%.1fx)" % lo, "%d개사" % len(under), "수주잔고 ÷ 연매출 기준"),
-        ("MDB 수주강도 과다 (≥%.0f%%)" % ih, "%d개사" % len(intense), "최근 3년(2024–2026) 표본 낙찰 ÷ 연매출"),
+        ("MDB 경험도 과다 (≥%.0f%%)" % ih, "%d개사" % len(intense), "최근 3년(2024–2026) 표본 낙찰 ÷ 연매출"),
     ]))
 
     # ---------- 8-1. 등급 분포 · 국적군 비교 ----------
@@ -241,7 +241,7 @@ def build_cap_blocks(cap):
         "head": ["국적군", "업체 수", "A", "B", "C", "D", "중앙값 연매출($B)", "중앙값 영업이익률(%)", "중앙값 부채비율(%)",
                  "중앙값 수주잔고/매출(배)", "평균 MDB경험도(%)", "재무 위험·주의"],
         "rows": cmp_rows, "num": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
-        "note": "권역(nat_group) 12분류(v6.2) — 칩·표 순서: 한국·일본·중국·튀르키예·유럽·CIS·중동(MENA)·아프리카·동서남아시아·북미·중남미·오세아니아. v6.2에서 동남아를 동서남아시아로 통합(동서남아시아 = 남아시아 + 동남아), 중동 → 중동(MENA)으로 개명. 타이완·홍콩은 국적(nat) 그대로 권역은 중국에 배치(낙찰 사례 드롭박스에서는 한국·일본·중국·홍콩·타이완·몽골을 아시아로 묶음). 중앙값·평균은 해당 값이 확인된(미확인 제외) 기업만으로 계산. MDB 수주강도 '원장 미등재' 기업은 평균에서 제외(값 미산출).",
+        "note": "권역(nat_group) 12분류(v6.2) — 칩·표 순서: 한국·일본·중국·튀르키예·유럽·CIS·중동(MENA)·아프리카·동서남아시아·북미·중남미·오세아니아. v6.2에서 동남아를 동서남아시아로 통합(동서남아시아 = 남아시아 + 동남아), 중동 → 중동(MENA)으로 개명. 타이완·홍콩은 국적(nat) 그대로 권역은 중국에 배치(낙찰 사례 드롭박스에서는 한국·일본·중국·홍콩·타이완·몽골을 아시아로 묶음). 중앙값·평균은 해당 값이 확인된(미확인 제외) 기업만으로 계산. MDB 경험도 '원장 미등재' 기업은 평균에서 제외(값 미산출).",
     }))
 
     kr_rows, cn_rows = groups["한국"], groups["중국"]
@@ -304,7 +304,7 @@ def build_cap_blocks(cap):
         hi, len(over), ", ".join("%s %.2fx" % (c["name_ko"], c["backlog_to_revenue"]) for c in over) or "없음"))
     cap_bullets.append("**일감 부족(<%.1fx) %d개사**: %s." % (
         lo, len(under), ", ".join("%s %.2fx" % (c["name_ko"], c["backlog_to_revenue"]) for c in under) or "없음"))
-    cap_bullets.append("**MDB 표본 수주강도 과다(≥%.0f%%) %d개사**: %s. **수주 성장동력 확대**: %s / **축소**: %s." % (
+    cap_bullets.append("**MDB 경험도 과다(≥%.0f%%) %d개사**: %s. **수주 성장동력 확대**: %s / **축소**: %s." % (
         ih, len(intense), ", ".join("%s %.1f%%" % (c["name_ko"], c["mdb_intensity_pct"]) for c in intense) or "없음",
         ", ".join(expand) if expand else "없음", ", ".join(shrink) if shrink else "없음"))
 
@@ -313,7 +313,7 @@ def build_cap_blocks(cap):
         ranked = sorted([c for c in comps if c.get("score") is not None], key=lambda c: -c["score"])
         rank = next((i + 1 for i, c in enumerate(ranked) if c is gs_cap), None)
         cap_bullets.append("**GS건설**: 종합 %s등급 %s점(%d개사 중 %d위) — 재무 %s(부채비율 %s%%·영업이익률 %s%%), "
-                           "수주잔고 %s(%s배), MDB 표본 강도 %s(%s%%)·성장동력 %s." % (
+                           "수주잔고 %s(%s배), MDB 경험도 %s(%s%%)·성장동력 %s." % (
                                gs_cap.get("grade"), _fmt(gs_cap.get("score"), 1), len(ranked), rank or 0,
                                gs_cap.get("financial_health") or "미확인",
                                _fmt(gs_cap.get("debt_to_equity_pct"), 1), _fmt(gs_cap.get("operating_margin_pct"), 2),
@@ -341,16 +341,16 @@ def build_cap_blocks(cap):
         ])
     B.append(("table", {
         "head": ["업체", "국적/상장", "등급(점수)", "연매출($B)", "영업이익률(%)", "부채비율(%)", "수주잔고/매출(배)",
-                 "신용등급", "MDB 수주강도", "성장동력", "재무건전성 · 수주잔고"],
+                 "신용등급", "MDB 경험도", "성장동력", "재무건전성 · 수주잔고"],
         "rows": cap_table, "num": [3, 4, 5, 6],
         "note": "연매출·영업이익률·부채비율·수주잔고는 기업별 최신 결산(한국·중국·튀르키예·이태리·중동·중남미·베트남 PC1·FCN·TV2·우즈베키스탄·포르투갈·스페인·프랑스·모로코·나이지리아·인도네시아 Adhi·태국 CK·중국·브라질 Odebrecht FY2025, 일본·인도·말레이시아 IJM FY2026/3 또는 FY2025/12, 유럽·캐나다(AtkinsRéalis·WSP·Aecon)·벨기에·룩셈부르크·스위스 FY2025, 미국 Fluor·Quanta·KBR(FY2025/1-2)·AECOM·Jacobs(FY2025/9 결산), 베트남 Coteccons·남아공 WBHO·Aveng FY2026/6, Raubex FY2026/2, 오세아니아·Gamuda FY2025/6·Gamuda FY2025/7) 기준. "
                 "부채비율 = 부채총계 ÷ 자본총계 × 100(연결) — L&T는 금융서비스(L&T Finance) 연결분이 포함되어, Vinci·Acciona·Webuild·MAIRE·ACS·Bouygues·Mota-Engil 등 유럽 대형사는 "
                 "계약부채·선수금 등 영업부채가 포함되어 높게 나타나므로 동종 비교에 주의. USD 환산은 2026-12-24(기존 6개 통화)·2026-12-25(신규 31개 통화 — v5.1 12·v5.2 7·v5.3 6·v5.5 2[CAD·CHF]·v5.7 10[LKR·BDT·PKR·NPR·BTN·SGD·KHR·MMK·BND·LAK]) 고정 환율. "
-                "MDB 수주강도는 competitors.json 낙찰 원장에 프로필이 있는 기업만 산출(원장 미등재 기업은 0점·산출 보류). "
+                "MDB 경험도는 competitors.json 낙찰 원장에 프로필이 있는 기업만 산출(원장 미등재 기업은 0점·산출 보류). "
                 "브라질 Odebrecht는 회생절차 종결 직후로 감사 재무상태표·영업이익이 확인되지 않아 D등급(비교 보류)으로 등재. v5.5의 비상장 대형 EPC(CCC·Kharafi National·Bechtel·PCL·Kiewit·Hassan Allam·Arab Contractors·Nesma·M.A. Kharafi & Sons·Graham·EllisDon)는 감사 재무 비공개로 D등급(비교 보류)으로 등재(현존 상태·ENR 순위·공개 매출은 각사 notes). "
                 "v5.6은 ENR Top 250 International Contractors 2026년판 250행 전수 자동 동기화(sync_enr250_universe.py)로 기존 기업 매칭 53개사(순위 갱신·변동 53건, 250위권 탈락 3개사 — DL이앤씨·Trevi Group·Energoprojekt Holding) + 신규 D등급 197개사 + 사우디 3사(Saudi Binladin Group·Almabani General Contractors·Saudi Constructioneers(SAUDICO) — ENR 250 미등재, 비상장 D)를 등재했다 — v6.2에서 Almabani·SAUDICO는 비교 가치 없음으로 삭제, Saudi Binladin Group만 유지. 신규 ENR 등재사는 감사재무 미수집으로 source_note 'ENR Top 250 자동 전수 등록 — 감사재무 미수집(추후 보강 대상)' · local_b 전부 null(추정 수치 없음). "
  "v6.2 개편: 비교 가치가 없는 8개사(Al Naboodah·Almabani·Archirodon·COARCO·Hidalgo e Hidalgo·Khansaheb·SAUDICO·Servicios Eléctricos Profesionales)를 완전 삭제(v62_pruned_log.json 백업)해 239 → 231개사로 정리하고, 신규 권역 11개사를 추가(타이완 4: CTCI·BES Engineering·Ruentex Engineering·Continental Holdings / 홍콩 4: China State Construction International·Build King·Asia Allied Infrastructure·Able Engineering / 사하라이남 아프리카 3: Stefanutti Stocks·Masimba Holdings·에티오피아건설공사 ECWC)해 242개사(A 11·B 106·C 91·D 34)로 재편했다. 몽골은 감사재무가 공개된 대형 EPC가 없어 0개사(사유는 capability_data.json meta.excluded_candidates). 권역은 12개 순서(한국·일본·중국·튀르키예·유럽·CIS·중동(MENA)·아프리카·동서남아시아·북미·중남미·오세아니아)로 고정하고 동남아 → 동서남아시아 통합·중동 → 중동(MENA) 개명, 5축 레이더의 ‘모멘텀’ 라벨은 ‘성장동력’으로 변경했다."
-                "등급 = 재무 건전성 40 + 수주잔고 25 + MDB 수주강도 15 + 수주 성장동력 20 = 100점. v5.7은 권역 [인도]를 [동서남아시아]로 개명·통합(기존 인도 7개사 이관)하고, 동서남아시아(인도 보강 12·스리랑카 3·방글라데시 5·파키스탄 4·네팔 2·부탄 1 = 27개사)와  동남아(싱가포르 8·말레이시아 6·태국 4·필리핀 3·인도네시아 5·베트남 6·라오스 1·캄보디아 1·미얀마 2·브루나이 1 = 37개사) 총 64개사를 추가했다(308 → 372개사).  상장·감사 재무 확인 기업은 분석 규칙 그대로 A/B/C 채점, 비상장·감사 재무 비공개 대형사(43개사)는 D등급(비교 보류)으로 등재하고 공개 사실·근거 URL을 notes/source_note에 기록했다. STECON Group은 former_names=[Sino-Thai Engineering & Construction, STEC]로 구 사명을 반영했다.  낙찰 원장 프로필은 Tata Projects(c23)·PT Waskita Karya(c88) 2건을 새로 연결했다.  등급 = 재무 건전성 40 + 수주잔고 25 + MDB 수주강도 15 + 수주 성장동력 20 = 100점.",
+                "등급 = 재무 건전성 40 + 수주잔고 25 + MDB 경험도 15 + 수주 성장동력 20 = 100점. v5.7은 권역 [인도]를 [동서남아시아]로 개명·통합(기존 인도 7개사 이관)하고, 동서남아시아(인도 보강 12·스리랑카 3·방글라데시 5·파키스탄 4·네팔 2·부탄 1 = 27개사)와  동남아(싱가포르 8·말레이시아 6·태국 4·필리핀 3·인도네시아 5·베트남 6·라오스 1·캄보디아 1·미얀마 2·브루나이 1 = 37개사) 총 64개사를 추가했다(308 → 372개사).  상장·감사 재무 확인 기업은 분석 규칙 그대로 A/B/C 채점, 비상장·감사 재무 비공개 대형사(43개사)는 D등급(비교 보류)으로 등재하고 공개 사실·근거 URL을 notes/source_note에 기록했다. STECON Group은 former_names=[Sino-Thai Engineering & Construction, STEC]로 구 사명을 반영했다.  낙찰 원장 프로필은 Tata Projects(c23)·PT Waskita Karya(c88) 2건을 새로 연결했다.  등급 = 재무 건전성 40 + 수주잔고 25 + MDB 경험도 15 + 수주 성장동력 20 = 100점.",
     }))
 
     # ---------- 8-3. 규칙 자동 진단 문장 (A등급 + GS건설) ----------
