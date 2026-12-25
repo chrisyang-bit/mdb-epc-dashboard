@@ -1,18 +1,18 @@
 {
   "meta": {
-    "version": "v6.5",
+    "version": "v6.5.1",
     "title": "조사·검토 후 메인 제외 아카이브 — ENR·상장·장기 업력·M&A 이력 보존",
-    "generated_at_kst": "2026-12-26 07:39:44",
-    "count": 219,
+    "generated_at_kst": "2026-12-26 08:09:21",
+    "count": 215,
     "by_nat_group": {
       "CIS": 1,
       "동서남아시아": 17,
       "북미": 32,
-      "유럽": 38,
-      "중국": 54,
+      "유럽": 37,
+      "중국": 52,
       "중남미": 32,
       "중동(MENA)": 5,
-      "튀르키예": 40
+      "튀르키예": 39
     },
     "criteria": "ENR Top 250 등재 · 주식시장 상장 · 구 사명/M&A 이력 · 장기 업력(설립 1985년 이전 등) · 내수 대형(매출 5억유로/5억달러/5,000억원+ 또는 직원 1,000명+) 중 하나 이상 해당하나 감사재무 미수집·내수·중소 성격으로 메인 표에서 제외한 D등급 업체. 삭제하지 않고 조사·검토 기록으로 보존.",
     "main_D_by_nat_group": {
@@ -39,6 +39,12 @@
       "cn_zhejiang_construction_investment",
       "il_electra",
       "it_bonatti"
+    ],
+    "v651_restored": [
+      "cn_beijing_urban_construction",
+      "cn_shanghai_urban_construction",
+      "it_ghella",
+      "tr_nurol_construction_trading"
     ]
   },
   "companies": [
@@ -951,24 +957,6 @@
       "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
     },
     {
-      "id": "it_ghella",
-      "name_ko": "Ghella SpA",
-      "name_en": "Ghella SpA",
-      "nat": "이태리",
-      "nat_group": "유럽",
-      "enr_intl_rank": 84,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 84위 — Rome, Italy · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 84위 [v6.5 재검증] FY2025 연결 매출 €1,354백만(지속가능성보고서 2026-07, limited assurance)만 확인 — 연결 영업손익·자본총계는 미확보(2026-10-08 INPI 제출 연결보고서는 유료 DB 미반영; 2024 연결 감사: 매출 €1,251.1백만·영업손익 €34.2백만·자본 €272.2백만·부채 €1,386.9백만). 별도 2025(감사): 매출 €582.7백만·순이익 €7.9백만. 창구: Registro Imprese/INPI 연결 bilancio 2025 원문 확보 시 재조사.",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
       "id": "it_sicim",
       "name_ko": "SICIM SpA",
       "name_en": "SICIM SpA",
@@ -1719,24 +1707,6 @@
       "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
     },
     {
-      "id": "cn_shanghai_urban_construction",
-      "name_ko": "Shanghai Urban Construction (Group) Co. Ltd",
-      "name_en": "Shanghai Urban Construction (Group) Co. Ltd",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 91,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 91위 — Shanghai, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 91위 [v6.5 재검증] 그룹(上海城建(集团)) FY2025 감사보고서 미확보 — 2024 감사(中汇): 매출 736.21억 위안·净利润 29.19억·총부채 1,566.67억·자본 446.76억(부채비율 77.81%), 2025 1분기 111.71억 위안. 핵심 자회사 隧道股份(600820) 2025 감사 연결(매출 579.27억·영업이익 27.77억·총부채 1,378.09억·자본 439.95억)은 별개 스코프. 창구: 2025년 연차 公司债券年度报告(SSE 공시) 확보 시.",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
       "id": "cn_citic_construction",
       "name_ko": "CITIC Construction Co. Ltd.",
       "name_en": "CITIC Construction Co. Ltd.",
@@ -1752,24 +1722,6 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 92위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_beijing_urban_construction",
-      "name_ko": "Beijing Urban Construction Group Co. Ltd.",
-      "name_en": "Beijing Urban Construction Group Co. Ltd.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 94,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 94위 — Beijing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 94위 [v6.5 재검증] 그룹 FY2025 감사보고서 미확보 — 2024 감사(中兴华): 매출 1,521.88억·영업이익 24.77억·총부채 2,767.76억·자본 809.83억(부채비율 291.7%), 2026 1~3분기(미감사) 매출 1,003.15억·营业利润 12.67억. 창구: 중국은행간시장(中国货币网) 2025년 연간 감사 재무보고 게시 시.",
       "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
     },
     {
@@ -3367,24 +3319,6 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 95위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "tr_nurol_construction_trading",
-      "name_ko": "Nurol Construction and Trading Co. Inc.",
-      "name_en": "Nurol Construction and Trading Co. Inc.",
-      "nat": "튀르키예",
-      "nat_group": "튀르키예",
-      "enr_intl_rank": 100,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 100위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 100위 [v6.5 재검증] Nurol İnşaat 감사보고서는 30.06.2025 검토까지만 공개(2025-12-31 감사본 미게시; 2024 감사: 매출 22.05bn TL·영업이익 2.86bn TL·순손실). 모회사 Nurol Holding 2025 IFRS 연결 요약(매출 103.4bn TL·영업이익 22.0bn TL·부채 226.6bn TL·자본 78.7bn TL)은 확인 — 비건설(광업·방산·금융 70%) 포함으로 스코프 상이해 대체 보류. 창구: Nurol İnşaat 2025 연간 감사보고서 게시 시.",
       "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
     },
     {

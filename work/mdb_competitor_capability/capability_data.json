@@ -1,6 +1,6 @@
 {
  "meta": {
-  "title": "MDB·EDCF 경쟁사 재무·역량(Capability) 원천 데이터 — 핵심 경쟁사 249개사 (v6.5 · 12개 권역 · 아카이브 219개사 별도 보존)",
+  "title": "MDB·EDCF 경쟁사 재무·역량(Capability) 원천 데이터 — 핵심 경쟁사 253개사 (v6.5.1 · 12개 권역 · 아카이브 215개사 별도 보존)",
   "as_of_kst": "2026-12-26",
   "ledger_file": "work/mdb_standalone_v3/competitors.json",
   "fx_rates_per_usd": {
@@ -338,6 +338,13 @@
    "tr_esta_lojistik",
    "tr_limak",
    "tr_mapa",
+   "tr_nurol_construction_trading"
+  ],
+  "v651_notes": "v6.5.1: 아카이브 잔류 4개사 중 FY2024 연간 감사보고서 원문으로 매출·영업이익(률)·부채비율 3항목이 확인된 4개사 복원 — tr_nurol_construction_trading(Nurol İnşaat, TFRS 연결 감사·TAS 29 인플레이션 조정), it_ghella(Ghella S.p.A. 연결 감사 bilancio, INPI/RNE), cn_shanghai_urban_construction(上海城建(集团) CAS 감사), cn_beijing_urban_construction(北京城建集团 CAS 감사). 모두 fiscal_period에 'FY2024 (...)' 명시(FY2025 기업과 구분). 아카이브 4개사 제거(219→215). 신용등급·수주잔고 미확인 항목은 missing_fields에 표기.",
+  "v651_restored": [
+   "cn_beijing_urban_construction",
+   "cn_shanghai_urban_construction",
+   "it_ghella",
    "tr_nurol_construction_trading"
   ]
  },
@@ -12357,6 +12364,221 @@
     "Bonatti S.p.A."
    ],
    "enr_intl_rank": 58,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null
+  },
+  {
+   "id": "tr_nurol_construction_trading",
+   "profile_ids": [],
+   "name_ko": "누롤 인샤아트(Nurol İnşaat)",
+   "name_en": "Nurol İnşaat ve Ticaret A.Ş.",
+   "nat": "튀르키예",
+   "nat_group": "튀르키예",
+   "listing_status": "비상장 (KAP 3904 공시 법인 — 사채 발행사)",
+   "listing_detail": "Nurol İnşaat ve Ticaret A.Ş. — KAP 3904 (NRLIN), 이스탄불 Sarıyer(Nurol Plaza). Nurol Holding A.Ş. 99.98%(궁극 지배 Çarmıklı 가문). 1966년 설립 · 2024 평균 직원 6,662명.",
+   "fiscal_period": "FY2024 (2024-01-01~2024-12-31 · 2024-12-31 결산 · TFRS 연결 감사 · TAS 29 인플레이션 조정)",
+   "currency": "TRY",
+   "local_b": {
+    "revenue": 22.051642,
+    "operating_income": 2.860493,
+    "net_income": -3.31197,
+    "total_liabilities": 40.421439,
+    "total_equity": 33.650073,
+    "backlog": 206.4625
+   },
+   "debt_to_equity_pct_reported": 120.1,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": "2024 연말 'proje stoğu' USD 4.0bn(2024 연차 faaliyet raporu: '4 milyar ABD Doları tutarında proje stoğu') → 환율표 TRY 51.615627/USD로 환산한 참고치(원공시 USD). 2024-12-31 누적 완공 프로젝트 포트폴리오 USD 32bn 초과.",
+   "operating_margin_basis": "TFRS 연결 손익계산서 'Operating profit'(Esas faaliyet kârı) 2,860,493천 TL ÷ Revenue 22,051,642천 TL = 12.97% (2023: 2,290,689천 TL ÷ 20,909,944천 TL = 10.95%).",
+   "credit_rating": null,
+   "missing_fields": {
+    "credit_rating": "미확인 — 공개 발행사 신용등급 미확인(사채 발행사이나 공표된 등급 없음)"
+   },
+   "sources": [
+    {
+     "label": "Nurol İnşaat — 2024 연결 재무제표 및 독립감사인 보고서 (영문, 2025-03-06 · Eren Bağımsız Denetim A.Ş. / Grant Thornton; 31.12.2024, TAS 29 인플레이션 조정)",
+     "url": "https://www.nurolinsaat.com.tr/wp-content/uploads/2025/03/nurol-construction-independent-auditors-report-31122024.pdf"
+    },
+    {
+     "label": "Nurol İnşaat — 2024 연결 재무제표 및 bağımsız denetçi raporu (터키어 원문, 2025-03)",
+     "url": "https://www.nurolinsaat.com.tr/wp-content/uploads/2025/03/nurol-insaat-bagimsiz-denetci-raporu-31122024.pdf"
+    },
+    {
+     "label": "Nurol İnşaat — 01.01.2024–31.12.2024 Yıllık Faaliyet Raporu (2024 연차보고서 — 'proje stoğu USD 4bn')",
+     "url": "https://www.nurolinsaat.com.tr/wp-content/uploads/2026/07/annual-reports-2021.pdf"
+    },
+    {
+     "label": "Nurol İnşaat — 30.06.2025 검토 지간 연결재무제표 (2025 상반기 검토보고서, Eren Bağımsız Denetim / Grant Thornton, 2025-08-18)",
+     "url": "https://www.nurolinsaat.com.tr/wp-content/uploads/2025/09/nurol-construction-independent-auditors-report-30062025.pdf"
+    },
+    {
+     "label": "KAP — Nurol İnşaat ve Ticaret A.Ş. (3904, NRLIN) 재무정보",
+     "url": "https://kap.org.tr/tr/sirket-finansal-bilgileri/3904-nurol-insaat-ve-ticaret-a-s"
+    }
+   ],
+   "notes": "FY2024 TFRS 연결 감사(Eren Bağımsız Denetim A.Ş. · Grant Thornton International 회원사, 2025-03-06, 적정의견): 매출 22.05bn TL(+5.5%), 영업이익 2.86bn TL(12.97%), EBITDA 3.38bn TL, 당기순손실 −3.31bn TL(순금융손실 −9.16bn·순화폐손실 −7.20bn·이연법인세 −2.17bn). 총자산 74.07bn·총부채 40.42bn·자본 33.65bn(부채비율 120.1%); 차입금 25.10bn(총자원의 34%). ⚠ TAS 29(인플레이션 회계) 적용: 2024-12-31 시점 구매력 TL로 조정된 수치(감사 핵심사항에 TAS 29 명시). ⚠ 스코프: Nurol İnşaat ve Ticaret A.Ş.(KAP 3904) 연결 + 공동기업 부문별 편입 — 모회사 Nurol Holding(광업·방산·금융 포함) 아님. ⚠ 원문 USD 열은 31.12.2024 환율(약 35.22 TRY/USD) 기준이라 대시보드 공통 환율표(TRY 51.615627) 환산치와 다름. 참고(2025 H1 검토본, 30.06.2025 구매력 TL): 매출 9.39bn·영업이익 2.14bn(22.8%)·순손실 −3.57bn·총자산 85.59bn·총부채 49.83bn·자본 35.75bn(부채비율 139.4%). 낙찰 원장 프로필 미등재.",
+   "former_names": [],
+   "enr_intl_rank": 100,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null
+  },
+  {
+   "id": "it_ghella",
+   "profile_ids": [],
+   "name_ko": "겔라(Ghella)",
+   "name_en": "Ghella S.p.A.",
+   "nat": "이태리",
+   "nat_group": "유럽",
+   "listing_status": "비상장 (가족 소유 — 감사 연결 bilancio 공개)",
+   "listing_detail": "Ghella S.p.A. — Roma, Via Pietro Borsieri 2/a · P.IVA 00898971007. Ghella Group S.r.l. 70% · Geo 2007 S.r.l. 30%. 터널·철도·메트로·수리 전문.",
+   "fiscal_period": "FY2024 (2024-01-01~2024-12-31 · 2024-12-31 결산 · 이태리 OIC 연결 감사 bilancio, INPI/RNE 제출 2025-09-25)",
+   "currency": "EUR",
+   "local_b": {
+    "revenue": 1.251141,
+    "operating_income": 0.034215,
+    "net_income": 0.016487,
+    "total_liabilities": 1.386915,
+    "total_equity": 0.272187,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 509.5,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": "INPI/RNE 제출 연결 손익계산서 'Résultat d'exploitation'(영업손익) €34.215백만 ÷ Chiffre d'affaires €1,251.141백만 = 2.73% (Guamari: EBIT €34.215백만, 매출 €1,251.141백만·기타 영업수익 €82.167백만 포함 valore della produzione €1,333.308백만 기준 2.57%).",
+   "credit_rating": null,
+   "missing_fields": {
+    "backlog": "미확인 — 2024-12-31 수주잔고 수치 미공시(지속가능성보고서 2024는 포트폴리오 구성 비율만 공개)",
+    "credit_rating": "미확인 — 공개 발행사 신용등급 없음(비상장 가족회사)"
+   },
+   "sources": [
+    {
+     "label": "INPI/RNE 제출 Ghella S.p.A. 2024 연결 재무제표 (numbers.finance 정리 — Chiffre d'affaires €1,251.141M·Résultat d'exploitation €34.215M·Capitaux propres €272.187M·Total des dettes €1,386.915M)",
+     "url": "https://numbers.finance/entreprise/ghella-spa-487760761"
+    },
+    {
+     "label": "Guamari — Le Top 200 imprese di costruzioni 2024 (2024 bilancio: EBIT €34.215M·utile netto €16.487M·DFNL −€222.666M·patrimonio netto €272.187M)",
+     "url": "https://www.guamari.it/_files/ugd/30ba77_0a78a104bb8346348d601ca2dcb88d18.pdf"
+    },
+    {
+     "label": "Ghella — Bilancio di Sostenibilità 2024 (Ricavi €1,251.141M·EBITDA €116.472M, KPMG limited assurance 2025-07-23)",
+     "url": "https://www.ghella.com/sites/default/files/2025-09/Bilancio%20di%20Sostenibilit%C3%A0%202024.pdf"
+    },
+    {
+     "label": "Ghella — Bilancio di Sostenibilità 2025 (FY2025 연결 매출 €1,354백만 참고치, EY limited assurance 2026-07-09)",
+     "url": "https://ghella.com/sites/default/files/2026-07/BdS%202025_Ghella.pdf"
+    }
+   ],
+   "notes": "FY2024 연결 감사 bilancio(INPI/RNE 제출, 2025-09-25): 매출 €1,251.14백만(+15.1%), 영업손익 €34.22백만(2.73%), 재무손익 −€11.57백만·법인세 −€6.16백만 → 순이익 €16.49백만(2023 €23.9백만 대비 −31%). 총자산 €1,708.83백만·총부채 €1,386.92백만·자본 €272.19백만(부채비율 509.5%; Guamari 순금융부채 DFNL −€222.7백만 = 순현금). EBITDA €116.47백만(지속가능성보고서, 9.3% 마진). 사업: 철도·메트로·터널·수리 인프라(이태리·호주·캐나다·노르웨이·뉴질랜드·브라질·베트남 등). ⚠ 스코프: 그룹 연결 — 별도 Ghella S.p.A. 2024(Registro Imprese)는 매출 €404.0백만·순이익 €8.22백만으로 스코프 상이(혼용 금지). ⚠ FY2025 참고치: 지속가능성보고서 2025(EY limited assurance, 2026-07-09) 연결 매출 €1,354백만(기타 영업수익 제외)만 공개 — FY2025 연결 영업손익·자본총계 미확보(INPI 연결보고서 유료 DB)라 FY2024 감사본으로 복원. 낙찰 원장 프로필 미등재.",
+   "former_names": [],
+   "enr_intl_rank": 84,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null
+  },
+  {
+   "id": "cn_shanghai_urban_construction",
+   "profile_ids": [],
+   "name_ko": "상하이도시건설그룹(上海城建)",
+   "name_en": "Shanghai Urban Construction (Group) Co. Ltd.",
+   "nat": "중국",
+   "nat_group": "중국",
+   "listing_status": "비상장 (上海市国资委 100% 국유독자 — 공모회사채 발행사)",
+   "listing_detail": "上海城建（集团）有限公司 — 上海市国资委 100%(1996-11-04 설립, 등록자본 134.40억 위안). 공모회사채: 22沪城01(137944.SH)·23沪城01(115082.SH)·24沪城01(241041.SH). 핵심 자회사 上海隧道工程股份有限公司(隧道股份, SSE 600820, 지분 30.49%).",
+   "fiscal_period": "FY2024 (2024-01-01~2024-12-31 · 2024-12-31 결산 · CAS 감사, 中汇会计师事务所 标准无保留意见)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 73.620896,
+    "operating_income": 3.779154,
+    "net_income": 2.919138,
+    "total_liabilities": 153.662889,
+    "total_equity": 47.680541,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 322.3,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": "CAS 연결 '营业利润' 3,779,153,616.67위안 ÷ 营业收入 73,620,895,857.67위안 = 5.13% (2023: 38.54억 위안 ÷ 800.49억 = 4.81%; 上海新世纪 营业利润率 5.13%와 일치).",
+   "credit_rating": "AAA/안정 (上海新世纪资信评估, 2025-06-30 추적평가 — '22 沪城 01')",
+   "missing_fields": {
+    "backlog": "미확인 — 그룹 수주잔고 미공시(핵심 자회사 隧道股份 2024년말 在手订单 1,474.28억 위안·2024 신규수주 1,019.87억 위안은 지분 30.49% 자회사 스코프로 그룹 매출 기준 잔고 아님)"
+   },
+   "sources": [
+    {
+     "label": "上海城建（集团）有限公司 公司债券2024年年度报告 (SSE, 2025-04-30 — 연결 재무제표·사업 부문)",
+     "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2025-04-30/137944_20250430_MM15.pdf"
+    },
+    {
+     "label": "上海城建（集团）有限公司 2024年度审计报告 (SSE, 2025-04-30 — 中汇会计师事务所, 扫描본 161p)",
+     "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2025-04-30/137944_20250430_7K9X.pdf"
+    },
+    {
+     "label": "上海新世纪 — 上海城建（集团）有限公司 2022年公司债券(第一期) 定期跟踪评级报告 (2025-06-30, AAA/안정 · 2024년 营业利润率 5.13%·VT 1,474.28억)",
+     "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2025-06-30/137944_20250630_OR7U.pdf"
+    },
+    {
+     "label": "上海隧道工程股份有限公司 关于受托管理控股股东股权资产暨关联交易的公告 (cninfo 2025-09-04 — 2024-12-31 总资产 2,013.43억·净资产 476.81억·营收 736.21억·净利润 29.19억)",
+     "url": "http://static.cninfo.com.cn/finalpage/2025-09-04/1224635940.PDF"
+    }
+   ],
+   "notes": "FY2024 CAS 감사 연결(中汇会计师事务所, 标准无保留意见): 营业总收入 736.21억 위안(−8.03%), 영업이익 37.79억 위안(5.13%), 利润总额 37.76억·净利润 29.19억 위안(−6.46%; 귀속 8.63억). 총자산 2,013.43억·총부채 1,536.63억·자본 476.81억(부채비율 322.3%). 자본에 其他权益工具(永续债) 30.04억 위안 포함 — 上海新世纪는 이를 비유동부채로 조정해 자본 446.76억·부채 1,566.67억(资产负债率 77.81%, 조정 후 D/E 350.7%)으로 분석. 부문(2024): 工程施工及设计 589.59억(80.1%)·투자운영 79.32억·부동산 18.75억·상품판매 33.75억, 毛利率 12.50%. ⚠ 스코프: 上海城建(集团) 그룹 연결 — 핵심 자회사 隧道股份(600820, 2024 매출 688.16억·净利润 29.56억)을 포함하나 별도 스코프 아님. 2025 1분기(미감사): 매출 111.71억·净利润 2.38억. 신규수주(隧道股份 스코프): 2024 施工·설계·운영 1,019.87억 위안(+6.93%), 2024년말 在手订单 1,474.28억 위안. 낙찰 원장 프로필 미등재(원장에 隧道股份 ADB 2025 인도 터널 $137.4M 1건 cid 미부여).",
+   "former_names": [
+    "上海城建（集团）公司"
+   ],
+   "enr_intl_rank": 91,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null
+  },
+  {
+   "id": "cn_beijing_urban_construction",
+   "profile_ids": [],
+   "name_ko": "베이징도시건설그룹(北京城建)",
+   "name_en": "Beijing Urban Construction Group Co. Ltd.",
+   "nat": "중국",
+   "nat_group": "중국",
+   "listing_status": "비상장 (北京市国资委 100% 국유독자 — 공모채 발행사)",
+   "listing_detail": "北京城建集团有限责任公司 — 北京市国资委 100%(1993년 설립). 공모채 발행사('24 城建 01 등). 상장 자회사: 城建发展(SSE 600266)·城建设计(HKEX 01599)·京城佳业(HKEX 02210).",
+   "fiscal_period": "FY2024 (2024-01-01~2024-12-31 · 2024-12-31 결산 · CAS 감사, 中兴华会计师事务所 中兴华审字(2025)第014124号)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 152.187922,
+    "operating_income": 2.476945,
+    "net_income": 1.419043,
+    "total_liabilities": 276.776235,
+    "total_equity": 80.983257,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 341.8,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": "CAS 연결 '营业利润' 247,694.53만 위안(24.77억) ÷ 营业总收入 1,521.88억 위안 = 1.63% (2023: 38.63억 ÷ 1,542.46억 = 2.51%). 利润总额 25.45억·净利润 14.19억.",
+   "credit_rating": "AAA/안정 (东方金诚, 2026-06-23 추적평가 — '24 城建 01')",
+   "missing_fields": {
+    "backlog": "미확인 — 그룹 수주잔고 미공시(2024년 건설설치 신규수주 계약액 1,868억 위안·해외 62억 위안만 공개)"
+   },
+   "sources": [
+    {
+     "label": "北京城建集团有限责任公司 2024年度合并及母公司财务报表 审计报告书 (SSE, 2025-06-17 — 中兴华审字(2025)第014124号, 2025-04-25)",
+     "url": "https://static.sse.com.cn/bond/bridge2/disclosure/announcement/c/202506/205543_20250617_7RVE.pdf"
+    },
+    {
+     "label": "北京城建集团有限责任公司 2025年面向专业投资者公开发行公司债券募集说明书 (SSE, 2025-06-18 — 2024 연결 재무제표·신규수주 1,868억)",
+     "url": "https://static.sse.com.cn/bond/bridge2/disclosure/announcement/c/202506/205543_20250618_WE13.pdf"
+    },
+    {
+     "label": "东方金诚 — 北京城建集团 信用等级通知书 东方金诚债跟踪评字【2026】0252号 (2026-06-23, AAA/안정 — 2024 负债 2,767.76억·자본 809.83억·净利润 14.19억)",
+     "url": "https://www.dfratings.com/uploads/files/2026/0625/790O67fRuXnArZsGHjFXoaUYMgCus7VByO38tXwT.pdf"
+    }
+   ],
+   "notes": "FY2024 CAS 감사 연결(中兴华会计师事务所, 中兴华审字(2025)第014124号, 2025-04-25, 标准无保留意见): 营业总收入 1,521.88억 위안(−1.33%), 영업이익 24.77억 위안(1.63%), 利润总额 25.45억·净利润 14.19억 위안(−50.23%; 귀속 23.58억·소수주주 −9.39억; 2024년 存货跌价损失 28.44억). 총자산 3,577.59억·총부채 2,767.76억·자본 809.83억(부채비율 341.8%; 자본에 永续债 110억 위안 포함; 공시 资产负债率 77.36%). 부문(2024): 建筑安装 867.93억·房地产开发 361.62억·设计勘察 43.73억·기타 248.60억. 2024 건설설치 신규수주 1,868억 위안(房建 1,335·市政轨交 257·装饰 114·公路 97·水利水电 64), 해외 신규수주 62억 위안; 완공 계약 1,288.64억. ⚠ 스코프: 北京城建集团有限责任公司 그룹 연결 — 상장 자회사 城建发展(600266)는 별도 스코프(2024 매출 254.42억·순손실 −13.18억). 2025: 营业总收入 1,452.91억·净利润 11.49억; 2026 1~3분기(미감사) 380.63억·净利润 5.35억. ⚠ 낙찰 원장에 'Beijing Urban Construction Group Co., Ltd.' 명의 ADB 수상 2건(2025 필리핀 Laguna Lakeshore CP3 $289.5M·2022 캄보디아 Kampong Cham $22.0M)이 있으나 cid(프로필) 미부여로 profile_ids [] 유지(경험도 산출 보류·0점).",
+   "former_names": [],
+   "enr_intl_rank": 94,
    "enr_year": 2026,
    "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
    "enr_prev_rank": null,
