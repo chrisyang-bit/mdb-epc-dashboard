@@ -2139,6 +2139,22 @@ window.__EMBEDDED_CAPABILITY_GZ__ = "H4sIAAAAAAACA+29jXMTV7Yv+q/soiCRCrnp3d/NvPO
       </div>
     </div>
 
+    <div class="card" id="cmpAwardsCard">
+      <div class="sec-head">
+        <h2>검증 낙찰 사례 <span id="cmpResultCount" class="count"></span></h2>
+        <div class="list-tools">
+          <span id="cmpSelBadge" class="hint"></span>
+          <button type="button" id="cmpCsvAwards" class="btn-ghost btn-sm cmp-list-csv" title="현재 필터의 전체 검증 낙찰 사례를 CSV로 내려받기 (UTF-8 BOM · Excel 호환)">📥 낙찰 사례 CSV</button>
+          <button type="button" id="btnCmpInsightReport" class="btn-ghost btn-sm" title="검증 낙찰 원장 전체(3,383건) 기준 경쟁사 수주 시사점 보고서를 인쇄·PDF용으로 미리보기 (현재 표 필터와 무관)">📄 수주 시사점 보고서</button>
+          <button type="button" id="cmpClearSel" class="btn-ghost btn-sm" hidden>선택 해제 ✕</button>
+        </div>
+      </div>
+      <div id="cmpMoreWrapTop"></div>
+      <div class="table-wrap cmp-table-wrap">
+        <table id="cmpAwardsTable"></table>
+      </div>
+      <div id="cmpMoreWrap"></div>
+    </div>
     <div class="card" id="cmpMatrixSection">
       <div class="sec-head">
         <div class="chart-head-left">
@@ -2162,22 +2178,6 @@ window.__EMBEDDED_CAPABILITY_GZ__ = "H4sIAAAAAAACA+29jXMTV7Yv+q/soiCRCrnp3d/NvPO
       </div>
     </div>
 
-    <div class="card" id="cmpAwardsCard">
-      <div class="sec-head">
-        <h2>검증 낙찰 사례 <span id="cmpResultCount" class="count"></span></h2>
-        <div class="list-tools">
-          <span id="cmpSelBadge" class="hint"></span>
-          <button type="button" id="cmpCsvAwards" class="btn-ghost btn-sm cmp-list-csv" title="현재 필터의 전체 검증 낙찰 사례를 CSV로 내려받기 (UTF-8 BOM · Excel 호환)">📥 낙찰 사례 CSV</button>
-          <button type="button" id="btnCmpInsightReport" class="btn-ghost btn-sm" title="검증 낙찰 원장 전체(3,383건) 기준 경쟁사 수주 시사점 보고서를 인쇄·PDF용으로 미리보기 (현재 표 필터와 무관)">📄 수주 시사점 보고서</button>
-          <button type="button" id="cmpClearSel" class="btn-ghost btn-sm" hidden>선택 해제 ✕</button>
-        </div>
-      </div>
-      <div id="cmpMoreWrapTop"></div>
-      <div class="table-wrap cmp-table-wrap">
-        <table id="cmpAwardsTable"></table>
-      </div>
-      <div id="cmpMoreWrap"></div>
-    </div>
   </section>
 
   <section id="nonsovereignView" class="ns-view" hidden>
