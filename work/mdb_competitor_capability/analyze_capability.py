@@ -982,11 +982,11 @@ def build_markdown(report, data):
     L.append("| 수주잔고 적정성 | 공시 수주잔고 ÷ 연매출 | <1.5x 일감 부족 주의 / 1.5~3.5x 안정 / >3.5x 과밀·수행리스크 점검 |")
     L.append("| 재무 건전성 | 부채비율(부채총계÷자본총계) + 영업이익률 | 부채비율 <100% 우수·100~200% 보통·>200% 경고 / 영업이익률 ≥7% 우수·1~7% 보통·<1% 경고 → 합산 우수·양호·보통·주의·위험 |")
     L.append("| 수주 성장동력 | 최근 2년(2025–2026) vs 이전 2년(2023–2024) 건수·금액 | 합산 <3건 표본 부족 / 금액비 ≥1.2 확대 / ≤0.8 축소 / 그 외 유지 (건수 병기) |")
-    L.append("| 종합 등급 | 재무건전성 40 + 수주잔고 25 + MDB강도 15 + 성장동력 20 = 100점 | ≥70점 & 재무건전성 '보통' 이상 → A(강자·안정) / 45~69점(또는 ≥70점이라도 재무건전성 '주의' 이하) → B(경쟁·보통) / <45점 → C(리스크·주의) / 핵심 재무 결측 → D(비교 보류) |")
+    L.append("| 종합 등급 | 재무건전성 40 + 수주잔고 25 + MDB경험도 15 + 성장동력 20 = 100점 | ≥70점 & 재무건전성 '보통' 이상 → A(강자·안정) / 45~69점(또는 ≥70점이라도 재무건전성 '주의' 이하) → B(경쟁·보통) / <45점 → C(리스크·주의) / 핵심 재무 결측 → D(비교 보류) |")
     L.append("")
     L.append("## 3. 종합 Capability 결과표")
     L.append("")
-    L.append("| 기업 | 국가 | 결산 | 등급(점수) | 매출($bn) | 영업이익률 | 순이익($bn) | 부채비율 | 수주잔고($bn) | 잔고/매출 | MDB 3년($bn) | MDB 강도 | 성장동력 | 신용등급 |")
+    L.append("| 기업 | 국가 | 결산 | 등급(점수) | 매출($bn) | 영업이익률 | 순이익($bn) | 부채비율 | 수주잔고($bn) | 잔고/매출 | MDB 3년($bn) | MDB 경험도 | 성장동력 | 신용등급 |")
     L.append("|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|---|")
     order = {"A": 0, "B": 1, "C": 2, "D": 3}
     for c in sorted(cs, key=lambda x: (order[x["grade"]], -(x["score"] or 0))):
@@ -1015,7 +1015,7 @@ def build_markdown(report, data):
     rb = s.get("radar_benchmarks", {}) or {}
     L.append("**레이더 벤치마크 평균** — 축별 유효값(non-null) 평균, 괄호 안 n = 유효 표본 수:")
     L.append("")
-    L.append("| 권역(nat_group) | 기업 수 | 재무건전성 | 수익성 | 수주잔고 | MDB 강도 | 성장동력 |")
+    L.append("| 권역(nat_group) | 기업 수 | 재무건전성 | 수익성 | 수주잔고 | MDB 경험도 | 성장동력 |")
     L.append("|---|---:|---:|---:|---:|---:|---:|")
 
     def _rb_cells(b):
@@ -1041,7 +1041,7 @@ def build_markdown(report, data):
         L.append("")
         if c["score_breakdown"]:
             b = c["score_breakdown"]
-            L.append(f"- 점수 구성: 재무 {b['financial_health']} + 수주잔고 {b['backlog']} + MDB강도 {b['mdb_intensity']} + 성장동력 {b['win_momentum']} = {c['score']:.0f}")
+            L.append(f"- 점수 구성: 재무 {b['financial_health']} + 수주잔고 {b['backlog']} + MDB경험도 {b['mdb_intensity']} + 성장동력 {b['win_momentum']} = {c['score']:.0f}")
         rd = c.get("radar") or {}
         L.append("- 5축 레이더(0~100): " + " · ".join(
             RADAR_METHODOLOGY["axes"][ax]["label"] + " " + ("미확인(null)" if rd.get(ax) is None else f"{rd.get(ax):.1f}")
