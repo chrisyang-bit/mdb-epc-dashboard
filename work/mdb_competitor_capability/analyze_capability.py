@@ -955,7 +955,7 @@ def build_markdown(report, data):
     L.append("")
     L.append(f"- 기준일: {meta['as_of_kst']} · 작성: 규칙 기반 Python 엔진(`analyze_capability.py`)")
     L.append(f"- 원천: MDB 낙찰 원장 `work/mdb_standalone_v3/competitors.json` ({meta['ledger_awards']:,}건·프로필 {meta['ledger_profiles']}개사) + 공개 재무데이터 {s['n_companies']}개사(`capability_data.json`)")
-    L.append(f"- 환율(2026-12-24, exchangerate-api): " + ", ".join(f"{k} {v:,.2f}/USD" for k, v in meta["fx_rates_per_usd"].items()))
+    L.append(f"- 환율(2026-12-24 · 2026-12-25 스냅샷, exchangerate-api — v6.5 ILS 신규): " + ", ".join(f"{k} {v:,.2f}/USD" for k, v in meta["fx_rates_per_usd"].items()))
     L.append("- 주의: MDB 수주는 13개 재원 공개 낙찰 공시 **표본**(3,383건) 기준이며 전체 시장점유율이 아님. EU TED 다년·프레임워크 총액(fw=1) 6건은 경험도·성장동력 계산에서 제외.")
     L.append("")
     L.append("## 1. 공시 확보율·등급 분포")
