@@ -33,6 +33,16 @@ import sys
 import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+WS_ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))   # v6.3: GitHub Actions(저장소 루트) 폴백
+
+def _root_fallback(path):
+    """v6.3: HERE/<f> 가 없으면 저장소 루트(HERE.parent.parent)/<f> 사용 — GitHub Actions 단독 실행 대응."""
+    if path and not os.path.isfile(path):
+        alt = os.path.join(WS_ROOT, os.path.basename(path))
+        if os.path.isfile(alt):
+            return alt
+    return path
+
 DEFAULT_TEMPLATE = os.path.join(HERE, "build_assets", "template_v3.html")
 DEFAULT_WORLD = os.path.join(HERE, "build_assets", "world_svg.json")
 DEFAULT_DATA = os.path.join(HERE, "data.json")
@@ -172,6 +182,13 @@ def build(template_path=DEFAULT_TEMPLATE, world_path=DEFAULT_WORLD, data_path=DE
           competitors_path=DEFAULT_COMPETITORS, nonsovereign_path=DEFAULT_NONSOVEREIGN,
           capability_path=DEFAULT_CAPABILITY):
     log = (lambda *a: None) if quiet else (lambda *a: print(*a, flush=True))
+
+    # v6.3: GitHub Actions(저장소 루트 체크아웃) 대응 — 로컬 경로에 없으면 저장소 루트 파일 사용
+    data_path = _root_fallback(data_path)
+    geo_path = _root_fallback(geo_path)
+    competitors_path = _root_fallback(competitors_path)
+    nonsovereign_path = _root_fallback(nonsovereign_path)
+    capability_path = _root_fallback(capability_path)
 
     template = _read(template_path)
     world = json.loads(_read(world_path))

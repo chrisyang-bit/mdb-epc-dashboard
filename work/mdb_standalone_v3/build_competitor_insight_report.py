@@ -38,7 +38,18 @@ from competitor_insight_stats import (  # noqa: E402
 TEMPLATE = os.path.join(HERE, "build_assets", "template_v3.html")
 FRAGMENT = os.path.join(HERE, "build_assets", "competitor_insight_report.html")
 MD_OUT = os.path.join(WS, "downloads", "MDB_경쟁사_수주_시사점_보고서.md")
-CAPABILITY = os.path.join(HERE, "capability.json")
+
+def _root_fallback(path):
+    """v6.3: HERE/<f> 가 없으면 저장소 루트(HERE.parent.parent)/<f> 사용 — GitHub Actions 대응."""
+    if path and not os.path.isfile(path):
+        alt = os.path.join(WS, os.path.basename(path))
+        if os.path.isfile(alt):
+            return alt
+    return path
+
+CAPABILITY = _root_fallback(os.path.join(HERE, "capability.json"))
+COMPETITORS = _root_fallback(os.path.join(HERE, "competitors.json"))
+DATA_JSON = _root_fallback(os.path.join(HERE, "data.json"))
 MARK_START = "<!-- CMP_INSIGHT_REPORT:START -->"
 MARK_END = "<!-- CMP_INSIGHT_REPORT:END -->"
 

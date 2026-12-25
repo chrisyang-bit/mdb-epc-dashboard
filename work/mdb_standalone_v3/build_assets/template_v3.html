@@ -805,6 +805,27 @@ tr.row.ns-row{background:#fbfbff}
 #capArchiveTable .cm-nat-tag{margin-left:3px}
 .cap-foot-note{font-size:11px;color:var(--muted);margin-top:6px;line-height:1.5}
 .cap-load-msg{padding:10px 2px;font-size:12.5px;color:var(--muted)}
+/* ===== v6.3: 전 242개사 통합 업체 프로필 모달 ===== */
+.up-head-chips{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.cap-list-badge{vertical-align:middle;margin-left:4px}
+#capTable td.cap-nat-cell{white-space:nowrap;max-width:150px}
+.up-listing{font-size:11.6px;color:#475569;margin:3px 0 0;line-height:1.5;overflow-wrap:anywhere}
+.up-listing b{color:#334155}
+.up-former{font-size:11.8px;color:#475569;font-weight:700;margin:3px 0 0;overflow-wrap:anywhere}
+.up-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0}
+.up-metric{background:#f8fafd;border:1px solid var(--line);border-radius:10px;padding:8px 9px;min-width:0}
+.up-metric .k{font-size:11px;color:var(--muted);font-weight:700}
+.up-metric .v{font-size:17px;font-weight:800;color:var(--navy);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.3}
+.up-metric .v small{font-size:11px;font-weight:700;color:var(--muted);margin-left:1px}
+.up-radar-wrap{margin:8px 0 2px}
+.up-radar-wrap .cap-radar-card{max-width:360px;margin:0 auto}
+.up-ext-list{margin:4px 0 0;padding-left:18px;font-size:12.4px;line-height:1.55;color:#22344f;overflow-wrap:anywhere}
+.up-ext-src{font-size:11px;color:var(--muted);line-height:1.55;overflow-wrap:anywhere}
+.up-ext-src a{overflow-wrap:anywhere}
+.up-fallback-note{background:#fff7ed;border:1px solid #fed7aa;border-left:4px solid #ea580c;border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.55;color:#7c2d12;margin-bottom:8px;overflow-wrap:anywhere}
+.up-linked-note{background:#eff6ff;border:1px solid #bfdbfe;border-left:4px solid #1d4ed8;border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.55;color:#1e3a8a;margin-bottom:8px;overflow-wrap:anywhere}
+.up-diag>summary{cursor:pointer;font-size:11.8px;font-weight:800;color:#1e3a8a;padding:4px 0;min-height:30px}
+@media (max-width:560px){ .up-metrics{grid-template-columns:repeat(2,minmax(0,1fr))} }
 @media (max-width:980px){ .cmp-kpis{grid-template-columns:repeat(3,1fr)} .cmp-filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
 @media (max-width:760px){ .cap-detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))} .cap-chip{padding:5px 10px;font-size:12px} .cap-detail-flex{flex-direction:column} .cap-radar-col{flex:0 0 auto;max-width:100%;width:100%} .cap-radar-svg{width:100%;max-width:260px} }
 @media (max-width:560px){ .cmp-kpis{grid-template-columns:repeat(2,1fr)} .cmp-filter-grid{grid-template-columns:1fr} .cmp-prof-stats{grid-template-columns:repeat(2,1fr)} .cmp-title-row h2{font-size:16px} }
@@ -1769,7 +1790,7 @@ table.brief-table .bt-star{color:#d97706;font-weight:800}
     <div id="cmpInsightReport" class="brief-report cmp-insight-report">
       <div id="cmpInsightFilterBox" class="ci-filterbox" hidden></div>
       <!-- CMP_INSIGHT_REPORT:START -->
-<div class="ci-head"><div><h1 id="cmpInsightTitle">MDB·EDCF 경쟁사 수주 시사점 보고서</h1><p class="ci-sub">13개 재원 · 프로필 95개사 · competitors.json v1.1 · 데이터 기준 2026-12-24 10:12:34 KST · 작성 2026-12-26 05:46 KST</p></div><span class="brief-tag">GS건설 BD 관점 · A4 세로</span></div>
+<div class="ci-head"><div><h1 id="cmpInsightTitle">MDB·EDCF 경쟁사 수주 시사점 보고서</h1><p class="ci-sub">13개 재원 · 프로필 95개사 · competitors.json v1.1 · 데이터 기준 2026-12-24 10:12:34 KST · 작성 2026-12-26 06:22 KST</p></div><span class="brief-tag">GS건설 BD 관점 · A4 세로</span></div>
 <div class="ci-callout">이 보고서의 모든 건수·비율·평균·사례는 대시보드에 내장된 <b>검증 낙찰 원장(competitors.json, 3,383건)</b>을 Python으로 전수 집계한 결과입니다. <b>현재 화면의 표 필터와 무관한 전체 원장 기준</b>이며, 13개 재원의 공개 낙찰 공시만 수집한 <b>표본</b>이므로 전체 시장점유율이 아닙니다. USD 금액은 고정 참고환율 환산 추정치이고, EU (TED) 다년·프레임워크 6건($79.12B)은 합계·평균에서 제외했습니다. 숫자와 해석 문장·§8 Capability 진단까지 전부 <b>규칙 기반(Python)</b>으로 생성됩니다.</div>
 <div class="ci-kpis"><div class="ci-kpi"><div class="k">검증 낙찰 사례</div><div class="v">3,383건</div><div class="s">13개 재원 · 2011–2026</div></div><div class="ci-kpi"><div class="k">USD 환산 공시액</div><div class="v">$138.95B</div><div class="s">프레임워크 6건($79.12B) 제외 · 전체 $218.07B</div></div><div class="ci-kpi"><div class="k">프로필 업체</div><div class="v">95개사</div><div class="s">매칭 721건 · 멤버십 750(JV 양사 계상)</div></div><div class="ci-kpi"><div class="k">한국계 낙찰</div><div class="v">153건 · 4.5%</div><div class="s">$10.46B · 금액 7.5%</div></div><div class="ci-kpi"><div class="k">한국계 중 EDCF</div><div class="v">134건 · 87.6%</div><div class="s">$6.45B · 61.6% — EDCF 134건은 100.0% 한국계</div></div><div class="ci-kpi"><div class="k">비EDCF 한국계</div><div class="v">19건 · 0.6%</div><div class="s">$4.02B · 금액 3.0%</div></div></div>
 <h2 class="ci-h2">1. 핵심 요약 (Executive Summary)</h2>
@@ -5925,6 +5946,33 @@ function wireCompetitorEvents(){
   $("cmpModalClose").addEventListener("click", closeCmpModal);
   $("cmpModalBack").addEventListener("click", closeCmpModal);
   $("cmpModalBody").addEventListener("click", (e)=>{
+    /* v6.3: 통합 업체 프로필 모달 — 레이더 배경 평균 전환 */
+    const rb=e.target.closest("[data-cap-radar-base]");
+    if(rb){
+      CAP_ST.radarBase = (rb.getAttribute("data-cap-radar-base")==="overall") ? "overall" : "group";
+      const mcard=document.querySelector("#cmpModal .modal-card");
+      const mtop=mcard?mcard.scrollTop:0;
+      if(UNIFIED_PROF_ID) renderUnifiedProfile(UNIFIED_PROF_ID);
+      if(mcard) mcard.scrollTop=mtop;
+      return;
+    }
+    /* v6.3: 통합 업체 프로필 모달 — 원장 연결 업체 필터 / 미연결 업체 업체명 검색 폴백 */
+    const uf=e.target.closest("[data-up-filter-ids]");
+    const us=e.target.closest("[data-up-search-kw]");
+    if(uf || us){
+      const nm=(uf||us).getAttribute("data-up-filter-name")||"";
+      const st={region:"전체",mdb:"전체",group:"전체",sub:"전체",nat:"전체",year:"전체",min:0,kw:"",selCo:null,selCol:null,expanded:false,page:1,capCos:null,capName:nm};
+      if(uf){ st.capCos=String(uf.getAttribute("data-up-filter-ids")||"").split("|").filter(Boolean); }
+      else { st.kw=us.getAttribute("data-up-search-kw")||""; }
+      closeCmpModal();
+      Object.assign(CMP_ST, st);
+      const sb=$("cfSearch"); if(sb) sb.value=CMP_ST.kw||"";
+      renderCompetitors();
+      const card=$("cmpAwardsCard");
+      if(card && card.scrollIntoView){ try{ card.scrollIntoView({behavior:"smooth",block:"start"}); }catch(err){ card.scrollIntoView(); } }
+      showToast(uf ? ("검증 낙찰 사례 필터: "+nm+" ("+cmpResult().length+"건)") : ("낙찰 사례 표 검색: ‘"+CMP_ST.kw+"’ ("+cmpResult().length+"건)"), 3200);
+      return;
+    }
     const f=e.target.closest("[data-cm-filter-co]");
     if(!f) return;
     const cid=f.getAttribute("data-cm-filter-co");
@@ -6018,6 +6066,17 @@ function capTagHtml(text, kind){
   return '<span class="cap-tag '+(map[kind]||"t-mute")+'">'+esc(text)+'</span>';
 }
 function capIntensityKind(tag){ return tag==="적정" ? "good" : (tag==="과다" ? "warn" : "mute"); }
+/* v6.3: 상장 배지 축약 — 표에는 짧은 라벨(상장/비상장/국영·모회사 상장/미확인), 원문 전체는 title·진단·프로필 모달에 보존 */
+function capListingShort(s){
+  const t = String(s==null ? "" : s).trim();
+  if(!t) return "미확인";
+  return (t.split(" (")[0] || t).trim() || t;
+}
+function capListingFull(c){
+  const s = String((c && c.listing_status) || "미확인").trim();
+  const d = (c && c.listing_detail) ? String(c.listing_detail).trim() : "";
+  return d ? (s + " — " + d) : s;
+}
 function capMomentumKind(m){ return m==="확대" ? "good" : (m==="유지" ? "ok" : (m==="축소" ? "warn" : "mute")); }
 function capCreditShort(r){
   if(!r) return null;
@@ -6363,11 +6422,11 @@ function capRender(){
     const mom = capTagHtml(c.win_momentum||"미확인", capMomentumKind(c.win_momentum));
     let h = '<tr class="cap-row'+(isGs?" is-gs":"")+'" data-cap-row="'+esc(c.id)+'">'+
       '<td><button type="button" class="cap-co-btn" data-cap-co="'+esc(c.id)+'" title="아래 검증 낙찰 사례를 이 업체 프로필로 필터링 (프로필 미등재 업체는 업체명 검색으로 필터)">'+esc(c.name_ko)+'</button>'+
-      ((c.profile_ids&&c.profile_ids.length)?'<button type="button" class="cap-prof-btn" data-cap-prof="'+esc(c.id)+'" title="competitors.json 업체 프로필 보기 — 주요 경쟁우위·GS건설 시사점·낙찰 사례">ⓘ 프로필</button>':'')+
+      '<button type="button" class="cap-prof-btn" data-cap-prof="'+esc(c.id)+'" title="통합 업체 프로필 보기 — 공시 재무·5축 레이더·MDB 검증 낙찰 사례">ⓘ 프로필</button>'+
       '<span class="cap-co-en">'+esc(c.name_en||"")+'</span>'+
       (function(){ const fn=(c.former_names||[]); if(!fn.length || String(c.name_ko||"").indexOf("구 ")>=0) return ""; const disp=fn.filter(x=>/[가-힣]/.test(x))[0]||fn[0]; return '<span class="cap-co-former" title="구 사명·M&A 이력: '+esc(fn.join(", "))+'">(구 '+esc(disp)+(fn.length>1?(" 외 "+(fn.length-1)+"건"):"")+')</span>'; })()+
       '<button type="button" class="cap-det-btn" data-cap-det="'+esc(c.id)+'" aria-expanded="'+(open?"true":"false")+'">'+(open?"▴ 접기":"▾ 진단")+'</button></td>'+
-      '<td>'+esc(c.nat||"—")+((c._natgrp && c._natgrp!==c.nat) ? '<span class="cm-nat-tag" title="권역">'+esc(c._natgrp)+'</span>' : '')+'<span class="cm-nat-tag">'+esc(c.listing_status||"미확인")+'</span></td>'+
+      '<td class="cap-nat-cell">'+esc(c.nat||"—")+((c._natgrp && c._natgrp!==c.nat) ? '<span class="cm-nat-tag" title="권역">'+esc(c._natgrp)+'</span>' : '')+'<span class="cm-nat-tag cap-list-badge" title="'+esc(capListingFull(c))+'">'+esc(capListingShort(c.listing_status))+'</span></td>'+
       '<td><span class="cap-grade '+gcls+'">'+esc(c.grade||"D")+'</span><span class="cap-score">'+(c.score==null||isNaN(c.score)?"미확인":esc(Number(c.score).toFixed(1)+"점"))+'</span></td>'+
       '<td class="cap-num">'+capNumHtml(c.revenue_usd_b,2)+'</td>'+
       '<td class="cap-num">'+capPctHtml(c.operating_margin_pct,2)+'</td>'+
@@ -6445,13 +6504,149 @@ function capShowCompany(cid){
   scrollToCard();
   showToast("검증 낙찰 사례 필터: "+c.name_ko+" (프로필 "+ids.join("·")+") — "+cmpResult().length+"건", 3200);
 }
-function capOpenProfile(cid){
+/* ===== v6.3: 전 242개사 통합 업체 프로필 모달 =====
+   공시·Capability(규칙 기반) + 5축 레이더 + 외부 검증 프로필(profile_ext, 있으면) + MDB 검증 낙찰 원장
+   — 원장 연결 업체(competitors.json profile_ids): 주요 경쟁우위·GS건설 시사점·검증 낙찰 사례 전부
+   — 원장 미연결 업체: 업체명 검색 폴백 건수 또는 ‘MDB 검증 낙찰 원장 미등재 (0건)’ 정직 표기 */
+let UNIFIED_PROF_ID = null;
+function upLedgerSearch(c){
+  if(!CMP_DATA || !c) return {n:0, kw:"", rows:[]};
+  const toks = [c.name_ko, c.name_en, (c.former_names||[])[0]].filter(Boolean).map(t=>String(t).trim()).filter(Boolean);
+  for(let i=0;i<toks.length;i++){
+    const q = toks[i].toLowerCase();
+    const rows = CMP_DATA.awards.filter(a=>{
+      const hay = [a.co, a.jv, a.p, a.c, a.s].join(" ").toLowerCase();
+      return hay.indexOf(q) >= 0;
+    });
+    if(rows.length) return {n:rows.length, kw:toks[i], rows:rows};
+  }
+  return {n:0, kw:"", rows:[]};
+}
+function upExtHtml(c){
+  const e = (c && c.profile_ext && typeof c.profile_ext === "object" && Object.keys(c.profile_ext).length) ? c.profile_ext : null;
+  if(!e){
+    return '<div class="modal-sec"><h4>외부 검증 프로필</h4><div class="hint">외부 검증 프로필(본사·핵심 사업 분야·대표 프로젝트)은 아직 미수록입니다 — 이 프로필은 공시 재무와 MDB 검증 낙찰 원장 기준입니다.</div></div>';
+  }
+  const arr = (v)=>Array.isArray(v)?v.filter(Boolean):(v?[v]:[]);
+  const segs = arr(e.core_segments), projs = arr(e.key_projects), srcs = arr(e.sources);
+  const K = '<div style="font-size:11.5px;color:var(--muted);font-weight:700">';
+  let h = '<div class="modal-sec"><h4>외부 검증 프로필</h4><div class="facts">'+
+    '<div><div class="f-k">본사</div><div class="f-v">'+esc(e.hq||"미확인")+'</div></div>'+
+    '<div><div class="f-k">설립</div><div class="f-v">'+(e.founded?esc(String(e.founded))+"년":"미확인")+'</div></div>'+
+    '<div><div class="f-k">핵심 사업 분야</div><div class="f-v">'+esc(segs.length?segs.join(", "):"미확인")+'</div></div>'+
+    '<div><div class="f-k">공식 사이트</div><div class="f-v">'+(e.official_url?'<a href="'+esc(e.official_url)+'" target="_blank" rel="noopener noreferrer">'+esc(e.official_url)+' ↗</a>':"미확인")+'</div></div>'+
+    '</div>';
+  if(projs.length) h += '<div style="margin-top:6px">'+K+'대표 프로젝트</div><ul class="up-ext-list">'+projs.map(p=>'<li>'+esc(String(p))+'</li>').join("")+'</ul>';
+  if(e.competitive_edge) h += '<div style="margin-top:6px">'+K+'경쟁우위</div><div class="cmp-prof-box">'+esc(e.competitive_edge)+'</div>';
+  if(e.gs_note) h += '<div style="margin-top:6px">'+K+'GS건설·국내사 시사점</div><div class="cmp-prof-box">'+esc(e.gs_note)+'</div>';
+  if(srcs.length) h += '<div class="up-ext-src" style="margin-top:6px">출처: '+srcs.map(u=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(u)+' ↗</a>').join(" · ")+'</div>';
+  return h+'</div>';
+}
+function upLinkedLedgerHtml(c){
+  const ids = (c.profile_ids||[]).filter(Boolean);
+  const comps = (CMP_DATA && ids.length) ? ids.map(id=>CMP_DATA.byId[id]).filter(Boolean) : [];
+  const primary = comps[0] || null;
+  const all = CMP_DATA ? CMP_DATA.awards.filter(a=>(a.cids||[]).some(id=>ids.indexOf(id)>=0)) : [];
+  const usd = all.reduce((s,a)=>s+(a.u||0),0);
+  const countries = new Set(all.map(a=>a.c).filter(x=>x&&x!=="미확인"));
+  const sorted = all.slice().sort(cmpAwardSort);
+  const list = sorted.slice(0,12);
+  const K = '<div style="font-size:11.5px;color:var(--muted);font-weight:700">';
+  let h = '<div class="modal-sec"><h4>MDB 검증 낙찰 사례</h4>';
+  h += '<div class="up-linked-note">competitors.json 업체 프로필 연결('+esc(ids.join(" · "))+') — MDB 검증 낙찰 원장 '+all.length+'건 기준.</div>';
+  h += '<div class="cmp-prof-stats">'+
+    '<div class="cmp-prof-stat"><div class="k">검증 낙찰</div><div class="v">'+all.length+'건</div></div>'+
+    '<div class="cmp-prof-stat"><div class="k">USD 공시분 합</div><div class="v">'+cmpFmtUsd(usd)+'</div></div>'+
+    '<div class="cmp-prof-stat"><div class="k">참여 국가</div><div class="v">'+countries.size+'개국</div></div>'+
+    '<div class="cmp-prof-stat"><div class="k">MDB 최근 3년</div><div class="v">'+(c.mdb_recent3_count!=null?esc(String(c.mdb_recent3_count))+'건':capNullHtml())+'</div></div>'+
+    '</div>';
+  if(primary){
+    h += '<div class="facts">'+
+      '<div><div class="f-k">주요 재원(MDB)</div><div class="f-v">'+esc(primary.mdbs||"—")+'</div></div>'+
+      '<div><div class="f-k">핵심 권역</div><div class="f-v">'+esc(primary.regions||"—")+'</div></div>'+
+      '<div><div class="f-k">핵심 세부분야</div><div class="f-v">'+esc(primary.sectors||"—")+'</div></div>'+
+      '<div><div class="f-k">국적 · 그룹</div><div class="f-v">'+esc((primary.nat||c.nat||"—")+" · "+(primary.grp||"—"))+'</div></div>'+
+      '</div>';
+  }
+  comps.forEach(function(p){
+    const suffix = comps.length>1 ? ' — '+esc(p.short||p.name||p.id) : '';
+    if(p.why) h += '<div style="margin-top:6px">'+K+'주요 경쟁우위 (Why they win)'+suffix+'</div><div class="cmp-prof-box">'+esc(p.why)+'</div>';
+    if(p.gs) h += '<div style="margin-top:6px">'+K+'GS건설·국내사 시사점'+suffix+'</div><div class="cmp-prof-box">'+esc(p.gs)+'</div>';
+  });
+  h += '<div style="margin-top:8px">'+K+'검증 낙찰 사례 ('+all.length+'건'+(all.length>list.length?' · 최신 '+list.length+'건':"")+')</div><div class="cmp-award-list" style="margin-top:4px">'+list.map(cmpAwardItemHTML).join("")+'</div>'+
+    (all.length>list.length?'<div class="hint" style="margin-top:6px">외 '+(all.length-list.length)+'건은 아래 낙찰 사례 표에서 이 업체로 필터해 확인할 수 있습니다.</div>':'')+'</div>';
+  h += '<div class="modal-actions"><button type="button" class="btn-primary" data-up-filter-ids="'+esc(ids.join("|"))+'" data-up-filter-name="'+esc(c.name_ko)+'">이 업체로 검증 낙찰 사례 필터링</button></div></div>';
+  return h;
+}
+function upUnlinkedLedgerHtml(c){
+  const s = upLedgerSearch(c);
+  if(!s.n){
+    return '<div class="modal-sec"><h4>MDB 검증 낙찰 사례</h4>'+
+      '<div class="cmp-prof-box">MDB 검증 낙찰 원장 미등재 (0건) — competitors.json 업체 프로필과 낙찰 원장에 이 업체가 등재되어 있지 않습니다. MDB 수주강도·수주 성장동력은 산출 보류(0점)로 처리됩니다.</div></div>';
+  }
+  const rows = s.rows.slice().sort(cmpAwardSort);
+  const list = rows.slice(0,12);
+  const usd = rows.reduce((a,x)=>a+(x.u||0),0);
+  let h = '<div class="modal-sec"><h4>MDB 검증 낙찰 사례</h4>'+
+    '<div class="up-fallback-note"><b>MDB 검증 낙찰 원장 미등재</b> — competitors.json 업체 프로필 미등재. 아래 '+rows.length+'건은 낙찰 원장에서 업체명 ‘'+esc(s.kw)+'’ 문자열 검색으로 찾은 폴백 결과입니다(동명이인·JV 표기 혼재 가능 · 업체 귀속 미검증).</div>'+
+    '<div class="cmp-prof-stats">'+
+      '<div class="cmp-prof-stat"><div class="k">업체명 검색 폴백</div><div class="v">'+rows.length+'건</div></div>'+
+      '<div class="cmp-prof-stat"><div class="k">USD 공시분 합</div><div class="v">'+cmpFmtUsd(usd)+'</div></div>'+
+      '<div class="cmp-prof-stat"><div class="k">검색어</div><div class="v" style="font-size:14px">'+esc(s.kw)+'</div></div>'+
+      '<div class="cmp-prof-stat"><div class="k">원장 프로필</div><div class="v" style="font-size:14px">미등재</div></div>'+
+    '</div>'+
+    '<div class="cmp-award-list">'+list.map(cmpAwardItemHTML).join("")+'</div>'+
+    (rows.length>list.length?'<div class="hint" style="margin-top:6px">외 '+(rows.length-list.length)+'건은 아래 낙찰 사례 표에서 ‘'+esc(s.kw)+'’ 검색으로 확인할 수 있습니다.</div>':'')+
+    '<div class="modal-actions"><button type="button" class="btn-ghost" data-up-search-kw="'+esc(s.kw)+'" data-up-filter-name="'+esc(c.name_ko)+'">낙찰 사례 표에서 ‘'+esc(s.kw)+'’ 검색 적용</button></div></div>';
+  return h;
+}
+function renderUnifiedProfile(cid){
   if(!CAP_DATA) return;
   const c = (CAP_DATA.companies||[]).find(x=>x.id===cid); if(!c) return;
+  UNIFIED_PROF_ID = cid;
+  const gcls = c.grade==="A"?"gA":(c.grade==="B"?"gB":(c.grade==="C"?"gC":(c.grade==="D"?"gD":"gN")));
+  const fn = (c.former_names||[]);
+  const credit = capCreditShort(c.credit_rating);
   const ids = (c.profile_ids||[]).filter(Boolean);
-  if(!ids.length){ showToast("이 업체는 competitors.json 프로필과 조인되지 않았습니다.", 2600); return; }
-  openCmpProfile(ids[0]);
+  const ngrp = c._natgrp || c.nat_group;
+  const scoreTxt = (c.score==null || isNaN(c.score)) ? "비교 보류" : (Number(c.score).toFixed(1)+"점");
+  const enrTxt = c.enr_intl_rank!=null ? ("ENR 해외 "+c.enr_intl_rank+"위 · "+String(c.enr_year||capEnrYear())+"년판 · "+(c.enr_tier||"")) : ("ENR "+capEnrYear()+" 순위 미확인");
+  let h = '<div class="m-badges up-head-chips">'+
+    '<span class="badge cm-prof-badge">업체 프로필</span>'+
+    '<span class="cm-nat-tag" style="margin-left:0">'+esc(c.nat||"—")+'</span>'+
+    (ngrp && ngrp!==c.nat ? '<span class="cm-nat-tag" style="margin-left:0" title="권역(nat_group)">'+esc(ngrp)+'</span>' : '')+
+    '<span class="cm-nat-tag" style="margin-left:0" title="'+esc(capListingFull(c))+'">'+esc(capListingShort(c.listing_status))+'</span>'+
+    '<span class="cap-grade '+gcls+'">'+esc(c.grade||"D")+'</span>'+
+    '<span class="cap-score" style="display:inline;margin-top:0">'+esc(scoreTxt)+'</span>'+
+    '<span class="cm-nat-tag" style="margin-left:0" title="ENR Top 250 International Contractors 해외(본국 외) 시공매출 기준 순위 — 참고 지표">'+esc(enrTxt)+'</span>'+
+  '</div>'+
+  '<h3 id="cmpModalTitle">'+esc(c.name_ko)+'<span class="cmp-modal-en">'+esc(c.name_en||"")+'</span></h3>'+
+  (fn.length?'<div class="up-former">구 사명 · M&amp;A 이력: '+esc(fn.join(", "))+'</div>':"")+
+  '<div class="up-listing"><b>상장 상태</b>: '+esc(capListingFull(c))+'</div>'+
+  '<div class="up-metrics">'+
+    '<div class="up-metric"><div class="k">연매출</div><div class="v">'+(c.revenue_usd_b!=null?('$'+esc(Number(c.revenue_usd_b).toFixed(2))+'<small>B</small>'):capNullHtml())+'</div></div>'+
+    '<div class="up-metric"><div class="k">영업이익률</div><div class="v">'+(c.operating_margin_pct!=null?(capPctHtml(c.operating_margin_pct,2)+'<small>%</small>'):capNullHtml())+'</div></div>'+
+    '<div class="up-metric"><div class="k">부채비율</div><div class="v">'+(c.debt_to_equity_pct!=null?(capPctHtml(c.debt_to_equity_pct,1)+'<small>%</small>'):capNullHtml())+'</div></div>'+
+    '<div class="up-metric" title="'+esc(c.backlog_usd_b!=null?("수주잔고 $"+Number(c.backlog_usd_b).toFixed(1)+"B · "+(c.backlog_status||"")):"수주잔고 미확인")+'"><div class="k">수주잔고 / 매출</div><div class="v">'+(c.backlog_to_revenue!=null?(esc(Number(c.backlog_to_revenue).toFixed(2))+'<small>x</small>'):capNullHtml())+'</div></div>'+
+    '<div class="up-metric"><div class="k">신용등급</div><div class="v" style="font-size:13px">'+(credit?esc(credit):capNullHtml())+'</div></div>'+
+    '<div class="up-metric"><div class="k">결산연도</div><div class="v" style="font-size:13px">'+esc(c.fiscal_period||"미확인")+'</div></div>'+
+  '</div>'+
+  '<div class="modal-sec"><h4>5축 레이더 <span class="hint" style="font-weight:600">0–100 정규화 · 권역 평균 ↔ 전체 평균</span></h4><div class="up-radar-wrap">'+capRadarBlockHtml(c)+'</div></div>'+
+  '<div class="modal-sec"><h4>규칙 기반 경쟁 포지션 · 시사점</h4><div class="cmp-prof-box">'+esc(c.profile_summary||"포지션 요약 미생성")+'</div>'+
+    '<details class="up-diag"><summary>규칙 자동 진단 전문 보기</summary><div class="cmp-prof-box" style="margin-top:4px">'+esc(c.diagnosis||"")+'</div></details></div>'+
+  upExtHtml(c)+
+  (ids.length ? upLinkedLedgerHtml(c) : upUnlinkedLedgerHtml(c))+
+  '<div class="hint" style="margin-top:8px">근거: capability.json(공시 재무 · 규칙 기반 산출'+(c.profile_ext?" · 외부 검증 프로필 포함":"")+') · competitors.json(MDB 검증 낙찰 원장 3,383건 · 프로필 95개사). 미확인 항목은 추정 없이 ‘미확인’으로 표기합니다.</div>';
+  openCmpModal(h);
 }
+function openUnifiedProfile(cid){
+  if(!CAP_DATA){ if(typeof capLoad==="function") capLoad().then(()=>openUnifiedProfile(cid)).catch(()=>showToast("Capability 데이터를 불러오지 못했습니다.",2600)); return; }
+  const c = (CAP_DATA.companies||[]).find(x=>x.id===cid); if(!c){ showToast("업체 프로필을 찾을 수 없습니다.",2600); return; }
+  UNIFIED_PROF_ID = cid;
+  if(!CMP_DATA && typeof cmpLoad==="function"){ cmpLoad().then(()=>renderUnifiedProfile(cid)).catch(()=>renderUnifiedProfile(cid)); return; }
+  renderUnifiedProfile(cid);
+}
+function capOpenProfile(cid){ openUnifiedProfile(cid); }
 function exportCapabilityCsv(){
   if(!CAP_DATA){ showToast("Capability 데이터를 아직 불러오지 못했습니다.", 3000); return; }
   const rows = capFiltered();

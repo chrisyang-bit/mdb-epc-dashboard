@@ -37,6 +37,15 @@ v5.4 추가 — 5축 레이더 정규화(0~100, 미확인은 null):
   · mdb           = subscores.mdb_intensity ÷ 15 × 100 (원장 미등재면 null — 0으로 그리지 않음)
   · momentum      = subscores.win_momentum ÷ 20 × 100 (표본 부족·원장 미등재면 null)
   · summary.radar_benchmarks = 전체 및 12개 nat_group 별 축별 유효값 평균 + 유효 표본 수 n
+
+v6.3 추가 — 전 242개사 통합 업체 프로필:
+  · profile_summary: 전 기업(242개사)에 100% 규칙 기반으로 자동 생성하는 포지션 문장
+      (상장 상태·국적/권역·종합등급·연매출·영업이익률·부채비율·수주잔고 배수·ENR 해외순위·
+       MDB 검증 낙찰 원장 등재 여부·최근 3년 실적·수주 성장동력·등급 기반 포지션). 추정·과장 없음.
+  · profile_ext: 선택 입력 `company_profiles_enriched.json`(외부 검증 프로필)이 있으면
+      기업 ID로 매칭해 병합. 파일이 없으면 None으로 안전 동작.
+  · GitHub Actions(저장소 루트 실행) 대응: 낙찰 원장 competitors.json 이
+      work/mdb_standalone_v3/ 에 없으면 저장소 루트(WS/competitors.json)를 사용.
 """
 from __future__ import annotations
 
@@ -50,8 +59,20 @@ from collections import Counter, defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WS = os.path.abspath(os.path.join(HERE, "..", ".."))
-LEDGER_PATH = os.path.join(WS, "work", "mdb_standalone_v3", "competitors.json")
-DATA_PATH = os.path.join(HERE, "capability_data.json")
+def _root_fallback(path):
+    """v6.3: GitHub Actions(저장소 루트 체크아웃) 대응 — 원래 경로가 없으면 저장소 루트(WS/<파일명>) 사용."""
+    if path and not os.path.isfile(path):
+        alt = os.path.join(WS, os.path.basename(path))
+        if os.path.isfile(alt):
+            return alt
+    return path
+
+
+LEDGER_PATH = _root_fallback(os.path.join(WS, "work", "mdb_standalone_v3", "competitors.json"))
+DATA_PATH = _root_fallback(os.path.join(HERE, "capability_data.json"))
+ENRICHED_PATH = os.path.join(HERE, "company_profiles_enriched.json")   # v6.3 선택 입력(외부 검증 프로필)
+PROFILE_EXT_FIELDS = ("hq", "founded", "core_segments", "key_projects", "competitive_edge",
+                      "gs_note", "official_url", "sources")
 REPORT_PATH = os.path.join(HERE, "capability_report.json")
 MD_PATH = os.path.join(WS, "downloads", "MDB_경쟁사_재무역량_Capability_분석.md")
 ARCHIVE_PATH = os.path.join(HERE, "checked_excluded_archive.json")
@@ -426,6 +447,126 @@ def diagnose(c):
     return " ".join(parts)
 
 
+def _usd_b_txt(v):
+    return "미확인" if v is None else f"${v:.2f}B"
+
+
+def build_profile_summary(c):
+    """v6.3: 전 기업 통합 프로필용 규칙 기반 포지션 요약 문장.
+
+    공시·원장 값만 사용한다(추정·과장 없음). 없으면 ‘미확인’으로 표기.\n    구성: 국적/권역·상장 → 종합등급(점수) → 재무(매출·영업이익률·부채비율) → 수주잔고 배수
+          → ENR 해외순위 → MDB 검증 낙찰 원장 등재 여부·최근 3년 실적 → 수주 성장동력 → 등급 기반 포지션.
+    """
+    parts = []
+    listing = c.get("listing_status") or "미확인"
+    nat, ngrp = c["nat"], c.get("nat_group")
+    loc_txt = nat if (not ngrp or ngrp == nat) else f"{nat} · {ngrp}"
+    parts.append(f"{c['name_ko']} — {loc_txt} · {listing}.")
+    score_txt = "점수 산정 보류" if c.get("score") is None else f"{c['score']:.1f}점"
+    parts.append(f"종합 {c['grade']}등급({score_txt}).")
+
+    fh = c.get("financial_health") or {}
+    rev, om, de = c.get("revenue_usd_b"), c.get("operating_margin_pct"), c.get("debt_to_equity_pct")
+    fin = []
+    if rev is not None:
+        fin.append(f"연매출 ${rev:.2f}B")
+    if om is not None:
+        fin.append(f"영업이익률 {om:.2f}%({fh.get('margin_label', '미확인')})")
+    if de is not None:
+        fin.append(f"부채비율 {de:.1f}%({fh.get('debt_label', '미확인')})")
+    if fin:
+        parts.append(", ".join(fin) + f" → 재무건전성 {fh.get('level', '미확인')}.")
+    else:
+        parts.append("핵심 재무지표(연매출·영업이익률·부채비율) 결측 — 재무건전성 산출 불가.")
+
+    if c.get("backlog_usd_b") is not None and c.get("backlog_to_revenue") is not None:
+        parts.append(f"수주잔고 ${c['backlog_usd_b']:.1f}B(매출의 {c['backlog_to_revenue']:.2f}배, {c.get('backlog_status', '미확인')}).")
+    else:
+        parts.append("수주잔고 미확인.")
+
+    if c.get("enr_intl_rank") is not None:
+        parts.append(f"ENR Top 250 International 해외 {c['enr_intl_rank']}위({c.get('enr_year') or '연도 미확인'}년판, {c.get('enr_tier', '미확인')}).")
+    else:
+        parts.append("ENR Top 250 International 해외순위 미확인.")
+
+    mi = c.get("mdb_win_intensity") or {}
+    if c.get("profile_ids"):
+        pct_txt = "산출불가" if mi.get("value_pct") is None else f"{mi['value_pct']:.1f}%"
+        parts.append(
+            f"MDB 검증 낙찰 원장 등재(competitors.json 프로필 {'·'.join(c['profile_ids'])}) — "
+            f"최근 3년(2024–2026) {mi.get('recent3_count', 0)}건·{(mi.get('recent3_usd_b') or 0.0):.2f}십억 달러, "
+            f"MDB 수주강도 {pct_txt}({mi.get('tag', '미확인')})."
+        )
+    else:
+        parts.append("MDB 검증 낙찰 원장 미등재 — MDB 수주강도 산출 보류(0점).")
+
+    wm = c.get("win_momentum") or {}
+    r2, p2 = wm.get("recent2") or {}, wm.get("prior2") or {}
+    parts.append(
+        f"수주 성장동력 {wm.get('label', '미확인')} — 최근 2년(2025–2026) {r2.get('count', 0)}건·"
+        f"{(r2.get('usd_b') or 0.0):.2f}십억 달러 vs 이전 2년(2023–2024) {p2.get('count', 0)}건·"
+        f"{(p2.get('usd_b') or 0.0):.2f}십억 달러."
+    )
+
+    position = {
+        "A": "포지션: 종합 A등급(강자·안정 구간) — 종합점수 70점 이상·재무건전성 보통 이상.",
+        "B": "포지션: 종합 B등급(경쟁·보통 구간) — 선별 수주와 수익성 관리가 관건.",
+        "C": "포지션: 종합 C등급(리스크·주의 구간) — 재무·수주 리스크 점검 필요.",
+        "D": "포지션: 종합 D등급(비교 보류) — 핵심 재무 결측으로 직접 비교 보류, ENR 순위·원장 사례로만 참고.",
+    }.get(c.get("grade"), "포지션: 비교 보류.")
+    parts.append(position)
+    return " ".join(parts)
+
+
+def load_enriched_profiles():
+    """v6.3: 선택 입력 company_profiles_enriched.json 로드.
+
+    지원 형식: {"profiles": {"<id>": {...}}} (표준) / {"companies": [{"id": ...}]} / {"<id>": {...}}.
+    파일이 없거나 읽을 수 없으면 ({}, info) 로 안전 동작한다.
+    """
+    info = {"available": False, "file": os.path.basename(ENRICHED_PATH), "count": 0, "matched": 0, "unmatched_ids": []}
+    if not os.path.isfile(ENRICHED_PATH):
+        return {}, info
+    try:
+        raw = load_json(ENRICHED_PATH)
+    except Exception as e:  # noqa: BLE001
+        info["error"] = str(e)
+        print(f"[경고] {ENRICHED_PATH} 읽기 실패 — profile_ext 없이 진행: {e}")
+        return {}, info
+    profs = None
+    if isinstance(raw, dict):
+        profs = raw.get("profiles")
+        if profs is None and isinstance(raw.get("companies"), list):
+            profs = raw.get("companies")
+        if profs is None:
+            profs = {k: v for k, v in raw.items() if isinstance(v, dict) and k != "meta"}
+    if isinstance(profs, list):
+        profs = {str(p.get("id")): p for p in profs if isinstance(p, dict) and p.get("id")}
+    if not isinstance(profs, dict):
+        profs = {}
+    out = {}
+    for cid, p in profs.items():
+        if not isinstance(p, dict):
+            continue
+        rec = {}
+        for k in PROFILE_EXT_FIELDS:
+            v = p.get(k)
+            if v is None or v == "" or v == [] or v == {}:
+                continue
+            if k in ("core_segments", "key_projects", "sources") and not isinstance(v, list):
+                v = [v]
+            rec[k] = v
+        if rec:
+            out[str(cid)] = rec
+    info.update({
+        "available": True,
+        "count": len(out),
+        "generated_at_kst": (raw.get("meta") or {}).get("generated_at_kst") if isinstance(raw, dict) else None,
+        "source_policy": (raw.get("meta") or {}).get("source_policy") if isinstance(raw, dict) else None,
+    })
+    return out, info
+
+
 def analyse_company(company, meta, award_index):
     fx = meta["fx_rates_per_usd"]
     cur = company["currency"]
@@ -569,12 +710,15 @@ def analyse_company(company, meta, award_index):
         "score": score,
         "score_breakdown": breakdown,
         "diagnosis": None,
+        "profile_summary": None,
+        "profile_ext": None,
         "missing_fields": missing,
         "notes": company.get("notes"),
         "sources": company.get("sources", []),
     }
     out["radar"] = build_radar(out)
     out["diagnosis"] = diagnose(out)
+    out["profile_summary"] = build_profile_summary(out)
     return out
 
 
@@ -722,7 +866,7 @@ def build_compact(report):
     """대시보드 탭 3 임베드용 초경량 JSON (표·카드에 필요한 필드만)."""
     rows = []
     for c in report["companies"]:
-        rows.append({
+        row = {
             "id": c["id"],
             "profile_ids": c["profile_ids"],
             "name_ko": c["name_ko"],
@@ -757,7 +901,11 @@ def build_compact(report):
             "win_momentum": c["win_momentum"]["label"],
             "radar": c.get("radar"),
             "diagnosis": c["diagnosis"],
-        })
+            "profile_summary": c.get("profile_summary"),
+        }
+        if c.get("profile_ext"):
+            row["profile_ext"] = c["profile_ext"]
+        rows.append(row)
     arch = []
     for a in report.get("archive", []):
         arch.append({
@@ -789,6 +937,7 @@ def build_compact(report):
             "radar_axes": report["meta"].get("radar_axes"),
             "radar_methodology": report["meta"].get("radar_methodology", {}),
             "archive_info": report["meta"].get("archive_info", {}),
+            "profile_ext_info": report["meta"].get("profile_ext_info", {}),
             "note": "상세 출처·notes·연도별 집계는 capability_report.json / capability_data.json 참조",
         },
         "summary": report["summary"],
@@ -962,6 +1111,7 @@ def build_markdown(report, data):
     L.append("- `work/mdb_competitor_capability/update_enr_rankings.py` — ENR Top 250 International Contractors 연간 갱신 도구(--check · --from-csv/--from-json · --rebuild)")
     L.append("- `work/mdb_competitor_capability/checked_excluded_archive.json` — v6.0 조사·검토 후 메인 제외 아카이브(ENR·상장·장기 업력·M&A 이력 보존, %d개사)" % s.get("archive_count", 0))
     L.append("- `work/mdb_competitor_capability/v60_pruned_log.json` — v6.0 완전 삭제 로그(%d개사, 원본 레코드+사유 보관)" % s.get("pruned_count", 0))
+    L.append("- `work/mdb_competitor_capability/company_profiles_enriched.json` — v6.3 외부 검증 프로필 선택 입력(있으면 기업 ID로 매칭해 `profile_ext`로 병합 · 없으면 None)")
     L.append("- `downloads/MDB_경쟁사_재무역량_Capability_분석.md` — 이 문서")
     L.append("")
     return "\n".join(L)
@@ -978,7 +1128,16 @@ def main():
     award_index = build_award_index(ledger)
 
     companies = [analyse_company(c, data["meta"], award_index) for c in data["companies"]]
+    # v6.3: 외부 검증 프로필(선택 입력) 병합 — 파일이 없으면 profile_ext=None 으로 안전 동작
+    enriched, profile_ext_info = load_enriched_profiles()
+    for c in companies:
+        c["profile_ext"] = enriched.get(c["id"])
+    company_ids = {c["id"] for c in companies}
+    profile_ext_info["matched"] = sum(1 for c in companies if c.get("profile_ext"))
+    profile_ext_info["unmatched_ids"] = sorted(set(enriched) - company_ids)
     summary = build_summary(companies)
+    summary["profile_summary_count"] = sum(1 for c in companies if (c.get("profile_summary") or "").strip())
+    summary["profile_ext_count"] = profile_ext_info["matched"]
 
     # ----- v6.0: 조사·검토 후 제외(아카이브) + 완전 삭제 로그 -----
     archive_rows = []
@@ -1021,6 +1180,7 @@ def main():
             "radar_axes": RADAR_AXES,
             "radar_methodology": RADAR_METHODOLOGY,
             "archive_info": archive_info,
+            "profile_ext_info": profile_ext_info,
             "fx_rates_per_usd": data["meta"]["fx_rates_per_usd"],
             "fx_source": data["meta"]["fx_source"],
             "fiscal_year_convention": data["meta"]["fiscal_year_convention"],
@@ -1047,6 +1207,9 @@ def main():
     }
 
     issues = validate(companies, data) + validate_radar(companies)
+    for c in companies:
+        if not (c.get("profile_summary") or "").strip():
+            issues.append(f"{c['name_ko']}: profile_summary 누락")
     main_ids = {c["id"] for c in companies}
     for a in archive_rows:
         if a.get("id") in main_ids:
@@ -1076,16 +1239,21 @@ def main():
             "모든 기업 nat_group이 12개 권역(한국·일본·중국·튀르키예·유럽·CIS·중동(MENA)·아프리카·동서남아시아·북미·중남미·오세아니아) 중 하나이며 원천과 일치",
             "v5.4 5축 레이더: 모든 radar 값이 0~100(소수 1자리) 또는 null — 범위 이탈·키 누락 0건",
             "v6.0 아카이브: 메인 표와 ID 중복 0건 · name_ko/nat_group/reason 필수 필드 존재",
+            "v6.3 profile_summary: 전 기업 non-empty (규칙 기반 — 공시·원장 값만, 미확인은 ‘미확인’ 표기)",
+            "v6.3 profile_ext: 선택 입력 company_profiles_enriched.json 있으면 ID 매칭 병합(없으면 None · unmatched_ids 기록)",
         ],
         "n_companies": len(companies),
         "n_archive": len(archive_rows),
         "n_pruned": pruned_meta.get("count", 0),
+        "profile_ext": profile_ext_info,
         "issues": issues,
         "result": "PASS" if not issues else "WARN",
     }
 
     print(f"[엔진] 경쟁사 {len(companies)}개사 · 등급 {summary['grade_distribution']}")
     print(f"[확보율] {summary['coverage']}")
+    print(f"[v6.3] profile_summary {summary['profile_summary_count']}개사 · profile_ext {summary['profile_ext_count']}개사 "
+          f"(파일 {'있음' if profile_ext_info.get('available') else '없음'})")
 
     if not args.verify_only:
         with open(REPORT_PATH, "w", encoding="utf-8") as fp:

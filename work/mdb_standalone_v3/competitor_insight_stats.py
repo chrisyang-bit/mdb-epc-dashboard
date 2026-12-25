@@ -20,7 +20,18 @@ import re
 import statistics as st
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-COMPETITORS = os.path.join(HERE, "competitors.json")
+WS_ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))   # v6.3: GitHub Actions(저장소 루트) 폴백
+
+def _root_fallback(path):
+    """v6.3: HERE/<f> 가 없으면 저장소 루트(HERE.parent.parent)/<f> 사용."""
+    if path and not os.path.isfile(path):
+        alt = os.path.join(WS_ROOT, os.path.basename(path))
+        if os.path.isfile(alt):
+            return alt
+    return path
+
+COMPETITORS = _root_fallback(os.path.join(HERE, "competitors.json"))
+DATA_JSON = _root_fallback(os.path.join(HERE, "data.json"))
 
 NAT_ORDER = ["중국", "인도", "한국", "유럽", "튀르키예", "중동·MENA", "미국·호주·일본", "현지·기타"]
 NAT_LABEL = {"미국·호주·일본": "미국·호주·일본"}
