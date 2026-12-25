@@ -1392,6 +1392,7 @@ tr.row.ns-row{background:#fbfbff}
 .cap-grade.gB{background:#1d4ed8}
 .cap-grade.gC{background:#b91c1c}
 .cap-grade.gD{background:#475569;color:#fff}
+.cap-enr-tier{display:block;font-size:9px;line-height:1.15;color:#94a3b8;font-weight:400;letter-spacing:-0.1px;margin-top:1px;white-space:nowrap;}
 .cap-grade.gN{background:#64748b}
 .cap-score{display:block;font-size:11px;font-weight:800;color:#0f2140;margin-top:2px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .cap-tag{display:inline-block;border-radius:999px;padding:1px 6px;font-size:10.1px;font-weight:800;white-space:nowrap;margin:1px 2px 1px 0}
@@ -6945,7 +6946,7 @@ function capRender(){
       '<td class="cap-num">'+capNumHtml(c.debt_to_equity_pct,1)+'</td>'+
       '<td class="cap-num">'+blr+'</td>'+
       '<td class="cap-credit" title="'+esc(c.credit_rating||"미확인")+'">'+(credit?esc(credit):capNullHtml())+'</td>'+
-      '<td class="cap-num" title="'+esc(c.enr_intl_rank!=null ? ("ENR Top 250 International Contractors "+c.enr_year+" · 해외 시공매출 기준 "+c.enr_intl_rank+"위") : "ENR 2025 공개 목록에서 미확인")+'">'+(c.enr_intl_rank!=null ? '<b>'+esc(String(c.enr_intl_rank))+'위</b><br><span class="cap-enr-tier">'+esc(c.enr_tier||"")+'</span>' : capNullHtml())+'</td>'+
+      '<td class="cap-num" title="'+esc(c.enr_intl_rank!=null ? ("ENR Top 250 International Contractors "+c.enr_year+" · 해외 시공매출 기준 "+c.enr_intl_rank+"위") : "ENR 2025 공개 목록에서 미확인")+'">'+(c.enr_intl_rank!=null ? '<b>'+esc(String(c.enr_intl_rank))+'위</b><span class="cap-enr-tier">'+esc(c.enr_tier||"")+'</span>' : capNullHtml())+'</td>'+
       '<td>'+inten+'<br>'+mom+'</td>'+
       '<td class="cap-diag">'+esc(c.diagnosis||"")+'</td>'+
     '</tr>';
