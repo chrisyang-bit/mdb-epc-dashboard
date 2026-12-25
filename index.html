@@ -2140,6 +2140,15 @@ window.__EMBEDDED_CAPABILITY_GZ__ = "H4sIAAAAAAACA+y9/XMTV543+q+ccoVEKuSm31+Yu7d
         <button type="button" class="cap-chip" data-cap-nat="CIS" aria-pressed="false">CIS</button>
         <button type="button" class="cap-chip" data-cap-nat="호주·뉴질랜드" aria-pressed="false">호주·뉴질랜드</button>
       </div>
+      <div class="cap-filter-row" id="capEnrChips" role="group" aria-label="Capability ENR 해외순위 구간 필터">
+        <span class="cap-filter-label">ENR</span>
+        <button type="button" class="cap-chip active" data-cap-enr="전체" aria-pressed="true">전체</button>
+        <button type="button" class="cap-chip" data-cap-enr="ENR top (10)" aria-pressed="false">ENR top (10)</button>
+        <button type="button" class="cap-chip" data-cap-enr="ENR top (50)" aria-pressed="false">ENR top (50)</button>
+        <button type="button" class="cap-chip" data-cap-enr="ENR top (100)" aria-pressed="false">ENR top (100)</button>
+        <button type="button" class="cap-chip" data-cap-enr="ENR top (250)" aria-pressed="false">ENR top (250)</button>
+        <button type="button" class="cap-chip" data-cap-enr="미확인" aria-pressed="false">미확인</button>
+      </div>
       <div id="capSummary" class="cap-summary"></div>
       <div id="capLoadMsg" class="cap-load-msg">Capability 데이터 불러오는 중…</div>
       <div class="cap-table-wrap">
@@ -6601,7 +6610,7 @@ function wireCompetitorEvents(){
 const CAP_GRADE_KEYS = ["전체","A","B","C"];
 const CAP_NAT_KEYS = ["전체","한국","중국","일본","인도","튀르키예","유럽","중동","중남미","아프리카","동남아","CIS","호주·뉴질랜드"];
 const CAP_NAT_GROUP_FALLBACK = {"한국":"한국","중국":"중국","일본":"일본","인도":"인도","튀르키예":"튀르키예","오스트리아":"유럽","스페인":"유럽","프랑스":"유럽","이태리":"유럽","포르투갈":"유럽","아랍에미리트":"중동","이집트":"중동","사우디아라비아":"중동","카타르":"중동","쿠웨이트":"중동","오만":"중동","바레인":"중동","멕시코":"중남미","페루":"중남미","콜롬비아":"중남미","브라질":"중남미","칠레":"중남미","아르헨티나":"중남미","남아프리카공화국":"아프리카","나이지리아":"아프리카","모로코":"아프리카","베트남":"동남아","인도네시아":"동남아","말레이시아":"동남아","태국":"동남아","필리핀":"동남아","우즈베키스탄":"CIS","호주":"호주·뉴질랜드","뉴질랜드":"호주·뉴질랜드"};
-const CAP_ST = {grade:"전체", nat:"전체", open:null, groupMode:true, radarBase:"group", grpOpen:{A:true, B:false, C:false, D:false}};
+const CAP_ST = {grade:"전체", nat:"전체", enr:"전체", open:null, groupMode:true, radarBase:"group", grpOpen:{A:true, B:false, C:false, D:false}};
 let CAP_DATA = null, CAP_STATUS = "idle", CAP_ERR = "", CAP_LOAD_P = null;
 
 function capNatGroup(c){ if(c && c.nat_group) return c.nat_group; return CAP_NAT_GROUP_FALLBACK[c && c.nat] || "기타"; }
@@ -6637,6 +6646,10 @@ function capFiltered(){
   return (CAP_DATA.companies||[]).filter(c=>{
     if(CAP_ST.grade!=="전체" && c.grade!==CAP_ST.grade) return false;
     if(CAP_ST.nat!=="전체" && c._natgrp!==CAP_ST.nat) return false;
+    if(CAP_ST.enr!=="전체"){
+      const et = (c.enr_intl_rank!=null && c.enr_tier) ? c.enr_tier : "미확인";
+      if(et!==CAP_ST.enr) return false;
+    }
     return true;
   }).sort((a,b)=> (b.score==null?-1:b.score)-(a.score==null?-1:a.score) || String(a.name_ko||"").localeCompare(String(b.name_ko||""),"ko"));
 }
@@ -6891,6 +6904,17 @@ function capRender(){
     const on = (CAP_ST.nat===k);
     b.classList.toggle("active", on); b.setAttribute("aria-pressed", on?"true":"false");
   });
+  const ecount = {"전체":all.length, "ENR top (10)":0, "ENR top (50)":0, "ENR top (100)":0, "ENR top (250)":0, "미확인":0};
+  all.forEach(c=>{
+    const et = (c.enr_intl_rank!=null && c.enr_tier) ? c.enr_tier : "미확인";
+    ecount[et] = (ecount[et]||0)+1;
+  });
+  document.querySelectorAll("#capEnrChips [data-cap-enr]").forEach(b=>{
+    const k = b.getAttribute("data-cap-enr");
+    b.textContent = k+" ("+(ecount[k]||0)+")";
+    const on = (CAP_ST.enr===k);
+    b.classList.toggle("active", on); b.setAttribute("aria-pressed", on?"true":"false");
+  });
   const meta = CAP_DATA.meta || {};
   const mEl = $("capMeta"); if(mEl) mEl.textContent = "데이터 기준 "+(meta.generated_at_kst||meta.as_of_kst||"—")+" KST · analyze_capability.py 규칙 엔진";
   const cAll = $("capCountAll"); if(cAll) cAll.textContent = all.length+"개사";
@@ -7025,6 +7049,8 @@ function wireCapabilityEvents(){
     if(gb){ CAP_ST.grade = gb.getAttribute("data-cap-grade"); CAP_ST.open = null; capRender(); return; }
     const nb = e.target.closest("[data-cap-nat]");
     if(nb){ CAP_ST.nat = nb.getAttribute("data-cap-nat"); CAP_ST.open = null; capRender(); return; }
+    const eb = e.target.closest("[data-cap-enr]");
+    if(eb){ CAP_ST.enr = eb.getAttribute("data-cap-enr"); CAP_ST.open = null; capRender(); return; }
     const db = e.target.closest("[data-cap-det]");
     if(db){ const id = db.getAttribute("data-cap-det"); CAP_ST.open = (CAP_ST.open===id) ? null : id; capRender(); return; }
     const cb = e.target.closest("[data-cap-co]");
