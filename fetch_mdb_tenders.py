@@ -678,6 +678,19 @@ def compute_stage(deadline, kind="ifb"):
     return "입찰 중"
 
 
+def normalize_expired_stage(records):
+    """마감임박 중 마감일이 이미 지난 건은 낙찰·후속으로 정리한다.
+    (사전조사 등 고정 stage 로 들어온 경과 건이 마감임박에 남지 않게 — D-0~D-30 만 유지)"""
+    today_s = today_kst().isoformat()
+    n = 0
+    for r in records or []:
+        dl = r.get("deadline_date")
+        if r.get("stage") == "마감임박" and dl and str(dl)[:10] < today_s:
+            r["stage"] = "낙찰·후속"
+            n += 1
+    return n
+
+
 def design_stage_from_text(text: str, default="확인 중/미공개") -> str:
     t = (text or "")
     if re.search(r"상세설계|detailed design|\bDED\b", t, re.I):
@@ -1317,6 +1330,21 @@ def fetch_edcf(timeout=20, days_back=None, detail_timeout=12, detail_workers=6, 
                 details[it["boardid"]] = f.result()
             except Exception:
                 details[it["boardid"]] = {}
+    # 상세 조회 실패({}) 건은 1~2회 재시도 — SSL 핸드셰이크 타임아웃 등 일시 실패로
+    # 마감일을 못 읽어 마감 지난 공고가 '마감일 미확인'으로 유입되는 것을 막는다.
+    for _attempt in range(2):
+        miss = [it for it, _ in detail_cand if it["boardid"] and not details.get(it["boardid"])]
+        if not miss:
+            break
+        time.sleep(1.0)
+        with ThreadPoolExecutor(max_workers=max(1, min(4, len(miss)))) as ex:
+            futs = {ex.submit(_fetch_edcf_detail, it["boardid"], detail_timeout + 4): it for it in miss}
+            for f in as_completed(futs):
+                it = futs[f]
+                try:
+                    details[it["boardid"]] = f.result()
+                except Exception:
+                    details[it["boardid"]] = {}
 
     recs = []
     for it, posted in cand:
@@ -2962,6 +2990,10 @@ def collect_all(fast=False):
         statuses.append({"source": _name, "status": _st, "count": 0, "message": _msg})
 
     records = dedupe(records)
+    # 마감 지난 마감임박(사전조사 고정 stage 등) → 낙찰·후속 정리
+    _n_exp = normalize_expired_stage(records)
+    if _n_exp:
+        print(f"[STAGE] 마감 경과 마감임박 {_n_exp}건 → 낙찰·후속 정리")
     # 파일 크기 관리 — 긴 텍스트만 일관되게 축약
     for r in records:
         r["title"] = _clip(r["title"], 126)

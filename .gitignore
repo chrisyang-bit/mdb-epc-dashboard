@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# 자동 생성물 (GitHub Pages 에는 루트 파일만 게시)
+downloads/
+ecepp_cache.html
+*.tmp
+
+# 워크플로 0)·3) 단계가 루트 자산에서 매 실행마다 복사하는 작업 사본
+work/mdb_standalone_v3/competitors.json
+work/mdb_standalone_v3/capability.json
+
+# 엔진·보고서 중간 산출물 (같은 실행에서 생성되어 다음 단계 입력으로만 쓰임)
+work/mdb_competitor_capability/capability_report.json
+work/mdb_competitor_capability/capability_report_compact.json
+work/mdb_competitor_capability/validation_report.json
+work/mdb_standalone_v3/build_assets/competitor_insight_report.html

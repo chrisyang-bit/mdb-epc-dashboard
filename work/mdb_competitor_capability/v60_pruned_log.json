@@ -1,0 +1,3421 @@
+{
+  "meta": {
+    "version": "v6.0",
+    "title": "v6.0 완전 삭제 로그 — 비-ENR·비상장·원장 0건·해외 EPC 경쟁 가능성 낮은 지역 중소 업체",
+    "generated_at_kst": "2026-12-25 15:29:06",
+    "count": 66,
+    "by_nat_group": {
+      "동서남아시아": 8,
+      "유럽": 15,
+      "중남미": 43
+    },
+    "note": "메인 capability_data.json 과 아카이브에서 제거된 업체의 원본 레코드를 사유와 함께 보관(복원 가능)."
+  },
+  "companies": [
+    {
+      "id": "la_chaleun",
+      "name_ko": "Chaleun Sekong Group",
+      "name_en": "Chaleun Sekong Group Co., Ltd",
+      "nat": "라오스",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 라오스 최대급 민간 그룹(건설·시멘트·수력)",
+      "fiscal_period": "— (비상장·감사 재무 비공개 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "operating_margin_basis": "미확인 — 손익계산서 비공개",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무제표 비공개",
+        "operating_income": "미확인 — 손익계산서 비공개",
+        "net_income": "미확인 — 손익계산서 비공개",
+        "total_liabilities": "미확인 — 재무상태표 비공개",
+        "total_equity": "미확인 — 재무상태표 비공개",
+        "backlog": "미확인 — 수주잔고 비공개",
+        "credit_rating": "미확인 — 확인된 발행사 신용등급 없음"
+      },
+      "sources": [
+        {
+          "label": "The Business Times (2025-11-04) — Laos' politically linked conglomerates dominate its small economy",
+          "url": "https://www.businesstimes.com.sg/international/asean/laos-politically-linked-conglomerates-dominate-its-small-economy"
+        }
+      ],
+      "notes": "라오스 대형 민간 그룹(건설·시멘트·수력발전). 현지 건설 하청에서 출발해 확장. 라오스 증권거래소(LSX) 상장 10개사 중 건설사 없음. 감사 재무 비공개.",
+      "source_note": "비공개 사유: 비상장 — 감사 재무제표 미공개. LSX 상장 건설사 없음.",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "former_names": [],
+      "nat_group": "동서남아시아",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "mm_max",
+      "name_ko": "Max Myanmar Construction",
+      "name_en": "Max Myanmar Construction Co., Ltd",
+      "nat": "미얀마",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 1996년 설립, 양곤, Max Myanmar Group 계열",
+      "fiscal_period": "— (비상장·감사 재무 비공개 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "operating_margin_basis": "미확인 — 손익계산서 비공개",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무제표 비공개",
+        "operating_income": "미확인 — 손익계산서 비공개",
+        "net_income": "미확인 — 손익계산서 비공개",
+        "total_liabilities": "미확인 — 재무상태표 비공개",
+        "total_equity": "미확인 — 재무상태표 비공개",
+        "backlog": "미확인 — 수주잔고 비공개",
+        "credit_rating": "미확인 — 확인된 발행사 신용등급 없음"
+      },
+      "sources": [
+        {
+          "label": "Max Myanmar Group — Max Myanmar Construction",
+          "url": "https://maxmyanmargroup.com/max-myanmar-construction/"
+        }
+      ],
+      "notes": "미얀마 건설사(댐·항만·호텔·고층 빌딩·인프라). Thilawa 유류터미널·Novotel Yangon Max 등 시공. 감사 재무 비공개.",
+      "source_note": "비공개 사유: 비상장 — 감사 재무제표 미공개.",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "former_names": [],
+      "nat_group": "동서남아시아",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "kh_ocic",
+      "name_ko": "OCIC",
+      "name_en": "Overseas Cambodian Investment Corporation (OCIC)",
+      "nat": "캄보디아",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — Canadia Group 계열, 프놈펜",
+      "fiscal_period": "— (비상장·감사 재무 비공개 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "operating_margin_basis": "미확인 — 손익계산서 비공개",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무제표 비공개",
+        "operating_income": "미확인 — 손익계산서 비공개",
+        "net_income": "미확인 — 손익계산서 비공개",
+        "total_liabilities": "미확인 — 재무상태표 비공개",
+        "total_equity": "미확인 — 재무상태표 비공개",
+        "backlog": "미확인 — 수주잔고 비공개",
+        "credit_rating": "미확인 — 확인된 발행사 신용등급 없음"
+      },
+      "sources": [
+        {
+          "label": "OCIC Group — 공식 홈페이지 (100+ 법인·11,000+ 직원)",
+          "url": "https://www.ocic.com.kh/"
+        },
+        {
+          "label": "Research Cambodia (2026-06) — Notable Cambodian Companies (CSX 상장 목록·비공개 그룹)",
+          "url": "https://researchcambodia.com/research/cambodia-notable-companies-profiles-2026/"
+        }
+      ],
+      "notes": "캄보디아 최대급 인프라 개발·시공 그룹(테초 국제공항·Norea City 등; 100+ 법인·11,000+ 직원). 캄보디아 증권거래소(CSX) 상장사는 은행·항만·SEZ·수도·의류 중심으로 상장 건설 시공사 없음. 감사 재무 비공개.",
+      "source_note": "비공개 사유: 비상장 개발·시공 그룹 — 감사 재무제표 미공개. CSX 상장 건설사 없음.",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "former_names": [],
+      "nat_group": "동서남아시아",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "mm_shwetaung",
+      "name_ko": "Shwe Taung E&C",
+      "name_en": "Shwe Taung Engineering & Construction Co., Ltd",
+      "nat": "미얀마",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 1991년 설립, 양곤, Shwe Taung Group 계열",
+      "fiscal_period": "— (비상장·감사 재무 비공개 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "operating_margin_basis": "미확인 — 손익계산서 비공개",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무제표 비공개",
+        "operating_income": "미확인 — 손익계산서 비공개",
+        "net_income": "미확인 — 손익계산서 비공개",
+        "total_liabilities": "미확인 — 재무상태표 비공개",
+        "total_equity": "미확인 — 재무상태표 비공개",
+        "backlog": "미확인 — 수주잔고 비공개",
+        "credit_rating": "미확인 — 확인된 발행사 신용등급 없음"
+      },
+      "sources": [
+        {
+          "label": "Shwe Taung Group — Engineering & Construction",
+          "url": "https://www.shwetaunggroup.com/overview/engineering-construction/"
+        }
+      ],
+      "notes": "미얀마 최대급 건설사 중 하나. 200+ 프로젝트·엔지니어 400+·도로 700km+·교량 50+·철도 700km 건설 중. ADB 자금 Mau Bin–Kyait Lat–Pya Pon 도로(2019). YSX 상장 건설사 없음. 감사 재무 비공개.",
+      "source_note": "비공개 사유: 비상장 — 감사 재무제표 미공개. YSX 상장 건설사 없음.",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "former_names": [],
+      "nat_group": "동서남아시아",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "bt_cdcl",
+      "name_ko": "CDCL",
+      "name_en": "Construction Development Corporation Limited (CDCL)",
+      "nat": "부탄",
+      "listing_status": "비상장",
+      "listing_detail": "국영 — Druk Holding and Investments(DHI) 100% 자회사, 팀부(2006년 도로부 기계과에서 분리·2009년 법인화)",
+      "fiscal_period": "— (비상장·감사 재무 비공개 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "operating_margin_basis": "미확인 — 손익계산서 비공개",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무제표 비공개",
+        "operating_income": "미확인 — 손익계산서 비공개",
+        "net_income": "미확인 — 손익계산서 비공개",
+        "total_liabilities": "미확인 — 재무상태표 비공개",
+        "total_equity": "미확인 — 재무상태표 비공개",
+        "backlog": "미확인 — 수주잔고 비공개",
+        "credit_rating": "미확인 — 확인된 발행사 신용등급 없음"
+      },
+      "sources": [
+        {
+          "label": "DHI Annual Report 2024 — CDCL 재무(Nu. 1,478.83M 매출·PAT 42.49M·순자산 943.36M)",
+          "url": "https://dhi.bt/content/publication/2025/Annual-Report-2024.pdf"
+        },
+        {
+          "label": "CDCL — 공식 홈페이지",
+          "url": "https://www.cdcl.bt/"
+        }
+      ],
+      "notes": "부탄 유일의 대형 국영 종합 건설사(수력·송전·교량·도로·상수·타운십·PMC). FY2024 매출 Nu. 1,478.83M(FY2023 1,227.16M), PAT Nu. 42.49M, 총자산 1,764.64M, 순자산 943.36M (DHI Annual Report 2024 감사 기준). 수력 매출 비중 61.35%. 부탄 증권거래소에 상장된 건설사 없음.",
+      "source_note": "비공개 사유: 비상장 국영 — DHI 연차보고서 요약만 공개·전체 감사 재무제표 미공개.",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "former_names": [],
+      "nat_group": "동서남아시아",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "lk_sierra",
+      "name_ko": "Sierra Construction",
+      "name_en": "Sierra Construction (Pvt) Ltd",
+      "nat": "스리랑카",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 스리랑카 상위 민간 건설사",
+      "fiscal_period": "— (비상장·감사 재무 비공개 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "operating_margin_basis": "미확인 — 손익계산서 비공개",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무제표 비공개",
+        "operating_income": "미확인 — 손익계산서 비공개",
+        "net_income": "미확인 — 손익계산서 비공개",
+        "total_liabilities": "미확인 — 재무상태표 비공개",
+        "total_equity": "미확인 — 재무상태표 비공개",
+        "backlog": "미확인 — 수주잔고 비공개",
+        "credit_rating": "미확인 — 확인된 발행사 신용등급 없음"
+      },
+      "sources": [
+        {
+          "label": "CIDA National Awards 2025 수상 목록 (Sierra Construction)",
+          "url": "https://www.cida.gov.lk/pages_e.php?id=147"
+        },
+        {
+          "label": "ZoomInfo — Top construction companies in Sri Lanka (추정 매출)",
+          "url": "https://www.zoominfo.com/top-lists/top-construction-companies-in-LK"
+        }
+      ],
+      "notes": "스리랑카 상위 건설사. CIDA National Awards 2024-25 상수도 부문 수상(Hemmathagama Water Supply, Orugodawatta–Kaduwela 송배수관 교체). ZoomInfo 매출 추정 $268.5M(비검증 — 참고용). 감사 재무 비공개.",
+      "source_note": "비공개 사유: 비상장 — 감사 재무제표 미공개. 매출 추정치는 비검증.",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "former_names": [],
+      "nat_group": "동서남아시아",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "bd_spectra",
+      "name_ko": "Spectra Engineers",
+      "name_en": "Spectra Engineers Limited",
+      "nat": "방글라데시",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 다카",
+      "fiscal_period": "— (비상장·감사 재무 비공개 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "operating_margin_basis": "미확인 — 손익계산서 비공개",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무제표 비공개",
+        "operating_income": "미확인 — 손익계산서 비공개",
+        "net_income": "미확인 — 손익계산서 비공개",
+        "total_liabilities": "미확인 — 재무상태표 비공개",
+        "total_equity": "미확인 — 재무상태표 비공개",
+        "backlog": "미확인 — 수주잔고 비공개",
+        "credit_rating": "미확인 — 확인된 발행사 신용등급 없음"
+      },
+      "sources": [
+        {
+          "label": "Transparency International Bangladesh (2025-02) — e-Procurement in Bangladesh (최상위 계약자 분석)",
+          "url": "https://www.ti-bangladesh.org/images/2025/report/e-procurement/Full-Report-e-procurement-in-Bangladesh-market-concentration-collusion-influence-En.pdf"
+        }
+      ],
+      "notes": "방글라데시 도로·주택 부문 상위 계약자. TIB 2025 보고서 기준 2015–2024 도로교통부 상위 10 계약자 합계 BDT 1,757.20 crore(5위), 주택공공사업부 BDT 1,123.48 crore(2위). Ashoka Buildcon-Spectra JV 참여. 감사 재무 비공개.",
+      "source_note": "비공개 사유: 비상장 — 감사 재무제표 미공개.",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "former_names": [],
+      "nat_group": "동서남아시아",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "bd_toma",
+      "name_ko": "Toma Construction",
+      "name_en": "Toma Construction & Co. Ltd.",
+      "nat": "방글라데시",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 1993년경 설립, 다카",
+      "fiscal_period": "— (비상장·감사 재무 비공개 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "operating_margin_basis": "미확인 — 손익계산서 비공개",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무제표 비공개",
+        "operating_income": "미확인 — 손익계산서 비공개",
+        "net_income": "미확인 — 손익계산서 비공개",
+        "total_liabilities": "미확인 — 재무상태표 비공개",
+        "total_equity": "미확인 — 재무상태표 비공개",
+        "backlog": "미확인 — 수주잔고 비공개",
+        "credit_rating": "미확인 — 확인된 발행사 신용등급 없음"
+      },
+      "sources": [
+        {
+          "label": "Toma Construction & Co. Ltd. — 공식 홈페이지",
+          "url": "https://tcclbd.com/"
+        }
+      ],
+      "notes": "방글라데시 종합 인프라 시공사(철도·교량·고가도로·메트로·해양·곡물 사일로). 31년+ 경력, 500+ 프로젝트, 직원 900명+. 2019년 매출 $159M(자사 공개). 최근 Dobahari–Cox's Bazar 철도, Jamuna Railway Bridge 동측 등 수행. 감사 재무 비공개.",
+      "source_note": "비공개 사유: 비상장 — 감사 재무제표 미공개. 공개 매출은 2019년 자사 표기.",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "former_names": [],
+      "nat_group": "동서남아시아",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "si_gh_holding",
+      "name_ko": "GH Holding",
+      "name_en": "GH Holding d.o.o.",
+      "nat": "슬로베니아",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — Blaž Miklavčič 소유(류블랴나). 교통인프라·환경·에너지·의료건물, 매출 1/3 해외(크로아티아·세르비아)",
+      "fiscal_period": "FY2025 (2025-01-01~2025-12-31 · 슬로베니아 연차결산)",
+      "currency": "EUR",
+      "local_b": {
+        "revenue": 0.0909,
+        "operating_income": null,
+        "net_income": 0.0059,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "missing_fields": {
+        "operating_income": "미확인",
+        "total_liabilities": "미확인",
+        "total_equity": "미확인",
+        "backlog": "미확인",
+        "credit_rating": "미확인"
+      },
+      "sources": [
+        {
+          "label": "Forbes Slovenija — Slovenski gradbeni velikani v vzponu (2026-07-06): GH Holding 2025 prihodki €90.9m, čisti dobiček €5.9m",
+          "url": "https://forbes.n1info.si/posel/to-so-podjetja-ki-dobro-sluzijo-z-gradbenim-razcvetom/"
+        }
+      ],
+      "notes": "슬로베니아 건설사(GH Holding, Blaž Miklavčič 소유, 류블랴나). 2025년 매출 €90.9m(2024: €75.9m), 순이익 €5.9m. 매출 1/3 해외 — 크로아티아 Tomislavgrad 정수장·오시예크 항만 벌크터미널·세르비아 노비사드 임상센터. 재무상태표·영업이익 미확보로 D등급(비교 보류).",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": null,
+      "credit_rating": null,
+      "former_names": [],
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "nat_group": "유럽",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "bg_gp_group",
+      "name_ko": "GP Group",
+      "name_en": "GP Group AD",
+      "nat": "불가리아",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 소피아 본사. 교량·터널·도로 건설(불가리아)",
+      "fiscal_period": "FY2025 (InfobelPRO 2026-06 집계 — 공식 감사 재무 미확보)",
+      "currency": "EUR",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "missing_fields": {
+        "revenue": "미확인 — InfobelPRO 2026 집계 약 USD 127m(추정·집계치)만 확인 — 감사 재무 아님",
+        "operating_income": "미확인",
+        "net_income": "미확인",
+        "total_liabilities": "미확인",
+        "total_equity": "미확인",
+        "backlog": "미확인",
+        "credit_rating": "미확인"
+      },
+      "sources": [
+        {
+          "label": "InfobelPRO — Construction companies in Bulgaria (GP GROUP AD: employees 455, revenue 약 USD 127M, 2026-06)",
+          "url": "https://www.infobelpro.com/companies/bulgaria/construction"
+        }
+      ],
+      "notes": "불가리아 교량·터널 건설사(GP Group AD — 소피아, 약 455명). InfobelPRO 집계 매출 약 USD 127m(집계치). 감사 재무 미확보로 D등급(비교 보류).",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": null,
+      "credit_rating": null,
+      "former_names": [],
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "nat_group": "유럽",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "hr_gp_krk",
+      "name_ko": "GP KRK",
+      "name_en": "GP KRK d.d. (Građevinarstvo i proizvodnja Krk)",
+      "nat": "크로아티아",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 크로아티아 Krk 섬 본사(민영화 이후 민간 소유). 도로·고속도로 건설",
+      "fiscal_period": "FY2025 (2025-01-01~2025-12-31 · FINA 공시 결산)",
+      "currency": "EUR",
+      "local_b": {
+        "revenue": 0.143922,
+        "operating_income": 0.00715,
+        "net_income": 0.005667,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "missing_fields": {
+        "total_liabilities": "미확인 — 총자산 €67.505m만 확인(자본 미확보)",
+        "total_equity": "미확인",
+        "backlog": "미확인",
+        "credit_rating": "미확인"
+      },
+      "sources": [
+        {
+          "label": "FINA Info.BIZ — GP KRK d.d. (2025 총수익 €143.98m, EBIT €7.15m, 순이익 €5.67m, 658명)",
+          "url": "https://infobiz.fina.hr/tvrtka/gp-krk-d-d/OIB-05146274847"
+        },
+        {
+          "label": "CroBIZ — GP KRK d.d. (2025 prihodi €143.976m, dobit €5.667m, imovina €67.505m)",
+          "url": "https://crobiz.net/info/gp-krk-krk/8r7J37gn"
+        }
+      ],
+      "notes": "크로아티아 도로 건설사(GP KRK d.d., Krk). FY2025 총수익 €144.0m(+15.8%), EBIT €7.15m(5.0%), 순이익 €5.67m(+56%), 총자산 €67.5m, 658명. 자본·수주잔고 미확보로 D등급(비교 보류).",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": null,
+      "credit_rating": null,
+      "former_names": [],
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "nat_group": "유럽",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "bg_isa2000",
+      "name_ko": "ISA 2000",
+      "name_en": "ISA 2000 EOOD (ИСА 2000)",
+      "nat": "불가리아",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 소피아 본사, 단독 유한회사(EOOD). 도로·고속도로·도로 유지보수",
+      "fiscal_period": "공식 감사 재무 미확보(2016년 SeeNews 집계 매출 BGN 84.96m만 확인)",
+      "currency": "BGN",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "missing_fields": {
+        "revenue": "미확인 — 2016년 SeeNews 집계 BGN 84.96m만 확인(최신 감사 재무 미확보)",
+        "operating_income": "미확인",
+        "net_income": "미확인",
+        "total_liabilities": "미확인",
+        "total_equity": "미확인",
+        "backlog": "미확인",
+        "credit_rating": "미확인"
+      },
+      "sources": [
+        {
+          "label": "UIC (Единен търговски регистър) — ИСА 2000 ЕООД (UIC 831040520, active)",
+          "url": "https://uic.bg/831040520"
+        },
+        {
+          "label": "SeeNews — Civil engineering industry report Bulgaria 2016 (ISA 2000 EOOD net sales BGN 84.96m, 2016)",
+          "url": "https://cdn.seenews.com/reports/industrial_reports_all_Bulgaria_en_regular_Civil_engineering_2016_NaLOVzv.pdf"
+        }
+      ],
+      "notes": "불가리아 도로·고속도로 건설사(ISA 2000 EOOD — 소피아, 2016년 매출 BGN 84.96m, 도로인프라국(RIA) 공공계약 다수). 최신 감사 재무 미확보로 D등급(비교 보류).",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": null,
+      "credit_rating": null,
+      "former_names": [],
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "nat_group": "유럽",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "cy_iacovou",
+      "name_ko": "Iacovou Brothers",
+      "name_en": "Iacovou Brothers (Construction) Ltd",
+      "nat": "키프로스",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 키프로스 가족 소유 건설사(니코시아)",
+      "fiscal_period": "공개 감사 재무 미확보",
+      "currency": "EUR",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "missing_fields": {
+        "revenue": "미확인 — 공개 감사 재무 미확보",
+        "operating_income": "미확인",
+        "net_income": "미확인",
+        "total_liabilities": "미확인",
+        "total_equity": "미확인",
+        "backlog": "미확인",
+        "credit_rating": "미확인"
+      },
+      "sources": [
+        {
+          "label": "Cyprus Mail — Three companies awarded 41% of public work tenders (2025-10-14): Iacovou Brothers 2015–24 공공공사 84건 €321.98m",
+          "url": "https://cyprus-mail.com/2025/10/14/three-companies-awarded-41-of-public-work-tenders"
+        }
+      ],
+      "notes": "키프로스 2대 공공공사 계약업체(Iacovou Brothers — 2015–24 공공공사 84건 €322.0m, 감사원). 비상장·감사 재무 미확보로 D등급(비교 보류).",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": null,
+      "credit_rating": null,
+      "former_names": [],
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "nat_group": "유럽",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "hr_kamgrad",
+      "name_ko": "KAMGRAD",
+      "name_en": "KAMGRAD d.o.o.",
+      "nat": "크로아티아",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — Dragutin Kamenski 소유(1993년 설립, 자그레브). 주거·비주거 건축, 크로아티아 최대 건설사 중 하나(973명)",
+      "fiscal_period": "FY2025 (2025-01-01~2025-12-31 · FINA 공시 결산)",
+      "currency": "EUR",
+      "local_b": {
+        "revenue": 0.276208,
+        "operating_income": null,
+        "net_income": 0.012263,
+        "total_liabilities": 0.079879,
+        "total_equity": 0.054007,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": 147.9,
+      "missing_fields": {
+        "operating_income": "미확인 — FINA 공시에 영업이익 미표시",
+        "backlog": "미확인",
+        "credit_rating": "미확인"
+      },
+      "sources": [
+        {
+          "label": "CompanyWall — KAMGRAD d.o.o. (2025 총수익 €276.208m, 이익 €12.263m, 자본 €54.007m, 자산 €133.886m, 973명; FINA)",
+          "url": "https://www.companywall.hr/tvrtka/kamgrad-doo/MM1AeRrY"
+        },
+        {
+          "label": "Financije.hr — 99 najuspješnijih velikih tvrtki (Kamgrad 57위, 2025)",
+          "url": "https://financije.hr/99-najuspjesnijih-velikih-tvrtki-ostvarilo-468-milijardi-eura-prihoda-ina-ostala-prva/"
+        }
+      ],
+      "notes": "크로아티아 최대 민간 건설사(KAMGRAD d.o.o., 자그레브 — Dragutin Kamenski 소유). FY2025 총수익 €276.2m(+11.5%), 이익 €12.26m, 총자산 €133.886m, 자본 €54.007m, 부채 €79.879m(부채비율 147.9%), 973명. 영업이익·수주잔고 미확보로 D등급(비교 보류).",
+      "profile_ids": [],
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": null,
+      "credit_rating": null,
+      "former_names": [],
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "nat_group": "유럽",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "lv_lnk",
+      "name_ko": "LNK Industries",
+      "name_en": "AS LNK Industries",
+      "nat": "라트비아",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 라트비아 Rīga. 건축·토목·인프라",
+      "fiscal_period": "FY2025 (2025-01-01~2025-12-31 · 라트비아 기업등록부 연차보고서)",
+      "currency": "EUR",
+      "local_b": {
+        "revenue": 0.090755,
+        "operating_income": null,
+        "net_income": 0.000696,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "missing_fields": {
+        "operating_income": "미확인",
+        "total_liabilities": "미확인",
+        "total_equity": "미확인",
+        "backlog": "미확인",
+        "credit_rating": "미확인"
+      },
+      "sources": [
+        {
+          "label": "Scoris — Largest companies by revenue, Construction 2025 (LNK Industries, AS 8위: €90.75m, 115명)",
+          "url": "https://scoris.lv/en/top-companies/revenue/nace/f"
+        },
+        {
+          "label": "Datreal — Latvia 2025 (AS LNK Industries revenue €90.75m, net profit €0.70m)",
+          "url": "https://datreal.com/en/lv/industry/41-construction-of-residential-and-non-residential-buildings"
+        }
+      ],
+      "notes": "라트비아 건설사(AS LNK Industries — Rīga, 115명). 2025년 매출 €90.75m(+53.9%), 순이익 €0.70m. 비상장·감사 재무 미확보로 D등급(비교 보류).",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": null,
+      "credit_rating": null,
+      "former_names": [],
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "nat_group": "유럽",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "cy_lois",
+      "name_ko": "Lois Builders",
+      "name_en": "Lois Builders Ltd",
+      "nat": "키프로스",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 키프로스 가족기업(40년+). 사우디아라비아 자회사 LOIS Builders KSA(리야드, 200명+)",
+      "fiscal_period": "공개 감사 재무 미확보",
+      "currency": "EUR",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "missing_fields": {
+        "revenue": "미확인 — 공개 감사 재무 미확보",
+        "operating_income": "미확인",
+        "net_income": "미확인",
+        "total_liabilities": "미확인",
+        "total_equity": "미확인",
+        "backlog": "미확인",
+        "credit_rating": "미확인"
+      },
+      "sources": [
+        {
+          "label": "Lois Builders — company website (Limassol Port passenger terminals, Eleftheria Square 등; KSA 자회사)",
+          "url": "https://loisbuilders.com/"
+        }
+      ],
+      "notes": "키프로스 가족 소유 건설사(Lois Builders — Eleftheria Square·Tower 25·Limassol 항만 여객터미널 등; 사우디 KSA 자회사 200명+). 비상장·감사 재무 미확보로 D등급(비교 보류).",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": null,
+      "credit_rating": null,
+      "former_names": [],
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "nat_group": "유럽",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "lv_merks",
+      "name_ko": "Merks",
+      "name_en": "SIA Merks",
+      "nat": "라트비아",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 라트비아 Rīga. (주의: 에스토니아 Merko Ehitus와 무관 — 별개 회사. 현재 영업 대폭 축소)",
+      "fiscal_period": "FY2025 (2025-01-01~2025-12-31 · 라트비아 기업등록부)",
+      "currency": "EUR",
+      "local_b": {
+        "revenue": 0.001196,
+        "operating_income": null,
+        "net_income": -0.000737,
+        "total_liabilities": null,
+        "total_equity": 0.00456,
+        "backlog": null
+      },
+      "missing_fields": {
+        "operating_income": "미확인",
+        "total_liabilities": "미확인",
+        "backlog": "미확인",
+        "credit_rating": "미확인"
+      },
+      "sources": [
+        {
+          "label": "FTM.lv — SIA MERKS (40003304295): 2025 순매출 €1.196m(−6.8%), 순손실 −€737천, 자본 €4.56m, 직원 2명; 2023년 €58.4m → 급감",
+          "url": "https://ftm.lv/registry/40003304295"
+        },
+        {
+          "label": "BiznesaDati.lv — SIA MERKS (소유: Kose Mannisalu osauhing 100%)",
+          "url": "https://biznesadati.lv/uznemums/sabiedriba-ar-ierobezotu-atbildibu-merks-40003304295"
+        }
+      ],
+      "notes": "라트비아 SIA Merks — 에스토니아 Merko Ehitus와 무관한 별개 회사(과거 라트비아 대형 건설사였으나 2024~2025년 영업 급감: 2023년 매출 €58.4m → 2025년 €1.2m, 직원 2명, 순손실 −€0.74m). 사실상 비교 제외 수준(D등급).",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": null,
+      "credit_rating": null,
+      "former_names": [],
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "nat_group": "유럽",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "si_pomgrad",
+      "name_ko": "Pomgrad",
+      "name_en": "Pomgrad d.d. (Skupina Pomgrad)",
+      "nat": "슬로베니아",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 슬로베니아 Murska Sobota 본사(북동 슬로베니아). 도로·철도·바이오파마 플랜트(Lek/Sandoz Lendava)",
+      "fiscal_period": "FY2025 (2025-01-01~2025-12-31 · 슬로베니아 연차결산)",
+      "currency": "EUR",
+      "local_b": {
+        "revenue": 0.2221,
+        "operating_income": null,
+        "net_income": 0.0097,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "missing_fields": {
+        "operating_income": "미확인",
+        "total_liabilities": "미확인",
+        "total_equity": "미확인",
+        "backlog": "미확인",
+        "credit_rating": "미확인"
+      },
+      "sources": [
+        {
+          "label": "Forbes Slovenija — Slovenski gradbeni velikani v vzponu (2026-07-06): Skupina Pomgrad 2025 prihodki €222.1m, čisti dobiček €9.7m",
+          "url": "https://forbes.n1info.si/posel/to-so-podjetja-ki-dobro-sluzijo-z-gradbenim-razcvetom/"
+        }
+      ],
+      "notes": "슬로베니아 북동부 건설그룹(Pomgrad, Murska Sobota). 2025년 매출 €222.1m(2024: €170.6m), 순이익 €9.7m(2024: €7.6m). 제3개발축 Velenje 컨소시엄(Strabag과 공동)·Lek/Sandoz Lendava 바이오파마 플랜트. 재무상태표·영업이익 미확보로 D등급(비교 보류).",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": null,
+      "credit_rating": null,
+      "former_names": [],
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "nat_group": "유럽",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "si_riko",
+      "name_ko": "Riko",
+      "name_en": "Riko d.o.o.",
+      "nat": "슬로베니아",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — Janez Škrabec 소유(슬로베니아 Ribnica). 교통·산업·에너지·환경·폐기물 인프라",
+      "fiscal_period": "FY2025 (2025-01-01~2025-12-31 · 슬로베니아 연차결산)",
+      "currency": "EUR",
+      "local_b": {
+        "revenue": 0.2462,
+        "operating_income": null,
+        "net_income": 0.0047,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "missing_fields": {
+        "operating_income": "미확인",
+        "total_liabilities": "미확인",
+        "total_equity": "미확인",
+        "backlog": "미확인",
+        "credit_rating": "미확인"
+      },
+      "sources": [
+        {
+          "label": "Forbes Slovenija — Slovenski gradbeni velikani v vzponu (2026-07-06): Riko 2025 prihodki €246.2m, čisti dobiček €4.7m",
+          "url": "https://forbes.n1info.si/posel/to-so-podjetja-ki-dobro-sluzijo-z-gradbenim-razcvetom/"
+        }
+      ],
+      "notes": "슬로베니아 건설·엔지니어링(Riko, Janez Škrabec 소유). 2025년 매출 €246.2m(+34%), 순이익 €4.7m(2024: €3.6m). Jesenice 철도 허브 €146m(부가세 포함) 등. 재무상태표·영업이익 미확보로 D등급(비교 보류).",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": null,
+      "credit_rating": null,
+      "former_names": [],
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "nat_group": "유럽",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "lv_skonto",
+      "name_ko": "Skonto Būve",
+      "name_en": "SIA Skonto Būve",
+      "nat": "라트비아",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 라트비아 Rīga. 건축·인프라 (2021년 경쟁위원회 담합 판정 취소소송 계류 중)",
+      "fiscal_period": "공식 감사 재무 미확보(2025년 매출 미확인)",
+      "currency": "EUR",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "missing_fields": {
+        "revenue": "미확인 — 2025년 매출 미확보(라트비아 Scoris 2025 매출 상위 100위 밖)",
+        "operating_income": "미확인",
+        "net_income": "미확인",
+        "total_liabilities": "미확인",
+        "total_equity": "미확인",
+        "backlog": "미확인",
+        "credit_rating": "미확인"
+      },
+      "sources": [
+        {
+          "label": "BiznesaDati.lv — SIA Skonto Būve 소송(2021년 경쟁위원회 결정 취소 청구, 행정법원 A43004021) · 2025 매출 상위 100위 미등재",
+          "url": "https://biznesadati.lv/uznemums/sabiedriba-ar-ierobezotu-atbildibu-merks-40003304295"
+        },
+        {
+          "label": "Scoris — Largest companies by revenue, Construction 2025 (라트비아 매출 상위 100 — Skonto Būve 미등재)",
+          "url": "https://scoris.lv/en/top-companies/revenue/nace/f"
+        }
+      ],
+      "notes": "라트비아 건설사 SIA Skonto Būve. 2025년 감사 재무 미확보(라트비아 매출 상위 100위 밖). 2021년 경쟁위원회 담합 결정 취소소송 계류(A43004021, 2025-12-23 대법원 판결). D등급(비교 보류).",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": null,
+      "credit_rating": null,
+      "former_names": [],
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "nat_group": "유럽",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "lv_upb",
+      "name_ko": "UPB",
+      "name_en": "AS UPB",
+      "nat": "라트비아",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 라트비아 Liepāja 본사. 건축·구조물·에너지",
+      "fiscal_period": "FY2025 (2025-01-01~2025-12-31 · 라트비아 기업등록부 연차보고서)",
+      "currency": "EUR",
+      "local_b": {
+        "revenue": 0.149861,
+        "operating_income": null,
+        "net_income": 0.007477,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "missing_fields": {
+        "operating_income": "미확인",
+        "total_liabilities": "미확인",
+        "total_equity": "미확인",
+        "backlog": "미확인",
+        "credit_rating": "미확인"
+      },
+      "sources": [
+        {
+          "label": "Scoris — Largest companies by revenue, Construction 2025 (UPB, AS 2위: €149.86m, 499명)",
+          "url": "https://scoris.lv/en/top-companies/revenue/nace/f"
+        },
+        {
+          "label": "Datreal — Latvia Construction of residential/non-residential buildings 2025 (AS UPB revenue €149.86m, net profit €7.48m)",
+          "url": "https://datreal.com/en/lv/industry/41-construction-of-residential-and-non-residential-buildings"
+        }
+      ],
+      "notes": "라트비아 최대 건설사(AS UPB — Liepāja, 499명). 2025년 매출 €149.86m(+3.5%), 순이익 €7.48m. 비상장·감사 재무(영업이익·재무상태표) 미확보로 D등급(비교 보류).",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": null,
+      "credit_rating": null,
+      "former_names": [],
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "nat_group": "유럽",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "mt_vassallo",
+      "name_ko": "Vassallo Group",
+      "name_en": "Vassallo Group (Vassallo Builders)",
+      "nat": "몰타",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 몰타 대형 건설·부동산 그룹(Vassallo Builders 포함, 201-500명)",
+      "fiscal_period": "공개 감사 재무 미확보",
+      "currency": "EUR",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "missing_fields": {
+        "revenue": "미확인 — 공개 감사 재무 미확보",
+        "operating_income": "미확인",
+        "net_income": "미확인",
+        "total_liabilities": "미확인",
+        "total_equity": "미확인",
+        "backlog": "미확인",
+        "credit_rating": "미확인"
+      },
+      "sources": [
+        {
+          "label": "ZoomInfo — Malta construction companies list (Vassallo Builders Group: 201-500 employees)",
+          "url": "https://www.zoominfo.com/companies-search/location-malta-industry-construction"
+        }
+      ],
+      "notes": "몰타 건설·부동산 그룹(Vassallo Group / Vassallo Builders — 201-500명). 공개 감사 재무 미확보로 D등급(비교 보류).",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": null,
+      "credit_rating": null,
+      "former_names": [],
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "nat_group": "유럽",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "ee_verston",
+      "name_ko": "Verston",
+      "name_en": "Verston (Verston Eesti OÜ / Verston Group)",
+      "nat": "에스토니아",
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 에스토니아 인프라 건설·도로 유지보수(국가 도로망 약 44% 유지). Rail Baltica 4개 구간(43km+)",
+      "fiscal_period": "FY2025 (2025-01-01~2025-12-31 · 에스토니아 연차결산)",
+      "currency": "EUR",
+      "local_b": {
+        "revenue": 0.115,
+        "operating_income": null,
+        "net_income": 0.0017,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "missing_fields": {
+        "operating_income": "미확인",
+        "total_liabilities": "미확인",
+        "total_equity": "미확인",
+        "backlog": "미확인",
+        "credit_rating": "미확인"
+      },
+      "sources": [
+        {
+          "label": "Verston Group — Verston Group's revenue reached EUR 115 million in 2025 (2026-05-06: 매출 €115m, EBITDA €11m, 순이익 €1.7m, 333명)",
+          "url": "https://verstongroup.com/verston-groups-revenue-reached-eur-115-million-in-2025/"
+        },
+        {
+          "label": "Verston Eesti — 2025. aasta müügitulu ulatus 115 miljoni euroni (Verston Eesti OÜ 매출 €115.2m, 순이익 €3.45m)",
+          "url": "https://verston.ee/verston-eesti-2025-aasta-muugitulu-ulatus-115-miljoni-euroni/"
+        }
+      ],
+      "notes": "에스토니아 인프라·도로 유지보수 건설사(Verston Group). 2025년 그룹 매출 €115m(+53%), EBITDA €11m, 순이익 €1.7m; Verston Eesti OÜ 단독 매출 €115.2m·순이익 €3.45m. Rail Baltica 4개 구간 시공, 국가 도로 7,500km 유지. 333명. 비상장·감사 재무 미확보로 D등급(비교 보류).",
+      "profile_ids": [],
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": null,
+      "credit_rating": null,
+      "former_names": [],
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "nat_group": "유럽",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "cu_almest",
+      "profile_ids": [],
+      "name_ko": "ALMEST",
+      "name_en": "Empresa Inmobiliaria ALMEST (MINFAR)",
+      "nat": "쿠바",
+      "listing_status": "비상장",
+      "listing_detail": "국영기업(혁명무력부(FAR/MINFAR) 산하 — Registro Estatal de Empresas)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "EcuRed — Empresa Inmobiliaria ALMEST",
+          "url": "https://www.ecured.cu/Empresa_Inmobiliaria_ALMEST"
+        },
+        {
+          "label": "Juventud Rebelde — Sacudir la palanca de las inversiones turísticas (2016-10-15)",
+          "url": "https://juventudrebelde.cu/cuba/2016-10-15/sacudir-la-palanca-de-las-inversiones-turisticas"
+        }
+      ],
+      "notes": "쿠바 혁명무력부(FAR) 산하 국영 부동산·투자 기업(Almeida+Mestre 이름). 관광시설 투자·개발 주체 — 22년간 호텔 객실 25,000실 이상 투자(2016). 2013년 이후 Bouygues(BBI)와 합작. ⚠ 미국 OFAC 제재 대상(쿠바 금수·SSOT), 세계은행·IDB 비회원 → MDB 조달 불가. 재무 비공개. 통화 이원화: 공식 Segmento III 932 CUP/USD·비공식 약 968–970 CUP/USD(2026-12-24).",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "gy_bk",
+      "profile_ids": [],
+      "name_ko": "BK International",
+      "name_en": "BK International Inc.",
+      "nat": "가이아나",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(조지타운, 1993년 설립 — B&K Transportation 후신)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "BK International — Group of Companies (1993·6개 부문·400+ 장비)",
+          "url": "https://bkint.matsolutions.gy/index.html"
+        },
+        {
+          "label": "CHPA Guyana — BK International INC (Ministry of Housing contractor directory)",
+          "url": "https://contractors.chpa.gov.gy/contractors/bk-international-inc"
+        }
+      ],
+      "notes": "가이아나 최대 국내 민간 건설 그룹(1993). 해안 방재(sea defence) 1위, 도로·교량·건축, BK Quarries(마자루니강 화강암), Supermix & Asphalt, BK Marine, Jags Aviation. 장비 400대+. EU·IDB·WB 자금 해안공사 수행, Bartica Air Terminal 약 G$2.5십억(2025-11 착공), Demerara 강 신교 접속도로 G$1.7십억. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "pa_bagatrac",
+      "profile_ids": [],
+      "name_ko": "Bagatrac",
+      "name_en": "Bagatrac, S.A.",
+      "nat": "파나마",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(파나마)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "La Prensa Panamá — Bagatrac gana contrato La Barqueta US$8.8M (2025-09-23)",
+          "url": "https://www.prensa.com/sociedad/bagatrac-gana-contrato-para-construir-calle-de-playa-la-barqueta-por-88-millones/"
+        },
+        {
+          "label": "La Prensa Panamá — corrupción en Panamá: caso Blue Apple (2026-12-09)",
+          "url": "https://www.prensa.com/politica/la-lucha-contra-la-corrupcion-en-panama-entre-leyes-pendientes-y-casos-inconclusos/"
+        }
+      ],
+      "notes": "파나마 도로 시공사. 2025-09 MOP Chiriquí La Barqueta 도로 US$8.8M 낙찰. 2025년 MOP에서 최소 14건 수주. ⚠ Blue Apple 사건에서 임원 Alberto Jurado가 약 US$3M 뇌물 인정(2023-11 유죄). 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "py_cdd",
+      "profile_ids": [],
+      "name_ko": "CDD Construcciones",
+      "name_en": "CDD Construcciones S.A.",
+      "nat": "파라과이",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(아순시온)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "Última Hora — Grandes obras del Estado recaen en socias de gremio empresarial (2021-01-26)",
+          "url": "https://www.ultimahora.com/grandes-obras-del-estado-recaen-en-socias-gremio-empresarial-n2924599"
+        },
+        {
+          "label": "ABC Color — Once firmas compiten por Ruta VIII (2013-06-29)",
+          "url": "https://www.abc.com.py/edicion-impresa/economia/once-firmas-compiten-por-ruta-viii-589922.html"
+        }
+      ],
+      "notes": "파라과이 MOPC 대형 공사 수주 상위 시공사(Cavialpa 회원). 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "ag_cg",
+      "profile_ids": [],
+      "name_ko": "CG Construction & Consultancy",
+      "name_en": "CG Construction and Consultancy Ltd.",
+      "nat": "앤티가바부다",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(세인트폴스, 2004년 설립 — 직원 200명+)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "CG Construction — 홈페이지",
+          "url": "https://cg-construction.com/"
+        },
+        {
+          "label": "Antigua & Barbuda Contractors Association — Members Register",
+          "url": "https://aandbca.com/index.php/members-register"
+        }
+      ],
+      "notes": "2004년 설립, 직원 200명+ 및 하도급 35개사 — 앤티가 최대 건설사 중 하나(바부다 진출). 주택·상업 프로젝트 US$450k~15M, 60건 이상. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "ht_coamco",
+      "profile_ids": [],
+      "name_ko": "COAMCO Haiti",
+      "name_en": "COAMCO Haiti S.A.",
+      "nat": "아이티",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(아이티)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "iciHaiti — Cap-Haïtien: SOS Road Rehabilitation (COAMCO Haiti, 2025-11-28)",
+          "url": "https://www.icihaiti.com/en/news-46303-icihaiti-cap-haitien-sos-road-rehabilitation-monitoring-of-works.html"
+        }
+      ],
+      "notes": "Cap-Haïtien Road SOS 약 7km 도로·배수 시공(2025-11, 세계은행·도시개발 프로젝트). 규모·재무 미확인.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "bo_constec",
+      "profile_ids": [],
+      "name_ko": "CONSTEC",
+      "name_en": "CONSTEC S.R.L.",
+      "nat": "볼리비아",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(라파스, 1986년 설립)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "CONSTEC SRL — 홈페이지 (1986년 설립·USD 320M 시공)",
+          "url": "https://www.constec.com.bo/"
+        },
+        {
+          "label": "El Deber — El Estado financia más del 35% de las obras ejecutadas por las empresas chinas (2025-09-07)",
+          "url": "https://eldeber.com.bo/economia/el-estado-financia-mas-del-35-de-las-obras-ejecutadas-por-las-empresas-chinas_529208/"
+        }
+      ],
+      "notes": "1986년 설립(40년), 병원·행정·산업·도로·위생 인프라. 누적 시공 USD 320M+ (회사 표기). ISO 9001·14001·45001. 감사 재무 비공개. ※ 볼리비아 공공공사는 중국계(PowerChina·Sinohydro·CTG·CSCEC·Sinosteel 등) 독점 경향(2012–2022 공공계약 77.5% 외국기업 — Caboco).",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "pa_cusa",
+      "profile_ids": [],
+      "name_ko": "CUSA",
+      "name_en": "Constructora Urbana, S.A. (CUSA)",
+      "nat": "파나마",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(파나마시티, 1950년대~)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "La Prensa Panamá — Cinco constructoras compiten por proyecto vial en Aguadulce (2025-07-12)",
+          "url": "https://www.prensa.com/sociedad/cinco-constructoras-compiten-por-millonario-proyecto-vial-en-aguadulce/"
+        },
+        {
+          "label": "La Prensa Panamá — Siete empresas presentan ofertas para Pacora (2025-09-17, BID 자금)",
+          "url": "https://www.prensa.com/sociedad/siete-empresas-presentan-ofertas-para-nueva-potabilizadora-de-pacora/"
+        }
+      ],
+      "notes": "파나마 대형 도로·상수 시공사. 2025 MOP Aguadulce 도로(입찰 US$12.1M)·Idaan Pacora 정수장(IDB 자금, US$6.0M 입찰) 등 입찰 참여. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "ni_lacayo",
+      "profile_ids": [],
+      "name_ko": "Constructora Lacayo Fiallos",
+      "name_en": "Constructora Lacayo Fiallos S.A.",
+      "nat": "니카라과",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(니카라과)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "nexciv — Top 10 Construction Companies in Nicaragua (2023-04)",
+          "url": "https://nexciv.com/top-10-construction-companies-in-nicaragua/"
+        },
+        {
+          "label": "La Prensa Nicaragua — MTI inaugura tramo de Carretera Costanera (MECO, 2025-11-20)",
+          "url": "https://www.laprensani.com/2025/11/20/nacionales/3563411-mti-inaugura-primer-tramo-de-la-carretera-costanera-construida-por-empresa-investigada-por-pagar-sobornos"
+        }
+      ],
+      "notes": "니카라과 상위 시공사(nexciv 2023 'Top 10 Construction Companies in Nicaragua' 5위). 공개 정보 극히 제한 — 규모·재무 미확인. ※ Meco Nicaragua는 코스타리카 Meco(cr_meco)의 지사로 중복 — 별도 등재 안 함.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "do_mar",
+      "profile_ids": [],
+      "name_ko": "Constructora Mar",
+      "name_en": "Constructora Mar S.R.L.",
+      "nat": "도미니카공화국",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(도미니카공화국)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "Presidencia RD — primer picazo Autopista del Ámbar (2026-11-04)",
+          "url": "http://www.presidencia.gob.do/noticias/presidente-luis-abinader-anuncia-para-dentro-de-15-dias-primer-picazo-construccion"
+        },
+        {
+          "label": "EH+ — Consorcio Autopista del Ámbar (2026-07-15)",
+          "url": "https://ehplus.do/ingenieria-estrella-rizek-constructora-constructora-mar-y-magna-ejecutaran-la-autopista-del-ambar/"
+        }
+      ],
+      "notes": "도미니카 도로 시공사. Autopista del Ámbar(RD$28.8십억) 컨소시엄 참여(2026). 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "do_rizek",
+      "profile_ids": [],
+      "name_ko": "Constructora Rizek",
+      "name_en": "Constructora Rizek S.R.L.",
+      "nat": "도미니카공화국",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(산토도밍고, 1990년 법인 설립 — 40년 이상 업력)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "Constructora Rizek — 홈페이지",
+          "url": "https://www.constructorarizek.com/"
+        },
+        {
+          "label": "EH+ — Ingeniería Estrella, Rizek, Constructora Mar y Magna ejecutarán Autopista del Ámbar (2026-07-15)",
+          "url": "https://ehplus.do/ingenieria-estrella-rizek-constructora-constructora-mar-y-magna-ejecutaran-la-autopista-del-ambar/"
+        }
+      ],
+      "notes": "도미니카 도로·토공·수도·교량·건축 시공사. Autopista del Ámbar(산티아고–푸에르토플라타, RD$28.8십억, 2026) 컨소시엄 참여(Ingeniería Estrella·Constructora Mar·Magna와 공동). 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "ht_eccomar",
+      "profile_ids": [],
+      "name_ko": "ECCOMAR",
+      "name_en": "ECCOMAR S.A.",
+      "nat": "아이티",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(아이티 — 프랑스 Matiere SAS와 컨소시엄)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "iciHaiti — Cap-Haïtien: SOS Road Rehabilitation (consortium Matiere/ECCOMAR, 2025-11-28)",
+          "url": "https://www.icihaiti.com/en/news-46303-icihaiti-cap-haitien-sos-road-rehabilitation-monitoring-of-works.html"
+        }
+      ],
+      "notes": "Cap-Haïtien Road SOS의 Mapou 강 교량 시공(2025, Matiere SAS(프랑스)와 컨소시엄). 규모·재무 미확인.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "cu_ecot",
+      "profile_ids": [],
+      "name_ko": "ECOT",
+      "name_en": "Empresa Constructora de Obras para el Turismo (ECOT)",
+      "nat": "쿠바",
+      "listing_status": "비상장",
+      "listing_detail": "국영기업(건설부(MICONS) 산하 관광공사 시공사)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "EduSol(Redalyc) — Universidad–ECOT Cayo Santa María (2018)",
+          "url": "https://www.redalyc.org/journal/4757/475756619009/"
+        },
+        {
+          "label": "Juventud Rebelde (2016-10-15) — ECOT 등 MICONS 기업 참여",
+          "url": "https://juventudrebelde.cu/cuba/2016-10-15/sacudir-la-palanca-de-las-inversiones-turisticas"
+        }
+      ],
+      "notes": "건설부(MICONS) 산하 관광시설 전문 국영 시공사 — Cayo Santa María 등 관광 거점 시공(2002~). OFAC 제재·MDB 비회원·재무 비공개로 비교 불가.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "kn_espo",
+      "profile_ids": [],
+      "name_ko": "Espo Construction",
+      "name_en": "Espo Construction Inc.",
+      "nat": "세인트키츠네비스",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(프리게이트베이, 1998년 설립 — 배관·소방 출발)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "Espo Construction — 홈페이지 (1998년 설립·100+ 프로젝트)",
+          "url": "https://www.espoinc.com/"
+        }
+      ],
+      "notes": "1998년 설립, 주거·상업·호텔 턴키 시공(100+ 프로젝트, 35개 하도급사). Royal St. Kitts 호텔·Royal Plaza·Ross University 소방설비. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "ec_fopeca",
+      "profile_ids": [],
+      "name_ko": "FOPECA",
+      "name_en": "FOPECA S.A. (Fopeca Construcciones S.A.)",
+      "nat": "에콰도르",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(키토)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "FOPECA — 홈페이지",
+          "url": "https://fopeca.com/"
+        },
+        {
+          "label": "TFC Smart — Top 1000 Empresas Construcción por Ingresos 2025 (Superintendencia 공식, FOPECA S.A. USD 684,132)",
+          "url": "https://www.tfcsmart.com/rankings/sector/construccion/top-1000-por-ingresos-2025"
+        },
+        {
+          "label": "Economía Ecuatoriana — Principales Empresas (Ekos 랭킹 FOPECA USD 128.8M)",
+          "url": "https://economiaecuatoriana.com/principales-empresas/"
+        }
+      ],
+      "notes": "키토 소재 도로·교량·터널·공항 시공사. Ekos 랭킹 매출 USD 128.8M(연도 미표기)과 공식 공시 기반 TFC Smart 2025 매출 USD 0.68M(CIIU 도로·철도, −65%)이 크게 엇갈려(동명 법인·결산 차이 추정) 검증 필요 — local_b 미입력. 최근 수주 감소 국면.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "mx_gdi",
+      "profile_ids": [],
+      "name_ko": "GDI",
+      "name_en": "Grupo Desarrollo e Infraestructura, S.A. de C.V.",
+      "nat": "멕시코",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(2002년 설립, 멕시코시티)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "GDI — Historia",
+          "url": "https://www.gdi.com.mx/nosotros/historia"
+        },
+        {
+          "label": "LinkedIn — Grupo Desarrollo Infraestructura",
+          "url": "https://linkedin.com/company/grupo-desarrollo-infraestructura"
+        }
+      ],
+      "notes": "에너지(가스관·HDD/Trenchless)·광업·인프라(컨테이너 터미널·항만)·EPC 전문. 2002년 설립, 6개국(멕시코·이탈리아·아르헨티나·콜롬비아·미국 등) 진출. 직원 약 457명(LinkedIn). 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "gd_pavement",
+      "profile_ids": [],
+      "name_ko": "Grenada Pavement Construction",
+      "name_en": "Grenada Pavement Construction Ltd.",
+      "nat": "그레나다",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(그레나다 — 토목·도로 포장)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "Business Grenada — Construction directory",
+          "url": "https://www.businessgrenada.com/business-directory/"
+        }
+      ],
+      "notes": "그레나다 도로·토목 전문 소규모 시공사(Business Grenada 디렉토리). 규모·재무 미확인.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "ec_hcc",
+      "profile_ids": [],
+      "name_ko": "Herdoiza Crespo Construcciones",
+      "name_en": "Herdoiza Crespo Construcciones S.A.",
+      "nat": "에콰도르",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(키토)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "Economía Ecuatoriana — Principales Empresas (Ekos Negocios 랭킹)",
+          "url": "https://economiaecuatoriana.com/principales-empresas/"
+        },
+        {
+          "label": "Ekos Negocios — Herdoiza Crespo Construcciones S.A.",
+          "url": "https://ekosnegocios.com/empresa/herdoiza-crespo-construcciones-sa"
+        }
+      ],
+      "notes": "키토 소재 종합 시공사. Ekos Negocios 랭킹(연도 미표기) 매출 USD 261.2M·이익 USD 61.8M(이익률 23.65%) — Ekos은 Superintendencia de Compañías 공시 기반. 연도 미확인이므로 local_b 입력 보류. 감사·공시 원문 미확보.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "pe_iccgsa",
+      "profile_ids": [],
+      "name_ko": "ICCGSA",
+      "name_en": "Ingenieros Civiles y Contratistas Generales S.A.",
+      "nat": "페루",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(리마)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "Ministerio Público — acuerdo de colaboración eficaz ICCGSA (2024-09-03)",
+          "url": "https://www.gob.pe/institucion/mpfn/noticias/1014789-ministerio-publico-suscribe-acuerdo-de-colaboracion-eficaz-y-beneficios-con-la-empresa-iccgsa-y-procuraduria-en-caso-odebrecht"
+        },
+        {
+          "label": "Gestión — Estado cobra S/4 millones de reparación civil a ICCGSA (2025-06-19)",
+          "url": "https://gestion.pe/peru/politica/caso-lava-jato-estado-cobra-s-4-millones-por-reparacion-civil-de-la-empresa-iccgsa-noticia/"
+        }
+      ],
+      "notes": "페루 도로·인프라 시공사. Lava Jato·'Club de la Construcción' 사건 협력합의(2024-09): 배상금 S/181,173,225(12년 분납) 및 MTC 도로 발주 참여 2년 금지. 2025-06 최초 분납 S/4M 집행. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "ar_cartellone",
+      "profile_ids": [],
+      "name_ko": "José Cartellone Construcciones Civiles",
+      "name_en": "José Cartellone Construcciones Civiles S.A.",
+      "nat": "아르헨티나",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(멘도사)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "Cartellone — Variante Palmira Obra nacional vial del año (2025-11-28)",
+          "url": "https://cartellone.com.ar/cartellone-galardonada-la-variante-palmira-fue-elegida-obra-nacional-vial-del-ano/"
+        },
+        {
+          "label": "Gobierno de Mendoza — obras adjudicadas a José Cartellone (2025-02)",
+          "url": "https://www.mendoza.gov.ar/prensa/se-licito-una-nueva-obra-de-saneamiento-en-maipu-que-se-hara-con-los-fondos-del-resarcimiento/"
+        }
+      ],
+      "notes": "멘도사 소재 도로·수도 시공사. RN7 Variante Palmira(36.5km)로 AAC 'Obra nacional vial del año 2025' 수상. Mendoza주 도로 153·171호선, TUNAyÁN-TUPUNGATO 하수도(COP 약 ARS 1,498M 계약) 수행. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "tt_kallco",
+      "profile_ids": [],
+      "name_ko": "Kallco",
+      "name_en": "Kall Co Ltd (Kallco)",
+      "nat": "트리니다드토바고",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(피아르코, TTCA 회원)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "TTCA — Members",
+          "url": "https://ttca.com/members/"
+        },
+        {
+          "label": "TTCA Directory 2026",
+          "url": "https://cdn.heyzine.com/flip-book/pdf/a0e67397f81ab9b67b8418cd7e1da082df2b5f47-1.pdf"
+        }
+      ],
+      "notes": "트리니다드 건설·토목 시공사(TTCA 회원 2026 디렉토리). 규모·재무 미확인.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "gy_kares",
+      "profile_ids": [],
+      "name_ko": "Kares Engineering",
+      "name_en": "Kares Engineering Inc.",
+      "nat": "가이아나",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(조지타운, 1996년 설립 — 직원 약 350명)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "Guyana Directory — Best Construction Companies in Georgetown, Guyana (2026)",
+          "url": "https://www.guyanadirectory.gy/blog/construction-companies-in-guyana-what-you-need-to-know-before-building"
+        }
+      ],
+      "notes": "1996년 설립, 상업·도로·주거·학교·병원·부두 시공. Bushy Park Redi-Mix·Pre-Stressing Inc.(2011). IDB 자금 교량·암거(Region 5) 수주. 직원 약 350명. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "vc_kelectric",
+      "profile_ids": [],
+      "name_ko": "Kelectric (KGroup)",
+      "name_en": "Kelectric Company Limited (KGroup)",
+      "nat": "세인트빈센트그레나딘",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(세인트빈센트, 1987년 설립 — Kelly Glass)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "KGroup — About Us (1987년 설립·카리브 11개국)",
+          "url": "https://www.k-group.vc/about-us"
+        }
+      ],
+      "notes": "1987년 설립, 전력·통신·전기·기계·유틸리티·토목 시공. 카리브 전역 계열사(세인트루시아 1989·바베이도스 1996·그레나다 2003·앤티가 2004·수리남 2006·트리니다드 2006·가이아나 2007·파나마 2008·온두라스·아이티 2007). 세인트빈센트 최대 그룹 중 하나. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "ag_kelly",
+      "profile_ids": [],
+      "name_ko": "Kelly Construction (Antigua)",
+      "name_en": "Kelly Construction Co. Inc. (Kelly Group)",
+      "nat": "앤티가바부다",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(세인트존스 — Kelly Group 계열, 앤티가·베ليز·가이아나·SKN·영국 사무소)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "Kelly Group — V.C. Bird International Airport Runway Rehabilitation (2025-05-18)",
+          "url": "https://thekellygroupinc.com/2025/05/kelly-construction-secures-v-c-bird-international-airport-runway-rehabilitation-project/"
+        },
+        {
+          "label": "Kelly Group Inc — 홈페이지",
+          "url": "https://thekellygroupinc.com/"
+        }
+      ],
+      "notes": "Kelly Group 계열 앤티가 법인. 2025-05 Aecon(캐나다)과 JV로 V.C. Bird 국제공항 활주로 재건(약 US$47M) 수주. 2026-01 앵귈라 공항 터미널 완공. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "kn_kelly",
+      "profile_ids": [],
+      "name_ko": "Kelly Construction (St. Kitts)",
+      "name_en": "Kelly Construction Co. Inc. (St. Kitts & Nevis)",
+      "nat": "세인트키츠네비스",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(바스테르, 30년 이상 — Kelly Group)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "Kelly Construction St. Kitts — 홈페이지 (30년+, 100+ 프로젝트)",
+          "url": "https://www.sknconstruction.com/"
+        },
+        {
+          "label": "Kelly Construction — Company Profile 2022 (연매출 US$38M(2021)·장비 US$5M, 자사 발표)",
+          "url": "https://www.sknconstruction.com/wp-content/uploads/2022/10/2022-Company-Profile-Public-Kelly-Construction_ED-2023_02.pdf"
+        }
+      ],
+      "notes": "Kelly Group 세인트키츠 법인. 회사 프로필(2021) 연매출 US$38M·자체 장비 US$5M·100+ 프로젝트(Anguilla·Antigua·Belize·Guyana·SKN·UK 사무소). V.C. Bird 활주로 JV·Anguilla 터미널·Nevis Vance Amory 공항 확장. 회사 자체 발표 수치(비감사) → local_b 미입력. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "co_mhc",
+      "profile_ids": [],
+      "name_ko": "MHC (Mario Huertas Cotes)",
+      "name_en": "Mario Huertas Cotes (MHC) — Constructora MHC",
+      "nat": "콜롬비아",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(개인사업자/가족기업, 4G 양허 주요 시공·투자자)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "Infobae — empresarios que mandan en la infraestructura vial concesionada (2025-07-02)",
+          "url": "https://www.infobae.com/colombia/2025/07/02/estos-son-los-empresarios-que-mandan-la-parada-en-el-sector-de-la-infraestructura-vial-concesionada/"
+        },
+        {
+          "label": "La República — Sacyr, Grupo Ortiz y KMA entre las empresas detrás de las obras 5G (2023-04-25)",
+          "url": "https://www.larepublica.co/empresas/sacyr-grupo-ortiz-y-kma-construcciones-entre-las-empresas-detras-de-las-obras-5g-3600256"
+        }
+      ],
+      "notes": "Mario Huertas Cotes가 이끄는 도로 건설·양허 그룹. 4G 양허 Girardot–Honda–Puerto Salgar, Pacífico 3, Barranquilla–Cartagena 등 367km·투자 COP 6조 이상 참여(Infobae 2025-07). ALO Sur(5G, COP 1.1조) 지분 25%. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "pe_motiva",
+      "profile_ids": [],
+      "name_ko": "Motiva",
+      "name_en": "Motiva S.A.",
+      "nat": "페루",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(리마, 1994년 설립 — 소규모 설계·시공·컨설팅)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "Motiva — Quiénes somos",
+          "url": "https://www.motiva.com.pe/qsomos.html"
+        },
+        {
+          "label": "LinkedIn — Motiva S.A. (직원 약 14명, 1994년 설립)",
+          "url": "https://linkedin.com/company/motiva-s.a."
+        }
+      ],
+      "notes": "리마 소재 설계·시공·컨설팅 회사(1994년 설립). LinkedIn 직원 약 14명 표기 — 대형 EPC가 아닌 중소 건축·건설 전문사. 주거·호텔·사무 빌딩 프로젝트 수행. 감사 재무 비공개. ※동명의 'Motiva Ingenieros Consultores y Ejecutores S.A.C.'(아야쿠초, 2026-06 신설)와는 별개 법인.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "jm_nfbarnes",
+      "profile_ids": [],
+      "name_ko": "N.F. Barnes Construction & Equipment",
+      "name_en": "N.F. Barnes Construction & Equipment Company Limited",
+      "nat": "자메이카",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(자메이카 — South Coast Highway Improvement Project 하도급)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "Jamaica Observer — Michelle Charles calls for removal of two sub-contractors from SCHIP (2022-10-25)",
+          "url": "https://www.jamaicaobserver.com/2022/10/25/michelle-charles-calls-for-removal-of-two-sub-contractors-from-south-coast-highway-project/"
+        },
+        {
+          "label": "Nationwide 90FM — Local contractors bemoan disadvantages (2022-06-14)",
+          "url": "https://nationwideradiojm.com/local-contractors-bemoan-disadvantages-in-contracts-compared-to-chec/"
+        }
+      ],
+      "notes": "자메이카 현지 도로·토목·장비 시공사. China Harbour(CHEC) 주도 South Coast Highway Improvement Project(SCHIP, US$195M) 하도급 시공(2022). 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "py_ochoa",
+      "profile_ids": [],
+      "name_ko": "Ocho A",
+      "name_en": "Ocho A S.A. (8A)",
+      "nat": "파라과이",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(아순시온)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "Última Hora — Grandes obras del Estado (2021-01-26)",
+          "url": "https://www.ultimahora.com/grandes-obras-del-estado-recaen-en-socias-gremio-empresarial-n2924599"
+        },
+        {
+          "label": "Paraguay gobierno — Registro de constructoras",
+          "url": "https://informacionpublica.paraguay.gov.py/public/423887-CONSTRUCTORASpdf-CONSTRUCTORAS.pdf"
+        }
+      ],
+      "notes": "파라과이 도로·건물 시공사(Luis Pettengill). Concret Mix와 합작 입찰 이력. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "do_pinsa",
+      "profile_ids": [],
+      "name_ko": "PINSA",
+      "name_en": "Proyectos Industriales, S.R.L. (PINSA)",
+      "nat": "도미니카공화국",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(페드로 브란드, 40년 이상 — 철골 구조 제작·설치)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "PINSA — 홈페이지",
+          "url": "https://www.pinsa.com.do/"
+        },
+        {
+          "label": "BNamericas — Proyectos Industriales, SRL (Pinsa) company profile",
+          "url": "https://www.bnamericas.com/en/company-profile/proyectos-industriales-srl"
+        }
+      ],
+      "notes": "철골 구조물 설계·제작·설치 전문(플랜트 167,000m², 연 40,000t 능력, 산토도밍고 지하철 Línea C 빔 등). 종합 EPC 시공사는 아닌 구조 부문 전문사. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "bb_preconco",
+      "profile_ids": [],
+      "name_ko": "Preconco",
+      "name_en": "Preconco Limited",
+      "nat": "바베이도스",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(레어즈, 세인트토머스 — 1993년 설립, 직원 약 61명)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "LinkedIn — Preconco Limited (1993년 설립, 61명)",
+          "url": "https://linkedin.com/company/preconco-limited"
+        },
+        {
+          "label": "Barbados Port Inc. Annual Report 2016 (Preconco 파일·슬래브·빔 제작)",
+          "url": "https://www.barbadosparliament.com/uploads/sittings/attachments/775ed3533b4f9b7bb76e6e609aa2872a.pdf"
+        }
+      ],
+      "notes": "프리캐스트·프리스트레스트 콘크리트 제조·설치 전문(건자재 — EPC 종합 시공사 아님). 도미니카 허리케인 마리아 복구 주택 턴키 등. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "mx_prodemex",
+      "profile_ids": [],
+      "name_ko": "Prodemex",
+      "name_en": "Promotora y Desarrolladora Mexicana, S.A. de C.V.",
+      "nat": "멕시코",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(Grupo Empresarial Ángeles 계열, 1996년 설립)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "PRODEMEX — Nosotros",
+          "url": "https://www.prodemex.com/nosotros.html"
+        },
+        {
+          "label": "BNamericas — La cruzada de Prodemex (2020-09-17)",
+          "url": "https://www.bnamericas.com/es/reportajes/la-cruzada-de-prodemex-para-ser-el-nuevo-gigante-de-la-infraestructura-de-mexico"
+        }
+      ],
+      "notes": "1996년 설립, 멕시코시티. 건설·양허(PPP)·부동산·운영 5개 사업부, 100여 개 공사·병원 50개·양허 7건. 도스보카스 정유소 패키지 5, Tren Maya 5구간 입찰 참여(2020, 무효). Grupo Empresarial Ángeles(Olegario Vázquez Aldir) 계열. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "gd_quinn",
+      "profile_ids": [],
+      "name_ko": "Quinn Company",
+      "name_en": "Quinn Company Limited (QuinnCo)",
+      "nat": "그레나다",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(세인트조지스, 1994년 설립)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "QuinnCo — Overview (1994년 설립)",
+          "url": "https://quinnco.com/about/overview/"
+        },
+        {
+          "label": "Business Grenada — Construction directory",
+          "url": "https://www.businessgrenada.com/business-directory/"
+        }
+      ],
+      "notes": "1994년 설립 그레나다 대표 민간 건설사(설계-시공·턴키·개발). Silversands Resort, Sandals LaSource, 그레나다 의사당, St. George's University Super Dorm 8, NAWASA 본사 등. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "bz_rodla",
+      "profile_ids": [],
+      "name_ko": "Rodla Construction",
+      "name_en": "Rodla Construction Ltd.",
+      "nat": "벨리즈",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(벨리즈 — Mile 11 Phillip Goldson Hwy, 1989년 설립)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "Rodla Construction — About (1989년 설립·500+ 프로젝트)",
+          "url": "https://rodla.com/about/"
+        }
+      ],
+      "notes": "1989년 설립 토목 시공사(500+ 프로젝트). PGIA 활주로 확장 1·2단계, 공항 활주로(코세스나), 북부·서부 국경, Hopkins 도로 등. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "pa_rodsa",
+      "profile_ids": [],
+      "name_ko": "Rodsa",
+      "name_en": "Constructora Rodsa, S.A.",
+      "nat": "파나마",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(파나마)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "La Prensa Panamá — Aguadulce 입찰(2025-07-12)",
+          "url": "https://www.prensa.com/sociedad/cinco-constructoras-compiten-por-millonario-proyecto-vial-en-aguadulce/"
+        },
+        {
+          "label": "La Prensa Panamá — corrupción en Panamá (2026-12-09)",
+          "url": "https://www.prensa.com/politica/la-lucha-contra-la-corrupcion-en-panama-entre-leyes-pendientes-y-casos-inconclusos/"
+        }
+      ],
+      "notes": "파나마 도로·상수 시공사. 2025 MOP Aguadulce 도로 US$13.6M 입찰·Consorcio Aquapacora(Pacora 정수장) 참여. Blue Apple·Ingeniería REC 관련 보도에 언급(정부 수주 지속). 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "hn_sermaco",
+      "profile_ids": [],
+      "name_ko": "SERMACO",
+      "name_en": "SERMACO, Servicios de Mantenimiento y Construcción S.A. de C.V.",
+      "nat": "온두라스",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(산페드로술라, 1990년 설립)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "SERMACO — Empresa",
+          "url": "https://sermacohn.com/empresa/"
+        }
+      ],
+      "notes": "1990년 설립, 100% 온두라스 자본. 공공·민간 도로·토목 시공·유지관리, ISO 9001:2015. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "jm_surrey",
+      "profile_ids": [],
+      "name_ko": "Surrey Paving & Aggregate",
+      "name_en": "Surrey Paving and Aggregate Co. Ltd.",
+      "nat": "자메이카",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(킹스턴 — 직원 30~40명, 가족기업)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "LinkedIn — Surrey Paving and Aggregate Co. Ltd (회사 설명)",
+          "url": "https://www.linkedin.com/company/surreypavingandaggregatecoltd"
+        },
+        {
+          "label": "LinkedIn — Oral Ricketts (Surrey Paving 2003–2012 경력)",
+          "url": "https://linkedin.com/in/oral-ricketts-89317996"
+        }
+      ],
+      "notes": "킹스턴 소재 토목·포장·골재·아스팔트 콘크리트 회사(20년 이상). 도로·교량·활주로·상하수도. 카리브해 지역 진출. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "py_tocsa",
+      "profile_ids": [],
+      "name_ko": "Talavera Ortellado",
+      "name_en": "Talavera & Ortellado Construcciones S.A. (TOCSA)",
+      "nat": "파라과이",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(아순시온 — Fernando Talavera·Ignacio Ortellado)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "DNCP Paraguay — Consorcio Acaray (representante legal Ignacio Ortellado Rolón)",
+          "url": "https://www.contrataciones.gov.py/proveedor/consorcio-acaray-tecnoedil-s-a-constructora-benito-roggio-e-hijos-s-a-talavera-ortellado-co.html"
+        },
+        {
+          "label": "Última Hora — Grandes obras del Estado (2021-01-26)",
+          "url": "https://www.ultimahora.com/grandes-obras-del-estado-recaen-en-socias-gremio-empresarial-n2924599"
+        }
+      ],
+      "notes": "파라과이 대형 도로 시공사(CAVIALPA·Capaco). Consorcio Acaray 참여. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "py_tecnoedil",
+      "profile_ids": [],
+      "name_ko": "Tecnoedil",
+      "name_en": "Tecnoedil S.A. Constructora",
+      "nat": "파라과이",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(아순시온)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "DNCP Paraguay — Consorcio Acaray",
+          "url": "https://www.contrataciones.gov.py/proveedor/consorcio-acaray-tecnoedil-s-a-constructora-benito-roggio-e-hijos-s-a-talavera-ortellado-co.html"
+        },
+        {
+          "label": "Última Hora — Grandes obras del Estado (2021-01-26)",
+          "url": "https://www.ultimahora.com/grandes-obras-del-estado-recaen-en-socias-gremio-empresarial-n2924599"
+        }
+      ],
+      "notes": "파라과이 교량·도로 시공사. Consorcio Acaray(전력 변전소) 참여. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "sr_vabi",
+      "profile_ids": [],
+      "name_ko": "VABI",
+      "name_en": "VABI N.V.",
+      "nat": "수리남",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(파라마리보, Trefbalstraat 1 — 콘크리트·건설)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "Stichting Welzorg Suriname — Beton & Betonartikelen (VABI N.V.)",
+          "url": "http://stichtingwelzorgsuriname.net/gids-per-categorie/"
+        },
+        {
+          "label": "MKT ICP — Suriname company list (Vabi NV)",
+          "url": "https://mkt-icp.com/GeographicIndex/CountryCompanyList?cntry=SUR"
+        }
+      ],
+      "notes": "파라마리보 소재 콘크리트·건설 회사(VABI N.V.). 공개 자료는 전화번호·주소 수준의 디렉토리 정보뿐 — 규모·재무 미확인.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "cr_vanderlaat",
+      "profile_ids": [],
+      "name_ko": "Van der Laat y Jiménez",
+      "name_en": "Compañía Constructora Van der Laat y Jiménez S.A.",
+      "nat": "코스타리카",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(산호세)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "182.cr — Proveedores del Estado de Costa Rica (2위 Van der Laat y Jiménez)",
+          "url": "https://182.cr/proveedores"
+        },
+        {
+          "label": "Semanario Universidad — Van der Laat apela readjudicación Torre de la Esperanza (2025-09-23)",
+          "url": "https://semanariouniversidad.com/pais/empresa-anuncia-nueva-apelacion-luego-de-que-la-ccss-readjudicara-construccion-de-torre-de-la-esperanza/"
+        }
+      ],
+      "notes": "코스타리카 SICOP 수주 2위(8건, 2020~2026-12). 2025 Torre de la Esperanza(어린이병원, 26,500m², 약 US$128.3M 입찰 — EDICA HNN에 재낙찰, 이의 제기). 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "ht_vorbe",
+      "profile_ids": [],
+      "name_ko": "Vorbe & Fils Construction",
+      "name_en": "Vorbe & Fils Construction S.A.",
+      "nat": "아이티",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(포르토프랭스 — 보르브 가문)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "iciHaiti — Réhabilitation de 45 km de la RN4 (Vorbe & Fils, BID, 2025-04-15)",
+          "url": "https://www.icihaiti.com/en/news-44701-icihaiti-leogane-jacmel-rehabilitation-of-45-km-of-national-road-4.html"
+        },
+        {
+          "label": "The Globe and Mail — Haiti's elites (2025-01-14)",
+          "url": "https://www.theglobeandmail.com/world/article-haitis-elites-loom-large-in-the-countrys-history-of-strife/"
+        }
+      ],
+      "notes": "아이티 최대 건설·준설 가문 기업 중 하나. IDB 자금 RN4 Léogâne–Jacmel 45km 재건(2025-04 착공) 낙찰. 2010년 지진 복구기 도로·준설 계약. ⚠ 갱 폭력·치안 붕괴(포르토프랭스 약 80% 갱 통제)로 현장 리스크 극대. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    },
+    {
+      "id": "jm_ypseaton",
+      "profile_ids": [],
+      "name_ko": "Y.P. Seaton and Associates",
+      "name_en": "Y.P. Seaton and Associates (Contractor)",
+      "nat": "자메이카",
+      "listing_status": "비상장",
+      "listing_detail": "비상장(자메이카)",
+      "fiscal_period": "— (감사 재무 미수집 — 비교 보류)",
+      "currency": "USD",
+      "local_b": {
+        "revenue": null,
+        "operating_income": null,
+        "net_income": null,
+        "total_liabilities": null,
+        "total_equity": null,
+        "backlog": null
+      },
+      "debt_to_equity_pct_reported": null,
+      "backlog_revenue_basis_local_b": null,
+      "backlog_basis": null,
+      "operating_margin_basis": "미확인 — 감사 재무 미수집",
+      "credit_rating": null,
+      "missing_fields": {
+        "revenue": "미확인 — 감사 재무 비공개(비교 보류)",
+        "operating_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "net_income": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_liabilities": "미확인 — 감사 재무 비공개(비교 보류)",
+        "total_equity": "미확인 — 감사 재무 비공개(비교 보류)",
+        "backlog": "미확인 — 감사 재무 비공개(비교 보류)",
+        "credit_rating": "미확인 — 외부 신용등급 미확인"
+      },
+      "sources": [
+        {
+          "label": "Jamaica Gleaner — China Harbour hits back (2011-10-30, Y.P. Seaton 하도급)",
+          "url": "https://past.jamaica-gleaner.com/gleaner/20111030/lead/lead3.html"
+        },
+        {
+          "label": "Jamaica Observer — Kingston to St Thomas road work (2019-08-27)",
+          "url": "https://www.jamaicaobserver.com/2019/08/27/kingston-to-st-thomas-road-work-set-to-start-september/"
+        }
+      ],
+      "notes": "자메이카 현지 도로·토목 시공사. CHEC의 Palisadoes 해안 도로(2011, US$65M)·SCHIP(2019) 하도급. 감사 재무 비공개.",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_source_url": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "source_note": "현존·활동 확인(공개 자료) — 감사 재무 비공개로 D등급(비교 보류) 후보 등재",
+      "pruned_bucket": "C",
+      "pruned_reason": "비-ENR · 비상장 · 원장 미연결 · M&A 이력 없음 · 장기 업력 아님 · 소규모 지역 업체 — 해외 EPC 경쟁 가능성 낮음"
+    }
+  ]
+}

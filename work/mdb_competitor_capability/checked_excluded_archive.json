@@ -1,0 +1,4138 @@
+{
+  "meta": {
+    "version": "v6.2",
+    "title": "조사·검토 후 메인 제외 아카이브 — ENR·상장·장기 업력·M&A 이력 보존",
+    "generated_at_kst": "2026-12-26 05:37:33",
+    "count": 226,
+    "by_nat_group": {
+      "CIS": 1,
+      "동서남아시아": 17,
+      "북미": 32,
+      "유럽": 39,
+      "중국": 59,
+      "중남미": 32,
+      "중동(MENA)": 6,
+      "튀르키예": 40
+    },
+    "criteria": "ENR Top 250 등재 · 주식시장 상장 · 구 사명/M&A 이력 · 장기 업력(설립 1985년 이전 등) · 내수 대형(매출 5억유로/5억달러/5,000억원+ 또는 직원 1,000명+) 중 하나 이상 해당하나 감사재무 미수집·내수·중소 성격으로 메인 표에서 제외한 D등급 업체. 삭제하지 않고 조사·검토 기록으로 보존.",
+    "main_D_by_nat_group": {
+      "중국": 10,
+      "동서남아시아": 2,
+      "튀르키예": 5,
+      "유럽": 4,
+      "중동": 15,
+      "중남미": 6,
+      "북미": 4
+    },
+    "pruned_count": 66,
+    "pruned_by_nat_group": {
+      "동서남아시아": 4,
+      "유럽": 15,
+      "중남미": 43,
+      "동남아": 4
+    }
+  },
+  "companies": [
+    {
+      "id": "kz_bi",
+      "name_ko": "BI Group",
+      "name_en": "BI Group",
+      "nat": "카자흐스탄",
+      "nat_group": "CIS",
+      "enr_intl_rank": 224,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 224위 — Astana, Kazakhstan · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 224위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "vn_cc1",
+      "name_ko": "CC1",
+      "name_en": "Construction Corporation No. 1 – JSC (CC1)",
+      "nat": "베트남",
+      "nat_group": "동서남아시아",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "상장 — HOSE: CC1",
+      "profile_ids": [],
+      "reason_codes": [
+        "LISTED",
+        "BIG"
+      ],
+      "reason_detail": "주식시장 상장 · 내수 대형(매출·인원 규모)",
+      "reason": "상장사 · 내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "vn_c4g",
+      "name_ko": "Cienco4 (C4G)",
+      "name_en": "Cienco4 Group Joint Stock Company (C4G)",
+      "nat": "베트남",
+      "nat_group": "동서남아시아",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "상장 — UPCoM: C4G (구 HNX)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LISTED",
+        "BIG"
+      ],
+      "reason_detail": "주식시장 상장 · 내수 대형(매출·인원 규모)",
+      "reason": "상장사 · 내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ph_firstbalfour",
+      "name_ko": "First Balfour",
+      "name_en": "First Balfour, Inc.",
+      "nat": "필리핀",
+      "nat_group": "동서남아시아",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 1969년 설립, Lopez Group(First Philippine Holdings) 계열",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1969년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "sg_lianbeng",
+      "name_ko": "Lian Beng Group",
+      "name_en": "Lian Beng Group Ltd",
+      "nat": "싱가포르",
+      "nat_group": "동서남아시아",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 2023년 8월 SGX 상장폐지(Ong 가문 OSC Capital 프라이빗화)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LISTED",
+        "MA"
+      ],
+      "reason_detail": "주식시장 상장 · 구 사명·M&A 이력",
+      "reason": "상장사 · 구 사명·M&A 이력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "th_nwr",
+      "name_ko": "Nawarat Patanakarn",
+      "name_en": "Nawarat Patanakarn PCL (NWR)",
+      "nat": "태국",
+      "nat_group": "동서남아시아",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "상장",
+      "listing_detail": "SET: NWR (주권 거래정지 — 주가 최종 체결 2025-05-19)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LISTED",
+        "BIG"
+      ],
+      "reason_detail": "주식시장 상장 · 내수 대형(매출·인원 규모)",
+      "reason": "상장사 · 내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "bn_swee",
+      "name_ko": "Swee",
+      "name_en": "Swee Sendirian Berhad",
+      "nat": "브루나이",
+      "nat_group": "동서남아시아",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 1967/68년 설립, Goldentree Group 계열, Class VI(무제한 입찰)",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "sg_wohhup",
+      "name_ko": "Woh Hup",
+      "name_en": "Woh Hup (Pte) Ltd",
+      "nat": "싱가포르",
+      "nat_group": "동서남아시아",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 1927년 설립, 싱가포르 최대급 민간 건설사",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1927년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "in_cemindia_projects",
+      "name_ko": "Cemindia Projects Ltd.",
+      "name_en": "Cemindia Projects Ltd.",
+      "nat": "인도",
+      "nat_group": "동서남아시아",
+      "enr_intl_rank": 244,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 244위 — Mumbai, India · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 244위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "bd_abdulmonem",
+      "name_ko": "Abdul Monem",
+      "name_en": "Abdul Monem Ltd (AML)",
+      "nat": "방글라데시",
+      "nat_group": "동서남아시아",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 1956년 설립 그룹, 다카",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1956년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "pk_descon",
+      "name_ko": "Descon Engineering",
+      "name_en": "Descon Engineering Limited",
+      "nat": "파키스탄",
+      "nat_group": "동서남아시아",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 1977년 라호르 설립, 그룹 본사 아부다비",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG",
+        "BIG"
+      ],
+      "reason_detail": "장기 업력(설립 1977년) · 내수 대형(매출·인원 규모)",
+      "reason": "장기 업력 · 내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "pk_fwo",
+      "name_ko": "Frontier Works Organization",
+      "name_en": "Frontier Works Organization (FWO)",
+      "nat": "파키스탄",
+      "nat_group": "동서남아시아",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "국영 — 파키스탄 육군 산하 국방·인프라 시공 기관(1959 설립)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1959년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "pk_hcs",
+      "name_ko": "Habib Construction Services",
+      "name_en": "Habib Construction Services Limited (HCS)",
+      "nat": "파키스탄",
+      "nat_group": "동서남아시아",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(public unlisted) — 2009년 설립, 라호르",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "np_kalika",
+      "name_ko": "Kalika Construction",
+      "name_en": "Kalika Construction Private Limited",
+      "nat": "네팔",
+      "nat_group": "동서남아시아",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 1976년 설립, 카트만두, 가족 소유(Pandey 가문 99.96%)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1976년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "lk_maga",
+      "name_ko": "Maga Engineering",
+      "name_en": "Maga Engineering (Pvt) Ltd",
+      "nat": "스리랑카",
+      "nat_group": "동서남아시아",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 1984년 설립, 콜롬보 본사, 가문 소유(설립자 M.G. Kularatne)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG",
+        "BIG"
+      ],
+      "reason_detail": "장기 업력(설립 1984년) · 내수 대형(매출·인원 규모)",
+      "reason": "장기 업력 · 내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "bd_maxinfra",
+      "name_ko": "Max Infrastructure",
+      "name_en": "Max Infrastructure Limited",
+      "nat": "방글라데시",
+      "nat_group": "동서남아시아",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — Max Group 계열(1984년 설립 그룹)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG",
+        "BIG"
+      ],
+      "reason_detail": "장기 업력(설립 1984년) · 내수 대형(매출·인원 규모)",
+      "reason": "장기 업력 · 내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "pk_nlc",
+      "name_ko": "National Logistics Corporation",
+      "name_en": "National Logistics Corporation (NLC)",
+      "nat": "파키스탄",
+      "nat_group": "동서남아시아",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "국영 — 1978년 설립(구 National Logistics Cell)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1978년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "np_sharma",
+      "name_ko": "Sharma & Company",
+      "name_en": "Sharma and Company Private Limited",
+      "nat": "네팔",
+      "nat_group": "동서남아시아",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 1966년 창업·1980년 법인, 카트만두",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1966년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ca_graham",
+      "name_ko": "Graham Construction",
+      "name_en": "Graham Construction and Engineering Inc.",
+      "nat": "캐나다",
+      "nat_group": "북미",
+      "enr_intl_rank": 56,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 캐나다 캘거리 소재(직원 소유)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR",
+        "BIG"
+      ],
+      "reason_detail": "ENR 2026 해외 56위 · 내수 대형(매출·인원 규모)",
+      "reason": "ENR 250 등재 · 내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_sto_building",
+      "name_ko": "STO Building Group",
+      "name_en": "STO Building Group",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 73,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 73위 — New York, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 73위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_atlas",
+      "name_ko": "Atlas Group",
+      "name_en": "Atlas Group",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 81,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 81위 — Richmond, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 81위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_alberici_flintco",
+      "name_ko": "Alberici-Flintco",
+      "name_en": "Alberici-Flintco",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 86,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 86위 — St. Louis, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 86위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_caddell_construction",
+      "name_ko": "Caddell Construction",
+      "name_en": "Caddell Construction",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 110,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 110위 — Montgomery, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 110위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_bl_harbert_international",
+      "name_ko": "BL Harbert International",
+      "name_en": "BL Harbert International",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 111,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 111위 — Birmingham, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 111위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_black_veatch",
+      "name_ko": "Black & Veatch",
+      "name_en": "Black & Veatch",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 128,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 128위 — Overland Park, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 128위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_fortis_construction",
+      "name_ko": "Fortis Construction",
+      "name_en": "Fortis Construction",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 135,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 135위 — Portland, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 135위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_hoffman_construction",
+      "name_ko": "Hoffman Construction Co.",
+      "name_en": "Hoffman Construction Co.",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 148,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 148위 — Lake Oswego, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 148위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_burns_mcdonnell",
+      "name_ko": "Burns & McDonnell",
+      "name_en": "Burns & McDonnell",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 149,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 149위 — Kansas City, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 149위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_haskell",
+      "name_ko": "Haskell",
+      "name_en": "Haskell",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 151,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 151위 — Jacksonville, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 151위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_michels",
+      "name_ko": "Michels",
+      "name_en": "Michels",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 152,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 152위 — Brownsville, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 152위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_aptim",
+      "name_ko": "APTIM",
+      "name_en": "APTIM",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 166,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 166위 — Baton Rouge, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 166위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_gilbane_building",
+      "name_ko": "Gilbane Building Co.",
+      "name_en": "Gilbane Building Co.",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 170,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 170위 — Providence, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 170위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_railworks",
+      "name_ko": "RailWorks Corp.",
+      "name_en": "RailWorks Corp.",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 181,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 181위 — New York, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 181위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ca_ellisdon",
+      "name_ko": "EllisDon",
+      "name_en": "EllisDon Corporation",
+      "nat": "캐나다",
+      "nat_group": "북미",
+      "enr_intl_rank": 183,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 캐나다 미시소거 소재(직원 소유)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 183위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_ecc",
+      "name_ko": "ECC",
+      "name_en": "ECC",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 190,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 190위 — Burlingame, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 190위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_consigli_building",
+      "name_ko": "Consigli Building Group Inc.",
+      "name_en": "Consigli Building Group Inc.",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 195,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 195위 — Milford, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 195위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_dpr_construction",
+      "name_ko": "DPR Construction",
+      "name_en": "DPR Construction",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 203,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 203위 — Santa Clara, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 203위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_walbridge",
+      "name_ko": "Walbridge",
+      "name_en": "Walbridge",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 204,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 204위 — Detroit, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 204위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_dennis",
+      "name_ko": "Dennis Group",
+      "name_en": "Dennis Group",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 215,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 215위 — Springfield, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 215위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_beck",
+      "name_ko": "The Beck Group",
+      "name_en": "The Beck Group",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 220,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 220위 — Dallas, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 220위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_gemma_power_systems",
+      "name_ko": "Gemma Power Systems",
+      "name_en": "Gemma Power Systems",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 222,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 222위 — Glastonbury, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 222위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_barton_malow",
+      "name_ko": "Barton Malow Holdings LLC",
+      "name_en": "Barton Malow Holdings LLC",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 226,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 226위 — Southfield, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 226위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_herzog_enterprises",
+      "name_ko": "Herzog Enterprises Inc.",
+      "name_en": "Herzog Enterprises Inc.",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 238,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 238위 — St. Joseph, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 238위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_ips_integrated_project",
+      "name_ko": "IPS-Integrated Project Services LLC",
+      "name_en": "IPS-Integrated Project Services LLC",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 240,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 240위 — Blue Bell, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 240위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_mwh_constructors",
+      "name_ko": "MWH Constructors Inc.",
+      "name_en": "MWH Constructors Inc.",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 241,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 241위 — Broomfield, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 241위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_barnard_construction",
+      "name_ko": "Barnard Construction Co. Inc.",
+      "name_en": "Barnard Construction Co. Inc.",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 242,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 242위 — Bozeman, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 242위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_t_n_ward",
+      "name_ko": "T N Ward Co.",
+      "name_en": "T N Ward Co.",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 243,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 243위 — Ardmore, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 243위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_traylor_construction",
+      "name_ko": "Traylor Construction Group Inc.",
+      "name_en": "Traylor Construction Group Inc.",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 245,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 245위 — Evansville, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 245위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_commercial_contracting",
+      "name_ko": "Commercial Contracting Corp.",
+      "name_en": "Commercial Contracting Corp.",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 248,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 248위 — Auburn Hills, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 248위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "us_roncelli",
+      "name_ko": "Roncelli Inc.",
+      "name_en": "Roncelli Inc.",
+      "nat": "미국",
+      "nat_group": "북미",
+      "enr_intl_rank": 250,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 250위 — Sterling Heights, U.S.A. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 250위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "it_bonatti",
+      "name_ko": "Bonatti",
+      "name_en": "Bonatti",
+      "nat": "이태리",
+      "nat_group": "유럽",
+      "enr_intl_rank": 58,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 58위 — Parma, Italy · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 58위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "it_ghella",
+      "name_ko": "Ghella SpA",
+      "name_en": "Ghella SpA",
+      "nat": "이태리",
+      "nat_group": "유럽",
+      "enr_intl_rank": 84,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 84위 — Rome, Italy · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 84위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "it_sicim",
+      "name_ko": "SICIM SpA",
+      "name_en": "SICIM SpA",
+      "nat": "이태리",
+      "nat_group": "유럽",
+      "enr_intl_rank": 103,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 103위 — Busseto, Italy · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 103위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ro_synergy_construct",
+      "name_ko": "Synergy Construct SRL",
+      "name_en": "Synergy Construct SRL",
+      "nat": "루마니아",
+      "nat_group": "유럽",
+      "enr_intl_rank": 133,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 133위 — Bucharest, Romania · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 133위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "es_sener_grupo_de",
+      "name_ko": "Sener Grupo de Ingeniería SA",
+      "name_en": "Sener Grupo de Ingeniería SA",
+      "nat": "스페인",
+      "nat_group": "유럽",
+      "enr_intl_rank": 134,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 134위 — Getxo, Spain · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 134위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "es_grupo_aldesa",
+      "name_ko": "Grupo Aldesa SA",
+      "name_en": "Grupo Aldesa SA",
+      "nat": "스페인",
+      "nat_group": "유럽",
+      "enr_intl_rank": 153,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 153위 — Madrid, Spain · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 153위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "it_impresa_pizzarotti",
+      "name_ko": "Impresa Pizzarotti & C. SpA",
+      "name_en": "Impresa Pizzarotti & C. SpA",
+      "nat": "이태리",
+      "nat_group": "유럽",
+      "enr_intl_rank": 158,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 158위 — Parma, Italy · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 158위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "es_comsa_corporacion",
+      "name_ko": "COMSA Corporación",
+      "name_en": "COMSA Corporación",
+      "nat": "스페인",
+      "nat_group": "유럽",
+      "enr_intl_rank": 176,
+      "enr_year": 2026,
+      "former_names": [
+        "COMSA EMTE"
+      ],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 176위 — Barcelona, Spain · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR",
+        "MA"
+      ],
+      "reason_detail": "ENR 2026 해외 176위 · 구 사명·M&A 이력",
+      "reason": "ENR 250 등재 · 구 사명·M&A 이력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "it_salcef",
+      "name_ko": "Salcef Group SpA",
+      "name_en": "Salcef Group SpA",
+      "nat": "이태리",
+      "nat_group": "유럽",
+      "enr_intl_rank": 205,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 205위 — Rome, Italy · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 205위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "it_maeg_costruzioni",
+      "name_ko": "Maeg Costruzioni SpA",
+      "name_en": "Maeg Costruzioni SpA",
+      "nat": "이태리",
+      "nat_group": "유럽",
+      "enr_intl_rank": 246,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 246위 — Vazzola, Italy · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 246위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "mt_ax_group",
+      "name_ko": "AX Group (AX Construction)",
+      "name_en": "AX Group p.l.c.",
+      "nat": "몰타",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "상장",
+      "listing_detail": "Malta Stock Exchange — AX Group p.l.c. (종합기업: Hospitality·Care·Construction·Real Estate). 건설부문 AX Construction. FY 결산 10월 31일",
+      "profile_ids": [],
+      "reason_codes": [
+        "LISTED"
+      ],
+      "reason_detail": "주식시장 상장",
+      "reason": "상장사 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ie_ardmac",
+      "name_ko": "Ardmac",
+      "name_en": "Ardmac (Ardmac Group)",
+      "nat": "아일랜드",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 2024-07 포르투갈 Purever Industries에 인수(사명·조직 유지). 클린룸·데이터센터·제약·피트아웃 전문",
+      "profile_ids": [],
+      "reason_codes": [
+        "MA"
+      ],
+      "reason_detail": "구 사명·M&A 이력",
+      "reason": "구 사명·M&A 이력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "mt_bonnici",
+      "name_ko": "Bonnici Brothers Group",
+      "name_en": "Bonnici Brothers Group",
+      "nat": "몰타",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — Bonnici 4형제 가문(1978년 설립, Qormi). 토목·인프라(도로·교량·홍수방지 터널)·건축",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1978년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ie_collen",
+      "name_ko": "Collen Construction",
+      "name_en": "Collen Construction",
+      "nat": "아일랜드",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 아일랜드 더블린. 데이터센터·제약·반도체 등 하이테크 건설(국제 매출 비중 큼)",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ro_concelex",
+      "name_ko": "Concelex",
+      "name_en": "Concelex S.A.",
+      "nat": "루마니아",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 루마니아 부쿠레슈티. 에너지·인프라·의료·교육 분야 건설, 2025년 계약 약 RON 7.7bn",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ro_erbasu",
+      "name_ko": "Construcții Erbașu",
+      "name_en": "Construcții Erbașu S.A.",
+      "nat": "루마니아",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 루마니아 100% 국내 자본(1990년 부쿠레슈티 설립, 가족기업). 일반건설·하수·난방·도로·교량",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cy_cybarco",
+      "name_ko": "Cybarco",
+      "name_en": "Cybarco Contracting Ltd (Lanitis Group)",
+      "nat": "키프로스",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 키프로스 최대 그룹 Lanitis Group 계열(1945년 설립, 니코시아). 계약·부동산 개발 겸업",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1945년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cy_cyfield",
+      "name_ko": "Cyfield Group",
+      "name_en": "Cyfield Group (Cyfield Construction Ltd)",
+      "nat": "키프로스",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 키프로스 최대 건설·부동산 그룹(1990년 설립, 니코시아). 그리스·이집트 진출, 700명+",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "sk_doprastav",
+      "name_ko": "Doprastav",
+      "name_en": "Doprastav, a.s.",
+      "nat": "슬로바키아",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 슬로바키아 국내 자본(브라티슬라바). 고속도로·도로·교량·터널·철도·수리",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "hu_duna_aszfalt",
+      "name_ko": "Duna Aszfalt",
+      "name_en": "Duna Aszfalt Zrt. (Duna Aszfalt Út és Mélyépítő Zrt.)",
+      "nat": "헝가리",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 헝가리 Tiszakécske 본사. 도로·고속도로·토목(2020년 설립)",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "nl_dura_vermeer",
+      "name_ko": "Dura Vermeer",
+      "name_en": "Dura Vermeer Groep N.V.",
+      "nat": "네덜란드",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — Dura 가문(170년) 소유. 주거·인프라·기술(Techniek) — 네덜란드",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ch_frutiger",
+      "name_ko": "Frutiger",
+      "name_en": "Frutiger AG (Frutiger Gruppe)",
+      "nat": "스위스",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — Frutiger 가문 소유(1869년 Thun 설립, 4대 경영). 스위스 3위 건설사(약 2,500명)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG",
+        "BIG"
+      ],
+      "reason_detail": "장기 업력(설립 1869년) · 내수 대형(매출·인원 규모)",
+      "reason": "장기 업력 · 내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "bg_glavbolgarstroy",
+      "name_ko": "Glavbolgarstroy (GBS)",
+      "name_en": "Glavbolgarstroy (GBS Holding / GBS AD)",
+      "nat": "불가리아",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 1997년 민영화, GBS Holding / Glavbolgarstroy International AD 2개 지주 아래 45개 자회사. 불가리아 최대 건설그룹",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG",
+        "BIG"
+      ],
+      "reason_detail": "장기 업력(설립 1969년) · 내수 대형(매출·인원 규모)",
+      "reason": "장기 업력 · 내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "at_habau",
+      "name_ko": "HABAU GROUP",
+      "name_en": "HABAU Hoch- und Tiefbaugesellschaft m.b.H.",
+      "nat": "오스트리아",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 가족 소유(1913년 Perg 설립). 오스트리아 Top-4 건설사(6,672명, 오스트리아·독일·루마니아·헝가리·체코)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG",
+        "BIG"
+      ],
+      "reason_detail": "장기 업력(설립 1913년) · 내수 대형(매출·인원 규모)",
+      "reason": "장기 업력 · 내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ie_jj_rhatigan",
+      "name_ko": "JJ Rhatigan & Company",
+      "name_en": "JJ Rhatigan & Company",
+      "nat": "아일랜드",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 아일랜드 골웨이",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ie_john_paul",
+      "name_ko": "John Paul Construction",
+      "name_en": "John Paul Construction",
+      "nat": "아일랜드",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 아일랜드 더블린",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "si_kolektor_cpg",
+      "name_ko": "Kolektor CPG",
+      "name_en": "Kolektor CPG d.o.o.",
+      "nat": "슬로베니아",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — Kolektor 그룹(Stojan Petrič 가문) 계열. 슬로베니아 최대 건설사(제2철도 Divača–Koper €628m 등)",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "at_leyrer_graf",
+      "name_ko": "Leyrer + Graf",
+      "name_en": "Leyrer + Graf Baugesellschaft m.b.H.",
+      "nat": "오스트리아",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — Graf 가문 소유(1926년 설립, Lower Austria Gmünd 본사). 오스트리아 하위권 대형 건설사(18개 거점, 2,800명)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG",
+        "BIG"
+      ],
+      "reason_detail": "장기 업력(설립 1926년) · 내수 대형(매출·인원 규모)",
+      "reason": "장기 업력 · 내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "hu_market_epito",
+      "name_ko": "Market Építő",
+      "name_en": "Market Építő Zrt.",
+      "nat": "헝가리",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — Garhartt Invest Zrt.(István Garancsi 51%) 및 Sándor Scheer(49%) 소유. 헝가리 최대 건설사(부다페스트)",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ch_marti",
+      "name_ko": "Marti Holding",
+      "name_en": "Marti Holding AG",
+      "nat": "스위스",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — Marti 가문 소유(1922년 베른 설립, Moosseedorf 본사). 스위스 2위 건설그룹(약 80개 자회사, 6,000명+)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG",
+        "BIG"
+      ],
+      "reason_detail": "장기 업력(설립 1922년) · 내수 대형(매출·인원 규모)",
+      "reason": "장기 업력 · 내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "hu_meszaros_meszaros",
+      "name_ko": "Mészáros és Mészáros",
+      "name_en": "Mészáros és Mészáros Zrt.",
+      "nat": "헝가리",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — OPUS GLOBAL Nyrt.(부다페스트 상장) 51% 지배 자회사. 헝가리 Felcsút 본사",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ie_pj_hegarty",
+      "name_ko": "PJ Hegarty & Sons",
+      "name_en": "PJ Hegarty & Sons",
+      "nat": "아일랜드",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 아일랜드 코크",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "mt_polidano",
+      "name_ko": "Polidano Group",
+      "name_en": "Polidano Group",
+      "nat": "몰타",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 몰타 Luqa 본사(1970년 설립). 토목·건축·부동산",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1970년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ie_sisk",
+      "name_ko": "Sisk (John Sisk & Son)",
+      "name_en": "Sicon Limited (Sisk Group — John Sisk & Son)",
+      "nat": "아일랜드",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — Sicon Limited가 아일랜드·영국·유럽 John Sisk & Son 사업 지주. 2025-10 Farrans 인수",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ro_umb_spedition",
+      "name_ko": "Spedition UMB (UMB Group)",
+      "name_en": "Spedition UMB SRL",
+      "nat": "루마니아",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — Dorinel Umbrărescu 소유(UMB Group: Spedition UMB + Tehnostrade + SA&PE Construct). 루마니아 최대 고속도로 건설사",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "nl_volkerwessels",
+      "name_ko": "VolkerWessels",
+      "name_en": "Koninklijke VolkerWessels B.V.",
+      "nat": "네덜란드",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 네덜란드 최대급 건설그룹. 2025-10 HAL Trust가 VolkerWessels Nederland B.V.(건설·부동산개발+인프라) 인수 계약(기업가치 EUR 1.6bn, 2026년 클로징 예정)",
+      "profile_ids": [],
+      "reason_codes": [
+        "MA",
+        "BIG"
+      ],
+      "reason_detail": "구 사명·M&A 이력 · 내수 대형(매출·인원 규모)",
+      "reason": "구 사명·M&A 이력 · 내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "sk_vahostav",
+      "name_ko": "VÁHOSTAV",
+      "name_en": "VÁHOSTAV, a.s.",
+      "nat": "슬로바키아",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [
+        "VÁHOSTAV – SK, a.s.",
+        "VÁHOSTAV - SK, a.s."
+      ],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 슬로바키아(브라티슬라바). 도로·고속도로·터널·지하연속벽. 구 사명 VÁHOSTAV – SK, a.s.(2024-07-01까지)",
+      "profile_ids": [],
+      "reason_codes": [
+        "MA"
+      ],
+      "reason_detail": "구 사명·M&A 이력",
+      "reason": "구 사명·M&A 이력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ie_walls",
+      "name_ko": "Walls Construction",
+      "name_en": "Walls Construction Ltd",
+      "nat": "아일랜드",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 아일랜드 더블린",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ie_winthrop",
+      "name_ko": "Winthrop Technologies",
+      "name_en": "Winthrop Technologies Limited",
+      "nat": "아일랜드",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 — 아일랜드 더블린. 유럽 데이터센터 전력·MEP 설계·시공 전문",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_shandong_hi_speed",
+      "name_ko": "Shandong Hi-Speed Group Co. Ltd.",
+      "name_en": "Shandong Hi-Speed Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 52,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 52위 — Jinan, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 52위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_norinco_international_cooperation",
+      "name_ko": "Norinco International Cooperation Ltd.",
+      "name_en": "Norinco International Cooperation Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 57,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 57위 — Beijing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 57위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_china_electric_power",
+      "name_ko": "China Electric Power Equipment And Technical Co. Ltd.",
+      "name_en": "China Electric Power Equipment And Technical Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 59,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 59위 — Beijing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 59위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_offshore_oil_engineering",
+      "name_ko": "Offshore Oil Engineering Co. Ltd.",
+      "name_en": "Offshore Oil Engineering Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 62,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 62위 — Tianjin, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 62위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_china_general_technology",
+      "name_ko": "China General Technology (Group) Holding Co. Ltd.",
+      "name_en": "China General Technology (Group) Holding Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 64,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 64위 — Beijing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 64위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_sinosteel_equipment_engineering",
+      "name_ko": "Sinosteel Equipment & Engineering Co. Ltd.",
+      "name_en": "Sinosteel Equipment & Engineering Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 69,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 69위 — Beijing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 69위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_zhejiang_construction_investment",
+      "name_ko": "Zhejiang Construction Investment Group Co. Ltd.",
+      "name_en": "Zhejiang Construction Investment Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 78,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 78위 — Hangzhou, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 78위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_qingjian",
+      "name_ko": "Qingjian Group Co. Ltd.",
+      "name_en": "Qingjian Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 90,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 90위 — Qingdao, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 90위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_shanghai_urban_construction",
+      "name_ko": "Shanghai Urban Construction (Group) Co. Ltd",
+      "name_en": "Shanghai Urban Construction (Group) Co. Ltd",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 91,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 91위 — Shanghai, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 91위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_citic_construction",
+      "name_ko": "CITIC Construction Co. Ltd.",
+      "name_en": "CITIC Construction Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 92,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 92위 — Beijing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 92위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_beijing_urban_construction",
+      "name_ko": "Beijing Urban Construction Group Co. Ltd.",
+      "name_en": "Beijing Urban Construction Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 94,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 94위 — Beijing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 94위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_dongfang_electric",
+      "name_ko": "Dongfang Electric Corp.",
+      "name_en": "Dongfang Electric Corp.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 96,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 96위 — Chengdu, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 96위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_china_henan_int",
+      "name_ko": "China Henan International Cooperation Group Co. Ltd.",
+      "name_en": "China Henan International Cooperation Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 99,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 99위 — Zhengzhou, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 99위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_shanghai_construction",
+      "name_ko": "Shanghai Construction Group Co. Ltd.",
+      "name_en": "Shanghai Construction Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 102,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 102위 — Shanghai, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 102위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_china_nonferrous_metal",
+      "name_ko": "China Nonferrous Metal Industrial Foreign Engineering and Construction",
+      "name_en": "China Nonferrous Metal Industrial Foreign Engineering and Construction",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 104,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 104위 — Beijing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 104위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_china_15th_metallurgical",
+      "name_ko": "China 15th Metallurgical Construction Group Co.",
+      "name_en": "China 15th Metallurgical Construction Group Co.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 105,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 105위 — Wuhan, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 105위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_china_geo_engineering",
+      "name_ko": "China Geo-Engineering Corp.",
+      "name_en": "China Geo-Engineering Corp.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 107,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 107위 — Beijing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 107위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_sinopec_zhongyuan_petroleum",
+      "name_ko": "Sinopec Zhongyuan Petroleum Engineering Ltd.",
+      "name_en": "Sinopec Zhongyuan Petroleum Engineering Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 108,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 108위 — Puyang City, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 108위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_weihai_international_economic",
+      "name_ko": "Weihai International Economic & Technical Cooperative",
+      "name_en": "Weihai International Economic & Technical Cooperative",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 116,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 116위 — Weihai, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 116위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_cgcoc",
+      "name_ko": "CGCOC Group Co. Ltd.",
+      "name_en": "CGCOC Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 119,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 119위 — Beijing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 119위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_zhongding_international_engineering",
+      "name_ko": "Zhongding International Engineering Co. Ltd",
+      "name_en": "Zhongding International Engineering Co. Ltd",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 120,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 120위 — Nanchang, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 120위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_china_nuclear_eng",
+      "name_ko": "China Nuclear Engineering & Construction Corp. Ltd.",
+      "name_en": "China Nuclear Engineering & Construction Corp. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 121,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 121위 — Shanghai, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 121위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_shanxi_construction_investment",
+      "name_ko": "Shanxi Construction Investment Group Co. Ltd.",
+      "name_en": "Shanxi Construction Investment Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 122,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 122위 — Taiyuan, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 122위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_shaanxi_construction_engineering",
+      "name_ko": "Shaanxi Construction Engineering Holding Group Co.",
+      "name_en": "Shaanxi Construction Engineering Holding Group Co.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 125,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 125위 — Xi'an, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 125위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_beijing_construction_engineering",
+      "name_ko": "Beijing Construction Engineering Group Co. Ltd.",
+      "name_en": "Beijing Construction Engineering Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 126,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 126위 — Beijing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 126위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_yanjian",
+      "name_ko": "Yanjian Group Co. Ltd.",
+      "name_en": "Yanjian Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 129,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 129위 — Yantai, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 129위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_china_jiangsu_int",
+      "name_ko": "China Jiangsu International Economic and Technical Coop. Group Ltd.",
+      "name_en": "China Jiangsu International Economic and Technical Coop. Group Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 130,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 130위 — Nanjing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 130위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_xpcc_construction_engineering",
+      "name_ko": "XPCC Construction & Engineering (Group) Co. Ltd.",
+      "name_en": "XPCC Construction & Engineering (Group) Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 132,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 132위 — Urumqi, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 132위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_shandong_zijian_construction",
+      "name_ko": "Shandong Zijian Construction Group Co. Ltd.",
+      "name_en": "Shandong Zijian Construction Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 140,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 140위 — Zibo, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 140위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_hunan_construction_investment",
+      "name_ko": "Hunan Construction Investment Group Co. Ltd.",
+      "name_en": "Hunan Construction Investment Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 141,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 141위 — Changsha, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 141위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_china_aluminum_international",
+      "name_ko": "China Aluminum International Engineering Corp. Ltd.",
+      "name_en": "China Aluminum International Engineering Corp. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 144,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 144위 — Beijing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 144위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_china_wu_yi",
+      "name_ko": "China Wu Yi Co. Ltd.",
+      "name_en": "China Wu Yi Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 155,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 155위 — Fuzhou, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 155위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_china_national_aero",
+      "name_ko": "China National Aero-Technology International Engineering Corp.",
+      "name_en": "China National Aero-Technology International Engineering Corp.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 156,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 156위 — Beijing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 156위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_jereh_oil_gas",
+      "name_ko": "Jereh Oil & Gas Engineering Corp.",
+      "name_en": "Jereh Oil & Gas Engineering Corp.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 157,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 157위 — Beijing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 157위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_yunnan_const_invest",
+      "name_ko": "Yunnan Const. and Investment Holding Group Co. Ltd.",
+      "name_en": "Yunnan Const. and Investment Holding Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 159,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 159위 — Kunming, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 159위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_jiangsu_provincial_construction",
+      "name_ko": "Jiangsu Provincial Construction Group Co. Ltd.",
+      "name_en": "Jiangsu Provincial Construction Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 171,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 171위 — Nanjing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 171위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_sichuan_road_bridge",
+      "name_ko": "Sichuan Road and Bridge (Group) Co. Ltd.",
+      "name_en": "Sichuan Road and Bridge (Group) Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 172,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 172위 — Chengdu, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 172위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_shenyang_yuanda_aluminum",
+      "name_ko": "Shenyang Yuanda Aluminum Indus. Engineering Co. Ltd.",
+      "name_en": "Shenyang Yuanda Aluminum Indus. Engineering Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 173,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 173위 — Shenyang, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 173위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_zhongtian_construction",
+      "name_ko": "Zhongtian Construction Group Co. Ltd.",
+      "name_en": "Zhongtian Construction Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 194,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 194위 — Hangzhou, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 194위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_chongqing_international_construction",
+      "name_ko": "Chongqing International Construction Corp.",
+      "name_en": "Chongqing International Construction Corp.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 196,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 196위 — Chongqing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 196위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_zhongyifeng_construction",
+      "name_ko": "Zhongyifeng Construction Group Co. Ltd.",
+      "name_en": "Zhongyifeng Construction Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 197,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 197위 — Suzhou, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 197위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_zhejiang_communications_constr",
+      "name_ko": "Zhejiang Communications Construction Group Co. Ltd.",
+      "name_en": "Zhejiang Communications Construction Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 198,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 198위 — Zhejiang, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 198위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_china_gansu_int",
+      "name_ko": "China Gansu International Economic and Technical Coop. Co. Ltd.",
+      "name_en": "China Gansu International Economic and Technical Coop. Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 199,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 199위 — Lanzhou, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 199위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_jiangsu_tongzhou_no",
+      "name_ko": "JiangSu TongZhou No.4 Construction Group Co. Ltd.",
+      "name_en": "JiangSu TongZhou No.4 Construction Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 201,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 201위 — Nantong, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 201위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_nantong_construction",
+      "name_ko": "Nantong Construction Group Co. Ltd.",
+      "name_en": "Nantong Construction Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 202,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 202위 — Nantong, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 202위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_longxin_construction",
+      "name_ko": "Longxin Construction Group Co. Ltd.",
+      "name_en": "Longxin Construction Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 207,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 207위 — Nantong, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 207위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_china_nerin_engineering",
+      "name_ko": "China Nerin Engineering Co. Ltd.",
+      "name_en": "China Nerin Engineering Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 213,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 213위 — Nanchang, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 213위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_jiangxi_construction_engineering",
+      "name_ko": "Jiangxi Construction Engineering (Group) Corp.",
+      "name_en": "Jiangxi Construction Engineering (Group) Corp.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 214,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 214위 — Nanchang, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 214위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_hebei_construction",
+      "name_ko": "Hebei Construction Group Co. Ltd.",
+      "name_en": "Hebei Construction Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 217,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 217위 — Shijiazhuang, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 217위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_long_jian_road",
+      "name_ko": "Long Jian Road & Bridge Co. Ltd.",
+      "name_en": "Long Jian Road & Bridge Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 219,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 219위 — Harbin, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 219위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_xian_electric_engineering",
+      "name_ko": "Xian Electric Engineering Co. Ltd.",
+      "name_en": "Xian Electric Engineering Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 221,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 221위 — Xi’an, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 221위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_tianyuan_construction",
+      "name_ko": "Tianyuan Construction Group Co. Ltd.",
+      "name_en": "Tianyuan Construction Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 223,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 223위 — Linyi, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 223위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_shandong_electric_power",
+      "name_ko": "Shandong Electric Power Engineering Consulting",
+      "name_en": "Shandong Electric Power Engineering Consulting",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 225,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 225위 — Jian, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 225위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_jiangsu_zhongnan_construction",
+      "name_ko": "Jiangsu Zhongnan Construction Industry Group",
+      "name_en": "Jiangsu Zhongnan Construction Industry Group",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 227,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 227위 — Nantong, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 227위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_china_bengbu_int",
+      "name_ko": "China Bengbu International Technical & Economic Coop. Ltd.",
+      "name_en": "China Bengbu International Technical & Economic Coop. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 228,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 228위 — Hefei City, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 228위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_jianglian_heavy_industry",
+      "name_ko": "Jianglian Heavy Industry Group Co. Ltd.",
+      "name_en": "Jianglian Heavy Industry Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 232,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 232위 — Nanchang, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 232위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_zhengtai",
+      "name_ko": "Zhengtai Group Co. Ltd.",
+      "name_en": "Zhengtai Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 233,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 233위 — Taizhou, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 233위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_zhejiang_dongyang_third",
+      "name_ko": "Zhejiang Dongyang Third Construction Engineering Co. Ltd.",
+      "name_en": "Zhejiang Dongyang Third Construction Engineering Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 234,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 234위 — Dongyang, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 234위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cn_anhui_construction_engineering",
+      "name_ko": "Anhui Construction Engineering Group Co. Ltd.",
+      "name_en": "Anhui Construction Engineering Group Co. Ltd.",
+      "nat": "중국",
+      "nat_group": "중국",
+      "enr_intl_rank": 249,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 249위 — Hefei City, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 249위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cl_salfacorp",
+      "name_ko": "SalfaCorp SA",
+      "name_en": "SalfaCorp SA",
+      "nat": "칠레",
+      "nat_group": "중남미",
+      "enr_intl_rank": 229,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 229위 — Santiago, Chile · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 229위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "gt_aceros",
+      "name_ko": "Aceros Arquitectónicos",
+      "name_en": "Aceros Arquitectónicos S.A.",
+      "nat": "과테말라",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(아마티틀란, 65년 이상 — 철골 구조 제작·조립)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1961년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "sr_baitali",
+      "name_ko": "Baitali",
+      "name_en": "Baitali Group of Companies N.V. (Aannemingsmaatschappij Baitali N.V.)",
+      "nat": "수리남",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(파라마리보, 1953년 설립, VBB Holding)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1953년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ar_roggio",
+      "name_ko": "Benito Roggio e Hijos",
+      "name_en": "Benito Roggio e Hijos S.A.",
+      "nat": "아르헨티나",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(코르도바, 1955년 설립; Grupo Roggio)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1955년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "py_roggio",
+      "name_ko": "Benito Roggio e Hijos Paraguay",
+      "name_en": "Benito Roggio e Hijos S.A. (Paraguay)",
+      "nat": "파라과이",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(아순시온, 1974년 첫 공사 — 아르헨티나 Grupo Roggio 계열)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1974년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "uy_berkes",
+      "name_ko": "Berkes",
+      "name_en": "Berkes (Grupo Berkes)",
+      "nat": "우루과이",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(몬테비데오 — 에너지·건설·산업·전기 4개 부문, R&K 도로)",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "bb_cow",
+      "name_ko": "C.O. Williams Construction",
+      "name_en": "C.O. Williams Construction Ltd.",
+      "nat": "바베이도스",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(세인트마이클, 50년 이상 — 세인트루시아·앤티가 사무소)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1976년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "bo_copesa",
+      "name_ko": "COPESA",
+      "name_en": "Constructora Petricevic S.A. (COPESA)",
+      "nat": "볼리비아",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(라파스, 1930년 설립 — 약 90년 업력)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1930년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ar_chediack",
+      "name_ko": "Chediack",
+      "name_en": "José J. Chediack S.A.I.C.A.",
+      "nat": "아르헨티나",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(1948년 설립, 부에노스아이레스·마르티네스)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1948년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "bz_cisco",
+      "name_ko": "Cisco Construction",
+      "name_en": "Cisco Construction Ltd.",
+      "nat": "벨리즈",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(벨리즈시티, 1978년 설립 — Chapter 206 법인)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1978년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "sv_disa",
+      "name_ko": "Constructora DISA",
+      "name_en": "Constructora DISA, S.A. de C.V.",
+      "nat": "엘살바도르",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(안티구오 쿠스카틀란, 1984년 설립)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1984년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "uy_cujo",
+      "name_ko": "Cujó",
+      "name_en": "Cujó S.A. (Constructora Cujó)",
+      "nat": "우루과이",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(1939년 설립, 몬테비데오)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1939년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "hn_eterna",
+      "name_ko": "Eterna",
+      "name_en": "Eterna S.A. (Grupo Eterna)",
+      "nat": "온두라스",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(산페드로술라, 1976년 설립)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1976년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "do_estrella",
+      "name_ko": "Grupo Estrella",
+      "name_en": "Grupo Estrella (Ingeniería Estrella)",
+      "nat": "도미니카공화국",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(산티아고, 1983년 설립 — 건설·시멘트·철강 복합그룹)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG",
+        "BIG"
+      ],
+      "reason_detail": "장기 업력(설립 1983년) · 내수 대형(매출·인원 규모)",
+      "reason": "장기 업력 · 내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "gt_precon",
+      "name_ko": "Grupo Precon",
+      "name_en": "Grupo Precon (PreCon S.A.)",
+      "nat": "과테말라",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(과테말라시티, 1970년~ — 프리캐스트 콘크리트·구조시스템)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1970년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "cr_hsolis",
+      "name_ko": "H. Solís",
+      "name_en": "Corporación H. Solís S.A.",
+      "nat": "코스타리카",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(산호세, 1962년 설립)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1962년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "mx_icaten",
+      "name_ko": "ICATEN (구 ICA 건설사업부)",
+      "name_en": "ICATEN, S.A. de C.V. (Grupo ICA)",
+      "nat": "멕시코",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(2018년 회생계획으로 EMICA 채권자 소유로 이전)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1947년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "sv_omni",
+      "name_ko": "Inversiones OMNI",
+      "name_en": "Inversiones OMNI, S.A. de C.V.",
+      "nat": "엘살바도르",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(산살바도르, 1978년 설립)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1978년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "pe_jjc",
+      "name_ko": "JJC Contratistas Generales",
+      "name_en": "JJC Contratistas Generales S.A. (JJC Grupo)",
+      "nat": "페루",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [
+        "J.J. Camet Contratistas Generales"
+      ],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(리마, 70여 년 — J.J. Camet 가문)",
+      "profile_ids": [],
+      "reason_codes": [
+        "MA",
+        "BIG"
+      ],
+      "reason_detail": "구 사명·M&A 이력 · 내수 대형(매출·인원 규모)",
+      "reason": "구 사명·M&A 이력 · 내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tt_juniorsammy",
+      "name_ko": "Junior Sammy Group",
+      "name_en": "Junior Sammy Contractors Ltd. (Junior Sammy Group)",
+      "nat": "트리니다드토바고",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [
+        "Jusamco Pavers Ltd. (계열)"
+      ],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(클랙스턴베이 — Junior Sammy Contractors·Jusamco Pavers·Sammy's Multilift 3개사)",
+      "profile_ids": [],
+      "reason_codes": [
+        "MA",
+        "BIG"
+      ],
+      "reason_detail": "구 사명·M&A 이력 · 내수 대형(매출·인원 규모)",
+      "reason": "구 사명·M&A 이력 · 내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "sr_kuldipsingh",
+      "name_ko": "Kuldipsingh",
+      "name_en": "Kuldipsingh Group N.V.",
+      "nat": "수리남",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(파라마리보, 1979년 설립 — 건자재·인프라 그룹)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1979년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "bs_mosko",
+      "name_ko": "Mosko Group",
+      "name_en": "Mosko Group Limited",
+      "nat": "바하마",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(나소, 1925년 설립 — Mosko's United Construction 1958, Bahamas Marine 1980)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1925년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tt_nh",
+      "name_ko": "NH International (Caribbean)",
+      "name_en": "NH International (Caribbean) Ltd. (Emile Elias Group)",
+      "nat": "트리니다드토바고",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [
+        "Emile Elias & Co. Ltd."
+      ],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(포트오브스페인, 1965년 Emile Elias & Co. 설립 — 60년)",
+      "profile_ids": [],
+      "reason_codes": [
+        "MA"
+      ],
+      "reason_detail": "구 사명·M&A 이력",
+      "reason": "구 사명·M&A 이력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ar_sacde",
+      "name_ko": "SACDE",
+      "name_en": "Sociedad Argentina de Construcción y Desarrollo Estratégico S.A.",
+      "nat": "아르헨티나",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(2007년 설립, 부에노스아이레스)",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "uy_saceem",
+      "name_ko": "Saceem",
+      "name_en": "Saceem S.A.",
+      "nat": "우루과이",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(몬테비데오, 65년 이상)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1961년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "hn_santos",
+      "name_ko": "Santos & Compañía",
+      "name_en": "Santos & Compañía S.A. de C.V. (Santos Industria)",
+      "nat": "온두라스",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(테구시갈파, 1965년 Flefil y Santos → 1990년 Santos & Cía)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1965년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "uy_stiler",
+      "name_ko": "Stiler",
+      "name_en": "Stiler S.A.",
+      "nat": "우루과이",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(1953년 설립, 몬테비데오)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1953년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "bz_teichroeb",
+      "name_ko": "Teichroeb & Sons",
+      "name_en": "Teichroeb & Sons Ltd.",
+      "nat": "벨리즈",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(벨리즈, 1976년~ — 정직원 약 100명+시공인력 200명)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1976년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "uy_teyma",
+      "name_ko": "Teyma",
+      "name_en": "Teyma Uruguay S.A.",
+      "nat": "우루과이",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [
+        "Teyma Abengoa"
+      ],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(1980년 설립 — 2022년 지배권 Newfoundland Capital Management(브라질계 펀드)으로 이전)",
+      "profile_ids": [],
+      "reason_codes": [
+        "MA",
+        "LONG",
+        "BIG"
+      ],
+      "reason_detail": "구 사명·M&A 이력 · 장기 업력(설립 1980년) · 내수 대형(매출·인원 규모)",
+      "reason": "구 사명·M&A 이력 · 장기 업력 · 내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ec_verdu",
+      "name_ko": "Verdú",
+      "name_en": "Compañía Verdú S.A.",
+      "nat": "에콰도르",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(과야킬·키토, 50년 이상)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LONG"
+      ],
+      "reason_detail": "장기 업력(설립 1976년)",
+      "reason": "장기 업력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "bb_wil",
+      "name_ko": "Williams Industries",
+      "name_en": "Williams Industries Incorporated",
+      "nat": "바베이도스",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "상장",
+      "listing_detail": "Barbados Stock Exchange (BSE) 상장 — 복합기업(철강·전기·태양광·몰)",
+      "profile_ids": [],
+      "reason_codes": [
+        "LISTED"
+      ],
+      "reason_detail": "주식시장 상장",
+      "reason": "상장사 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "bs_woslee",
+      "name_ko": "Woslee Construction",
+      "name_en": "Woslee Construction Ltd.",
+      "nat": "바하마",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장(나소, 2001년 설립 — 바하마 자본)",
+      "profile_ids": [],
+      "reason_codes": [
+        "BIG"
+      ],
+      "reason_detail": "내수 대형(매출·인원 규모)",
+      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "il_electra",
+      "name_ko": "Electra Ltd.",
+      "name_en": "Electra Ltd.",
+      "nat": "이스라엘",
+      "nat_group": "중동(MENA)",
+      "enr_intl_rank": 97,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 97위 — Ramat Gan, Israel · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 97위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "ae_edecs",
+      "name_ko": "EDECS",
+      "name_en": "EDECS",
+      "nat": "아랍에미리트",
+      "nat_group": "중동(MENA)",
+      "enr_intl_rank": 169,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 169위 — Dubai, U.A.E. · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 169위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "kw_combined_contracting_k",
+      "name_ko": "Combined Group Contracting Co. (K.S.C)",
+      "name_en": "Combined Group Contracting Co. (K.S.C)",
+      "nat": "쿠웨이트",
+      "nat_group": "중동(MENA)",
+      "enr_intl_rank": 175,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 175위 — Kuwait City, Kuwait · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 175위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "eg_egyptian_maintenance_emc",
+      "name_ko": "Egyptian Maintenance Co. (EMC)",
+      "name_en": "Egyptian Maintenance Co. (EMC)",
+      "nat": "이집트",
+      "nat_group": "중동(MENA)",
+      "enr_intl_rank": 188,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 188위 — Cairo, Egypt · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 188위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "kw_heavy_eng_g",
+      "name_ko": "Heavy Engineering Industries & Shipbuilding (HEISCO)",
+      "name_en": "Heavy Engineering Industries & Shipbuilding (HEISCO)",
+      "nat": "쿠웨이트",
+      "nat_group": "중동(MENA)",
+      "enr_intl_rank": 211,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 211위 — Kuwait City, Kuwait · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 211위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "eg_concord_eng_g",
+      "name_ko": "CONCORD for Engineering & Contracting",
+      "name_en": "CONCORD for Engineering & Contracting",
+      "nat": "이집트",
+      "nat_group": "중동(MENA)",
+      "enr_intl_rank": 235,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 235위 — Cairo, Egypt · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 235위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_limak",
+      "name_ko": "LIMAK INSAAT SANAYI VE TICARET AS",
+      "name_en": "LIMAK INSAAT SANAYI VE TICARET AS",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 51,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 51위 — Ankara, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 51위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_esta_lojistik",
+      "name_ko": "Esta Insaat Sanayi Lojistik ve Dis Ticaret AS",
+      "name_en": "Esta Insaat Sanayi Lojistik ve Dis Ticaret AS",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 71,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 71위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 71위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_mapa",
+      "name_ko": "Mapa Insaat ve Ticaret AS",
+      "name_en": "Mapa Insaat ve Ticaret AS",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 74,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 74위 — Ankara, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 74위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_ant_yapi_industry",
+      "name_ko": "Ant Yapi Industry & Trade Inc.",
+      "name_en": "Ant Yapi Industry & Trade Inc.",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 95,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 95위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 95위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_nurol_construction_trading",
+      "name_ko": "Nurol Construction and Trading Co. Inc.",
+      "name_en": "Nurol Construction and Trading Co. Inc.",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 100,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 100위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 100위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_kolin_turizm",
+      "name_ko": "Kolin Insaat Turizm Sanayi ve Ticaret AS",
+      "name_en": "Kolin Insaat Turizm Sanayi ve Ticaret AS",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 101,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 101위 — Ankara, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 101위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_kuzu_grup",
+      "name_ko": "Kuzu Grup",
+      "name_en": "Kuzu Grup",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 106,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 106위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 106위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_tav_construction",
+      "name_ko": "TAV CONSTRUCTION",
+      "name_en": "TAV CONSTRUCTION",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 112,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 112위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 112위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_gap_yatirim",
+      "name_ko": "GAP INSAAT YATIRIM VE DIS TICARET AS",
+      "name_en": "GAP INSAAT YATIRIM VE DIS TICARET AS",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 115,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 115위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 115위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_bcm",
+      "name_ko": "BCM Holding",
+      "name_en": "BCM Holding",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 118,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 118위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 118위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_aslan_yapi",
+      "name_ko": "Aslan Yapi ve Ticaret AS",
+      "name_en": "Aslan Yapi ve Ticaret AS",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 123,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 123위 — Ankara, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 123위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_cengiz_construction_industry",
+      "name_ko": "Cengiz Construction Industry & Trade Co. Inc.",
+      "name_en": "Cengiz Construction Industry & Trade Co. Inc.",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 127,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 127위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 127위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_ilk_construction",
+      "name_ko": "ILK Construction",
+      "name_en": "ILK Construction",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 138,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 138위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 138위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_stfa_construction",
+      "name_ko": "STFA Construction Group",
+      "name_en": "STFA Construction Group",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 139,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 139위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 139위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_ic_ictas",
+      "name_ko": "Ic Ictas Insaat Sanayi Ve Ticaret AS",
+      "name_en": "Ic Ictas Insaat Sanayi Ve Ticaret AS",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 142,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 142위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 142위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_makyol_turizm",
+      "name_ko": "MAKYOL Insaat Sanayi Turizm ve Ticaret AS",
+      "name_en": "MAKYOL Insaat Sanayi Turizm ve Ticaret AS",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 143,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 143위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 143위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_yda_anonim",
+      "name_ko": "YDA insaat Sanayi ve Ticaret Anonim sirketi",
+      "name_en": "YDA insaat Sanayi ve Ticaret Anonim sirketi",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 146,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 146위 — Ankara, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 146위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_sembol_uluslararasi_yatirim",
+      "name_ko": "Sembol Uluslararasi Yatirim Tarim Peyzaj Insaat",
+      "name_en": "Sembol Uluslararasi Yatirim Tarim Peyzaj Insaat",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 150,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 150위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 150위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_summa_turizm_yatirimciligi",
+      "name_ko": "Summa Turizm Yatirimciligi AS",
+      "name_en": "Summa Turizm Yatirimciligi AS",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 154,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 154위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 154위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_orkun_uluslararasi_nakliyat",
+      "name_ko": "ORKUN ULUSLARARASI NAKLIYAT IHRACAT VE TICARET",
+      "name_en": "ORKUN ULUSLARARASI NAKLIYAT IHRACAT VE TICARET",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 162,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 162위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 162위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_ustay_yapi_taahhut",
+      "name_ko": "Ustay Yapi Taahhut Ve Ticaret AS",
+      "name_en": "Ustay Yapi Taahhut Ve Ticaret AS",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 163,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 163위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 163위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_mbd",
+      "name_ko": "MBD Insaat Sanayi Ve Ticaret AS",
+      "name_en": "MBD Insaat Sanayi Ve Ticaret AS",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 178,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 178위 — Ankara, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 178위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_global_mep",
+      "name_ko": "Global MEP",
+      "name_en": "Global MEP",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 179,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 179위 — Eskisehir, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 179위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_kalyon",
+      "name_ko": "Kalyon Insaat Sanayi ve Ticaret AS",
+      "name_en": "Kalyon Insaat Sanayi ve Ticaret AS",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 180,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 180위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 180위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_alarko_contracting",
+      "name_ko": "Alarko Contracting Group",
+      "name_en": "Alarko Contracting Group",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 182,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 182위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 182위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_dekinsan_grup",
+      "name_ko": "Dekinsan Grup Insaat AS",
+      "name_en": "Dekinsan Grup Insaat AS",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 184,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 184위 — Ankara, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 184위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_polat_yol_yapi",
+      "name_ko": "POLAT YOL YAPI SAN. VE TIC. AS",
+      "name_en": "POLAT YOL YAPI SAN. VE TIC. AS",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 185,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 185위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 185위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_yuksel",
+      "name_ko": "Yuksel Insaat AS",
+      "name_en": "Yuksel Insaat AS",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 186,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 186위 — Ankara, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 186위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_mesa",
+      "name_ko": "Mesa Holding Inc. Co.",
+      "name_en": "Mesa Holding Inc. Co.",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 187,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 187위 — Ankara, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 187위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_iris_turizm",
+      "name_ko": "Iris Insaat Turizm Sanayi Ve Ticaret AS",
+      "name_en": "Iris Insaat Turizm Sanayi Ve Ticaret AS",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 189,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 189위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 189위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_pekerler_enerji_tasimacilik",
+      "name_ko": "Pekerler Insaat Enerji Tasimacilik Turizm San. ve Tic.",
+      "name_en": "Pekerler Insaat Enerji Tasimacilik Turizm San. ve Tic.",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 191,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 191위 — Ankara, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 191위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_zafer_taahhut",
+      "name_ko": "ZAFER TAAHHUT INSAAT VE TICARET AS",
+      "name_en": "ZAFER TAAHHUT INSAAT VE TICARET AS",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 206,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 206위 — Ankara, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 206위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_universal_acarsan_construction",
+      "name_ko": "Universal Acarsan Construction Ltd. Co.",
+      "name_en": "Universal Acarsan Construction Ltd. Co.",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 208,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 208위 — Gaziantep, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 208위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_smk",
+      "name_ko": "SMK Group",
+      "name_en": "SMK Group",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 209,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 209위 — Ankara, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 209위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_gonuc",
+      "name_ko": "Gonuc insaat A.s.",
+      "name_en": "Gonuc insaat A.s.",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 212,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 212위 — Diyarbakir, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 212위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_duygu_taahhut",
+      "name_ko": "DUYGU TAAHHUT VE iNsAAT A.s.",
+      "name_en": "DUYGU TAAHHUT VE iNsAAT A.s.",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 216,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 216위 — Ankara, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 216위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_dorce_prefabricated_construction",
+      "name_ko": "DORCE Prefabricated & Construction",
+      "name_en": "DORCE Prefabricated & Construction",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 230,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 230위 — Ankara, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 230위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_mpk_enerji",
+      "name_ko": "MPK Enerji",
+      "name_en": "MPK Enerji",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 231,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 231위 — Ankara, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 231위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_tepe",
+      "name_ko": "Tepe Insaat Sanayi AS",
+      "name_en": "Tepe Insaat Sanayi AS",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 236,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 236위 — Ankara, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 236위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "tr_tml",
+      "name_ko": "TML insaat A.s.",
+      "name_en": "TML insaat A.s.",
+      "nat": "튀르키예",
+      "nat_group": "튀르키예",
+      "enr_intl_rank": 247,
+      "enr_year": 2026,
+      "former_names": [],
+      "listing_status": "미확인",
+      "listing_detail": "ENR 2026 Top 250 International Contractors 247위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
+      "profile_ids": [],
+      "reason_codes": [
+        "ENR"
+      ],
+      "reason_detail": "ENR 2026 해외 247위",
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    }
+  ]
+}
