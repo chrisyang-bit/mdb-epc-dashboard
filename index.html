@@ -1364,15 +1364,22 @@ tr.row.ns-row{background:#fbfbff}
 .cap-summary{font-size:12px;color:#334155;margin:9px 0 0;line-height:1.6}
 .cap-summary b{color:#0f2140}
 .cap-table-wrap{overflow-x:auto;margin-top:6px;border:1px solid var(--line);border-radius:10px}
-#capTable{width:100%;border-collapse:collapse;font-size:11.4px;line-height:1.42;min-width:1200px}
-#capTable thead th{background:#0f2140;color:#fff;padding:6px 5px;text-align:left;font-size:10.6px;font-weight:700;vertical-align:bottom;white-space:nowrap}
+#capTable{width:100%;border-collapse:collapse;font-size:11.2px;line-height:1.42;min-width:1040px}
+#capTable thead th{background:#0f2140;color:#fff;padding:6px 5px;text-align:left;font-size:10.5px;font-weight:700;vertical-align:bottom;white-space:nowrap}
 #capTable tbody td{border-bottom:1px solid #edf1f7;padding:6px 5px;vertical-align:top}
 #capTable tr.cap-row:hover td{background:#f7faff}
 #capTable tr.cap-row.is-gs td{background:#f0fdf4}
 #capTable tr.cap-row.is-gs:hover td{background:#e6f9ec}
+#capTable tr.cap-grp-hdr td{padding:7px 10px;border-bottom:1px solid #d7e1ef;cursor:pointer;font-weight:800;font-size:11.8px;user-select:none}
+#capTable tr.cap-grp-hdr.gA td{background:#ecfdf5;color:#065f46}
+#capTable tr.cap-grp-hdr.gB td{background:#eff6ff;color:#1e40af}
+#capTable tr.cap-grp-hdr.gC td{background:#fff1f2;color:#9f1239}
+#capTable tr.cap-grp-hdr:hover td{filter:brightness(0.97)}
+#capTable .cap-grp-meta{font-weight:500;font-size:10.6px;margin-left:8px;opacity:.85}
+#capTable .cap-grp-arrow{display:inline-block;width:14px;font-size:11px}
 #capTable td.cap-num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700;color:#152746}
 #capTable th.cap-r{text-align:right}
-#capTable td.cap-diag{font-size:10.5px;color:#334155;line-height:1.5;min-width:300px;max-width:430px;overflow-wrap:anywhere}
+#capTable td.cap-diag{font-size:10.3px;color:#334155;line-height:1.48;min-width:230px;max-width:340px;overflow-wrap:anywhere}
 .cap-co-btn{border:0;background:transparent;padding:0;font-weight:800;color:#1d4ed8;text-align:left;text-decoration:underline;text-underline-offset:2px;font-size:12.2px;line-height:1.35}
 .cap-co-btn:hover{color:#0f2140}
 .cap-co-en{display:block;font-size:10px;color:var(--muted);font-weight:600;margin-top:1px;line-height:1.3}
@@ -2082,6 +2089,9 @@ window.__EMBEDDED_CAPABILITY_GZ__ = "H4sIAAAAAAACA+WdbW/bVpbHvwohtKmM2gwvLx89iwU
         <button type="button" class="cap-chip" data-cap-grade="A" aria-pressed="false">A등급 (4)</button>
         <button type="button" class="cap-chip" data-cap-grade="B" aria-pressed="false">B등급 (11)</button>
         <button type="button" class="cap-chip" data-cap-grade="C" aria-pressed="false">C등급 (10)</button>
+        <span class="cap-filter-label" style="margin-left:10px">보기</span>
+        <button type="button" class="cap-chip active" id="capGrpToggle" aria-pressed="true" title="A·B·C 등급별 접기/펼치기 묶음 보기 전환">등급별 접기</button>
+        <button type="button" class="btn-ghost btn-sm" id="capGrpAllBtn" style="height:26px;padding:0 9px;font-size:10.8px">모두 펼치기 ▼</button>
       </div>
       <div class="cap-filter-row" id="capNatChips" role="group" aria-label="Capability 국적 필터">
         <span class="cap-filter-label">국적</span>
@@ -6552,7 +6562,7 @@ function wireCompetitorEvents(){
 const CAP_GRADE_KEYS = ["전체","A","B","C"];
 const CAP_NAT_KEYS = ["전체","한국","중국","인도","일본","유럽·동남아"];
 const CAP_NAMED_NATS = ["한국","중국","인도","일본"];
-const CAP_ST = {grade:"전체", nat:"전체", open:null};
+const CAP_ST = {grade:"전체", nat:"전체", open:null, groupMode:true, grpOpen:{A:true, B:false, C:false}};
 let CAP_DATA = null, CAP_STATUS = "idle", CAP_ERR = "", CAP_LOAD_P = null;
 
 function capNatGroup(nat){ return CAP_NAMED_NATS.indexOf(nat)>=0 ? nat : "유럽·동남아"; }
@@ -6717,9 +6727,23 @@ function capRender(){
     tbl.innerHTML = '<tbody><tr><td style="padding:14px" class="hint">조건에 맞는 업체가 없습니다. 등급·국적 필터를 바꿔 보세요.</td></tr></tbody>';
     return;
   }
+  const gToggle = $("capGrpToggle");
+  if(gToggle){
+    gToggle.classList.toggle("active", !!CAP_ST.groupMode);
+    gToggle.setAttribute("aria-pressed", CAP_ST.groupMode ? "true" : "false");
+    gToggle.textContent = CAP_ST.groupMode ? "등급별 접기" : "전체 목록";
+  }
+  const gAllBtn = $("capGrpAllBtn");
+  if(gAllBtn){
+    const showAllBtn = CAP_ST.groupMode && CAP_ST.grade==="전체";
+    gAllBtn.hidden = !showAllBtn;
+    if(showAllBtn){
+      const allOpen = ["A","B","C"].every(k=>!!CAP_ST.grpOpen[k]);
+      gAllBtn.textContent = allOpen ? "모두 접기 ▲" : "모두 펼치기 ▼";
+    }
+  }
   const head = '<thead><tr><th>업체명</th><th>국적/상장</th><th>종합 등급</th><th class="cap-r">연매출($B)</th><th class="cap-r">영업이익률(%)</th><th class="cap-r">부채비율(%)</th><th class="cap-r">수주잔고/매출(배)</th><th>신용등급</th><th>MDB 수주강도/모멘텀</th><th>규칙 자동 진단 문장</th></tr></thead>';
-  let body = "<tbody>";
-  rows.forEach(c=>{
+  const rowHtml = (c)=>{
     const gcls = c.grade==="A"?"gA":(c.grade==="B"?"gB":(c.grade==="C"?"gC":"gN"));
     const isGs = (c.name_ko==="GS건설") || ((c.name_en||"").indexOf("GS E&C")>=0);
     const open = (CAP_ST.open===c.id);
@@ -6728,7 +6752,7 @@ function capRender(){
     const inten = capTagHtml(c.mdb_intensity_tag||"미확인", capIntensityKind(c.mdb_intensity_tag))
       + ((c.mdb_intensity_pct!=null && !isNaN(c.mdb_intensity_pct)) ? ' <b style="font-size:10.5px">'+esc(Number(c.mdb_intensity_pct).toFixed(1)+"%")+'</b>' : '');
     const mom = capTagHtml(c.win_momentum||"미확인", capMomentumKind(c.win_momentum));
-    body += '<tr class="cap-row'+(isGs?" is-gs":"")+'" data-cap-row="'+esc(c.id)+'">'+
+    let h = '<tr class="cap-row'+(isGs?" is-gs":"")+'" data-cap-row="'+esc(c.id)+'">'+
       '<td><button type="button" class="cap-co-btn" data-cap-co="'+esc(c.id)+'" title="아래 검증 낙찰 사례를 이 업체 프로필로 필터링">'+esc(c.name_ko)+'</button>'+
       '<span class="cap-co-en">'+esc(c.name_en||"")+'</span>'+
       '<button type="button" class="cap-det-btn" data-cap-det="'+esc(c.id)+'" aria-expanded="'+(open?"true":"false")+'">'+(open?"▴ 접기":"▾ 진단")+'</button></td>'+
@@ -6742,8 +6766,30 @@ function capRender(){
       '<td>'+inten+'<br>'+mom+'</td>'+
       '<td class="cap-diag">'+esc(c.diagnosis||"")+'</td>'+
     '</tr>';
-    if(open) body += capDetailRowHtml(c);
-  });
+    if(open) h += capDetailRowHtml(c);
+    return h;
+  };
+  let body = "<tbody>";
+  if(CAP_ST.groupMode && CAP_ST.grade==="전체"){
+    const G_DESC = {
+      A: "강자·안정 (70점 이상 & 재무 보통 이상)",
+      B: "경쟁·보통 (선별 수주·수익성 관리)",
+      C: "리스크·주의 (재무·수주잔고 점검 필요)"
+    };
+    ["A","B","C"].forEach(g=>{
+      const list = rows.filter(r=>r.grade===g);
+      if(!list.length) return;
+      const isOpen = !!CAP_ST.grpOpen[g];
+      body += '<tr class="cap-grp-hdr g'+g+'" data-cap-grp="'+g+'" aria-expanded="'+(isOpen?"true":"false")+'">'+
+        '<td colspan="10"><span class="cap-grp-arrow">'+(isOpen?"▼":"▶")+'</span>'+g+'등급 ('+list.length+'개사)'+
+        '<span class="cap-grp-meta">'+esc(G_DESC[g]||"")+' · 눌러서 '+(isOpen?"접기":"펼치기")+'</span></td></tr>';
+      if(isOpen) list.forEach(c=>{ body += rowHtml(c); });
+    });
+    const other = rows.filter(r=>!["A","B","C"].includes(r.grade));
+    other.forEach(c=>{ body += rowHtml(c); });
+  }else{
+    rows.forEach(c=>{ body += rowHtml(c); });
+  }
   body += "</tbody>";
   tbl.innerHTML = head + body;
 }
@@ -6780,6 +6826,14 @@ function exportCapabilityCsv(){
 function wireCapabilityEvents(){
   const view = $("competitorsView"); if(!view) return;
   view.addEventListener("click", (e)=>{
+    if(e.target.closest("#capGrpToggle")){ CAP_ST.groupMode = !CAP_ST.groupMode; CAP_ST.open = null; capRender(); return; }
+    if(e.target.closest("#capGrpAllBtn")){
+      const allOpen = ["A","B","C"].every(k=>!!CAP_ST.grpOpen[k]);
+      CAP_ST.grpOpen = {A:!allOpen, B:!allOpen, C:!allOpen};
+      capRender(); return;
+    }
+    const grph = e.target.closest("[data-cap-grp]");
+    if(grph){ const g = grph.getAttribute("data-cap-grp"); CAP_ST.grpOpen[g] = !CAP_ST.grpOpen[g]; capRender(); return; }
     const gb = e.target.closest("[data-cap-grade]");
     if(gb){ CAP_ST.grade = gb.getAttribute("data-cap-grade"); CAP_ST.open = null; capRender(); return; }
     const nb = e.target.closest("[data-cap-nat]");
