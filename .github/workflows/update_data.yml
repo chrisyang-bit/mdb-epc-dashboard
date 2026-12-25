@@ -1,0 +1,123 @@
+name: MDB EPC data auto-update
+
+# v5.0 (완전 무인 · 피클 없이 GitHub Actions 단독 실행 · AI 토큰 0)
+# 평일 07:00 · 12:00 · 17:00 · 22:00 KST — GitHub Actions cron은 UTC 기준 (KST = UTC+9)
+#   07:00 KST (월~금) = UTC 일~목 22:00  → "0 22 * * 0-4"
+#   12:00 KST (월~금) = UTC 월~금 03:00  → "0 3 * * 1-5"
+#   17:00 KST (월~금) = UTC 월~금 08:00  → "0 8 * * 1-5"
+#   22:00 KST (월~금) = UTC 월~금 13:00  → "0 13 * * 1-5"
+on:
+  schedule:
+    - cron: "0 22 * * 0-4"
+    - cron: "0 3 * * 1-5"
+    - cron: "0 8 * * 1-5"
+    - cron: "0 13 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mdb-epc-data-update
+  cancel-in-progress: false
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python (표준 라이브러리만 사용 — pip install 없음)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # 1) MDB 발주 데이터 수집 (실패·차단된 소스는 직전 data.json 레코드를 유지)
+      - name: 1) Fetch MDB tender data (fetch_mdb_tenders.py)
+        run: |
+          if [ -f fetch_mdb_tenders.py ]; then
+            python3 fetch_mdb_tenders.py --skip-url-check
+          elif [ -f work/mdb_standalone_v3/fetch_mdb_tenders.py ]; then
+            python3 work/mdb_standalone_v3/fetch_mdb_tenders.py --skip-url-check
+          else
+            echo "::notice::fetch_mdb_tenders.py 가 저장소에 없어 1단계를 건너뜁니다."
+          fi
+        env:
+          PYTHONUNBUFFERED: "1"
+
+      # 2) 원문 URL 연결 상태 일괄 점검 (data.json · url_check_summary.json 갱신)
+      - name: 2) Check source URLs (check_urls.py)
+        run: |
+          if [ -f check_urls.py ] && [ -f data.json ]; then
+            python3 check_urls.py || echo "::warning::check_urls.py 실패 — 기존 URL 연결 상태를 유지합니다."
+          elif [ -f work/mdb_standalone_v3/check_urls.py ] && [ -f work/mdb_standalone_v3/data.json ]; then
+            python3 work/mdb_standalone_v3/check_urls.py || echo "::warning::check_urls.py 실패 — 기존 URL 연결 상태를 유지합니다."
+          else
+            echo "::notice::check_urls.py 또는 data.json 이 없어 2단계를 건너뜁니다."
+          fi
+        env:
+          PYTHONUNBUFFERED: "1"
+
+      # 3) 핵심 경쟁사 Capability 재분석 (규칙 기반 · LLM 호출 0회) → capability.json 동기화
+      - name: 3) Analyze competitor capability (analyze_capability.py · AI 토큰 0)
+        run: |
+          set +e
+          if [ -f analyze_capability.py ]; then
+            python3 analyze_capability.py --md
+          elif [ -f work/mdb_competitor_capability/analyze_capability.py ]; then
+            python3 work/mdb_competitor_capability/analyze_capability.py --md
+          else
+            echo "::notice::analyze_capability.py 가 없어 3단계를 건너뜁니다 (기존 capability.json 유지)."
+            exit 0
+          fi
+          rc=$?
+          if [ "$rc" -ne 0 ]; then echo "::warning::analyze_capability.py 실패(rc=$rc) — 기존 capability.json 유지"; fi
+          if [ -f work/mdb_competitor_capability/capability_report_compact.json ] && [ -d work/mdb_standalone_v3 ]; then
+            cp work/mdb_competitor_capability/capability_report_compact.json work/mdb_standalone_v3/capability.json
+          fi
+        env:
+          PYTHONUNBUFFERED: "1"
+
+      # 4) 📄 수주 시사점 보고서 재생성 (숫자·문장 전부 규칙 생성 · §8 Capability 포함)
+      - name: 4) Rebuild competitor insight report (build_competitor_insight_report.py)
+        run: |
+          if [ -f build_competitor_insight_report.py ]; then
+            python3 build_competitor_insight_report.py || echo "::warning::보고서 재생성 실패 — 기존 보고서를 유지합니다."
+          elif [ -f work/mdb_standalone_v3/build_competitor_insight_report.py ]; then
+            python3 work/mdb_standalone_v3/build_competitor_insight_report.py || echo "::warning::보고서 재생성 실패 — 기존 보고서를 유지합니다."
+          else
+            echo "::notice::build_competitor_insight_report.py 가 없어 4단계를 건너뜁니다."
+          fi
+        env:
+          PYTHONUNBUFFERED: "1"
+
+      # 5) 단독 HTML 재빌드 → index.html (data.json · competitors.json · capability.json 내장)
+      - name: 5) Rebuild standalone HTML (build_standalone_html.py)
+        run: |
+          if [ -f build_standalone_html.py ]; then
+            python3 build_standalone_html.py --no-index --out index.html || echo "::warning::HTML 재빌드 실패 — 기존 index.html 유지"
+          elif [ -f work/mdb_standalone_v3/build_standalone_html.py ]; then
+            python3 work/mdb_standalone_v3/build_standalone_html.py --no-index --out index.html || echo "::warning::HTML 재빌드 실패 — 기존 index.html 유지"
+          else
+            echo "::notice::build_standalone_html.py 가 없어 5단계를 건너뜁니다 (index.html 은 열 때마다 data.json 을 자동 동기화)."
+          fi
+        env:
+          PYTHONUNBUFFERED: "1"
+
+      # 6) 실제로 바뀐 파일이 있을 때만 자동 commit & push
+      - name: 6) Commit and push only when something changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "변경 없음 — commit/push 생략 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M KST'))"
+            exit 0
+          fi
+          git status --short
+          git add -A
+          git commit -m "chore: auto-update MDB EPC dashboard ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M KST'))"
+          git push
