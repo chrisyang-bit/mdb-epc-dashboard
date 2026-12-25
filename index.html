@@ -6970,7 +6970,7 @@ function capRender(){
       '<td class="cap-num">'+capNumHtml(c.debt_to_equity_pct,1)+'</td>'+
       '<td class="cap-num">'+blr+'</td>'+
       '<td class="cap-credit" title="'+esc(c.credit_rating||"미확인")+'">'+(credit?esc(credit):capNullHtml())+'</td>'+
-      '<td class="cap-num" title="'+esc(c.enr_intl_rank!=null ? ("ENR Top 250 International Contractors "+c.enr_year+" · 해외 시공매출 기준 "+c.enr_intl_rank+"위") : "ENR 2025 공개 목록에서 미확인")+'">'+(c.enr_intl_rank!=null ? '<b>'+esc(String(c.enr_intl_rank))+'위</b><span class="cap-enr-tier">'+esc(c.enr_tier||"")+'</span>' : capNullHtml())+'</td>'+
+      '<td class="cap-num" title="'+esc(c.enr_intl_rank!=null ? ("ENR Top 250 International Contractors "+c.enr_year+" · 해외 시공매출 기준 "+c.enr_intl_rank+"위") : "ENR 2025 공개 목록에서 미확인")+'">'+(c.enr_intl_rank!=null ? '<b>'+esc(String(c.enr_intl_rank))+'위</b>' : capNullHtml())+'</td>'+
       '<td>'+inten+'<br>'+mom+'</td>'+
       '<td class="cap-diag">'+esc(c.diagnosis||"")+'</td>'+
     '</tr>';
