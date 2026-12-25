@@ -1393,6 +1393,10 @@ tr.row.ns-row{background:#fbfbff}
 .cap-grade.gC{background:#b91c1c}
 .cap-grade.gD{background:#475569;color:#fff}
 .cap-enr-tier{display:block;font-size:9px;line-height:1.15;color:#94a3b8;font-weight:400;letter-spacing:-0.1px;margin-top:1px;white-space:nowrap;}
+.cm-grp-hdr td{background:#f1f5f9;color:#1e293b;font-weight:700;font-size:12px;padding:8px 12px;cursor:pointer;border-top:1px solid #cbd5e1;border-bottom:1px solid #e2e8f0;user-select:none}
+.cm-grp-hdr:hover td{background:#e2e8f0}
+.cm-grp-hdr.open td{background:#eff6ff;color:#1d4ed8;border-bottom:1px solid #bfdbfe}
+.cm-grp-hdr .cm-grp-meta{font-weight:400;color:#64748b;font-size:11px;margin-left:8px}
 .cap-grade.gN{background:#64748b}
 .cap-score{display:block;font-size:11px;font-weight:800;color:#0f2140;margin-top:2px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .cap-tag{display:inline-block;border-radius:999px;padding:1px 6px;font-size:10.1px;font-weight:800;white-space:nowrap;margin:1px 2px 1px 0}
@@ -6363,12 +6367,31 @@ function cmpCompanyCellHTML(a){
 function cmpAwardSig(){
   return [CMP_ST.region,CMP_ST.mdb,CMP_ST.group,CMP_ST.sub,CMP_ST.nat,CMP_ST.year,CMP_ST.min,CMP_ST.kw,CMP_ST.axis,CMP_ST.selCo||"",CMP_ST.selCol||"",(CMP_ST.capCos||[]).join("|")].join("§");
 }
+let CMP_GRP_OPEN = {0: true};
+let CMP_GRP_SHOW = 10;
+const CMP_GRP_SIZE = 50;
+function cmpAwardRowHTML(a){
+  const fwTag = a.fw ? '<div class="cm-fw-tag" title="EU (TED) 공시상 다년 프레임워크·복수 사업 총액 — 단건 EPC 계약과 직접 비교·합산 주의">⚠ 다년·프레임워크 총액</div>' : '';
+  const amt = (a.u!=null)
+    ? '<td class="cm-amt" title="'+esc(a.a||"")+'">'+cmpFmtUsd(a.u)+fwTag+(cmpRawHint(a)?'<div class="cm-amt-sub">'+esc(cmpRawHint(a))+'</div>':'')+'</td>'
+    : '<td class="cm-amt"><span class="muted">미공시</span>'+fwTag+(cmpRawHint(a)?'<div class="cm-amt-sub">'+esc(cmpRawHint(a))+'</div>':'')+'</td>';
+  return '<tr class="cm-arow">'+
+    '<td class="cm-y">'+esc(a.y||"미상")+'</td>'+
+    '<td><div style="white-space:nowrap">'+esc(a.c)+'</div><span class="cm-reg">'+esc(a.r)+'</span></td>'+
+    '<td>'+srcBadge(a.m)+'</td>'+
+    '<td>'+cmpCompanyCellHTML(a)+'</td>'+
+    '<td class="cm-jv">'+(a.jv?esc(a.jv):'<span class="muted">—</span>')+'</td>'+
+    '<td class="cm-proj">'+esc(a.p)+'</td>'+
+    '<td><span class="badge sub" style="border-left:4px solid '+sectorColor(a.s)+'">'+esc(a.s)+'</span></td>'+
+    amt+
+    '<td class="cm-url">'+(a.url?'<a class="url-link-ok" href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">🔗 원문 보기 ↗</a>':'<span class="muted">—</span>')+'</td>'+
+  '</tr>';
+}
 function cmpRenderAwards(){
   const sig=cmpAwardSig();
-  if(sig!==CMP_LAST_SIG){ CMP_LAST_SIG=sig; CMP_ST.page=1; }
+  if(sig!==CMP_LAST_SIG){ CMP_LAST_SIG=sig; CMP_ST.page=1; CMP_GRP_OPEN={0:true}; CMP_GRP_SHOW=10; }
   const res=cmpResult().slice().sort(cmpAwardSort);
   const total=res.length;
-  const shown=res.slice(0, CMP_ST.page*CMP_PAGE_SIZE);
   $("cmpResultCount").textContent="("+total.toLocaleString()+"건)";
   const selBadge=$("cmpSelBadge"), clearBtn=$("cmpClearSel");
   if(CMP_ST.capCos && CMP_ST.capCos.length){
@@ -6389,31 +6412,37 @@ function cmpRenderAwards(){
     selBadge.textContent=""; clearBtn.hidden=true;
   }
   const head='<thead><tr><th>연도</th><th>권역 / 국가</th><th>재원</th><th>업체명 (국적/그룹)</th><th>JV 파트너</th><th>프로젝트명</th><th>세부분야</th><th title="USD 고정 참고환율 환산 추정치 — 원문 통화는 각 행 금액 아래·툴팁에 표시">금액(환산)</th><th>원문</th></tr></thead>';
-  const rows=shown.map(a=>{
-    const fwTag = a.fw ? '<div class="cm-fw-tag" title="EU (TED) 공시상 다년 프레임워크·복수 사업 총액 — 단건 EPC 계약과 직접 비교·합산 주의">⚠ 다년·프레임워크 총액</div>' : '';
-    const amt = (a.u!=null)
-      ? '<td class="cm-amt" title="'+esc(a.a||"")+'">'+cmpFmtUsd(a.u)+fwTag+(cmpRawHint(a)?'<div class="cm-amt-sub">'+esc(cmpRawHint(a))+'</div>':'')+'</td>'
-      : '<td class="cm-amt"><span class="muted">미공시</span>'+fwTag+(cmpRawHint(a)?'<div class="cm-amt-sub">'+esc(cmpRawHint(a))+'</div>':'')+'</td>';
-    return '<tr class="cm-arow">'+
-      '<td class="cm-y">'+esc(a.y||"미상")+'</td>'+
-      '<td><div style="white-space:nowrap">'+esc(a.c)+'</div><span class="cm-reg">'+esc(a.r)+'</span></td>'+
-      '<td>'+srcBadge(a.m)+'</td>'+
-      '<td>'+cmpCompanyCellHTML(a)+'</td>'+
-      '<td class="cm-jv">'+(a.jv?esc(a.jv):'<span class="muted">—</span>')+'</td>'+
-      '<td class="cm-proj">'+esc(a.p)+'</td>'+
-      '<td><span class="badge sub" style="border-left:4px solid '+sectorColor(a.s)+'">'+esc(a.s)+'</span></td>'+
-      amt+
-      '<td class="cm-url">'+(a.url?'<a class="url-link-ok" href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">🔗 원문 보기 ↗</a>':'<span class="muted">—</span>')+'</td>'+
-    '</tr>';
-  }).join("");
-  $("cmpAwardsTable").innerHTML = head+'<tbody>'+(rows || '<tr><td colspan="9"><div class="cmp-empty">조건에 맞는 검증 낙찰 사례가 없습니다.<br>필터를 바꾸거나 ‘선택 해제’를 눌러 보세요.</div></td></tr>')+'</tbody>';
+  let bodyHtml="";
+  if(total===0){
+    bodyHtml='<tr><td colspan="9"><div class="cmp-empty">조건에 맞는 검증 낙찰 사례가 없습니다.<br>필터를 바꾸거나 ‘선택 해제’를 눌러 보세요.</div></td></tr>';
+  }else{
+    const nGrps = Math.ceil(total / CMP_GRP_SIZE);
+    const showGrps = Math.min(nGrps, CMP_GRP_SHOW);
+    for(let g=0; g<showGrps; g++){
+      const s = g * CMP_GRP_SIZE;
+      const e = Math.min(total, s + CMP_GRP_SIZE);
+      const chunk = res.slice(s, e);
+      const isOpen = !!CMP_GRP_OPEN[g];
+      const yFirst = chunk[0].y || "미상";
+      const yLast = chunk[chunk.length-1].y || "미상";
+      const ySpan = (yFirst===yLast) ? yFirst : (yFirst+"–"+yLast);
+      let gSum = 0; let gCnt = 0;
+      for(let i=0; i<chunk.length; i++){ if(chunk[i].u!=null && !chunk[i].fw){ gSum += chunk[i].u; gCnt++; } }
+      const sumTxt = gCnt ? (" · 단건 합계 "+cmpFmtUsd(gSum)) : "";
+      bodyHtml += '<tr class="cm-grp-hdr'+(isOpen?' open':'')+'" data-cmp-grp="'+g+'" role="button" aria-expanded="'+(isOpen?'true':'false')+'">'+
+        '<td colspan="9">'+(isOpen?'▼':'▶')+' '+(s+1).toLocaleString()+' ~ '+e.toLocaleString()+'건 <span class="cm-grp-meta">('+chunk.length+'건 · '+esc(ySpan)+esc(sumTxt)+') · 눌러서 '+(isOpen?'접기':'펼치기')+'</span></td></tr>';
+      if(isOpen){ bodyHtml += chunk.map(cmpAwardRowHTML).join(""); }
+    }
+  }
+  $("cmpAwardsTable").innerHTML = head+'<tbody>'+bodyHtml+'</tbody>';
   const more=$("cmpMoreWrap");
-  const rem=total-shown.length;
-  const hasMore = rem>0, canCollapse = CMP_ST.page>1;
-  const mkCmpBar = (mId, cId) => (total===0 || (!hasMore && !canCollapse)) ? "" : (
+  const nGrps = Math.ceil(total / CMP_GRP_SIZE);
+  const remGrps = Math.max(0, nGrps - CMP_GRP_SHOW);
+  const anyOpen = Object.keys(CMP_GRP_OPEN).some(k=>CMP_GRP_OPEN[k]);
+  const mkCmpBar = (mId, cId) => (total===0 || nGrps<=1) ? "" : (
     '<div class="cmp-more" style="display:flex;justify-content:center;align-items:center;gap:10px;margin:8px 0;flex-wrap:wrap">' +
-    (hasMore ? '<button type="button" class="mx-expand-btn" id="'+mId+'">더보기 ('+Math.min(rem,100)+'건) ▼</button>' : '') +
-    (canCollapse ? '<button type="button" class="mx-expand-btn" id="'+cId+'">접기 ▲</button>' : '') +
+    (remGrps>0 ? '<button type="button" class="mx-expand-btn" id="'+mId+'">다음 묶음 더보기 (+'+Math.min(remGrps,10)+'개 묶음 · '+Math.min(remGrps*CMP_GRP_SIZE, total-CMP_GRP_SHOW*CMP_GRP_SIZE).toLocaleString()+'건) ▼</button>' : '') +
+    (anyOpen ? '<button type="button" class="mx-expand-btn" id="'+cId+'">전체 묶음 접기 ▲</button>' : '<button type="button" class="mx-expand-btn" id="'+cId+'">첫 묶음 펼치기 ▼</button>') +
     '</div>'
   );
   if($("cmpMoreWrapTop")) $("cmpMoreWrapTop").innerHTML = mkCmpBar("cmpMoreBtnTop","cmpCollapseBtnTop");
@@ -6558,8 +6587,10 @@ function wireCompetitorEvents(){
     if(e.target.closest("#chipGs")){ if(!CMP_DATA) return; const gs=cmpGsId(); CMP_ST.capCos=null; CMP_ST.capName=""; if(CMP_ST.selCo===gs && !CMP_ST.selCol){ CMP_ST.selCo=null; CMP_ST.selCol=null; } else { CMP_ST.selCo=gs; CMP_ST.selCol=null; } CMP_ST.page=1; renderCompetitors(); return; }
     if(e.target.closest("#cmpReset")){ cmpResetFilters(); return; }
     if(e.target.closest("#cmpClearSel")){ CMP_ST.selCo=null; CMP_ST.selCol=null; CMP_ST.capCos=null; CMP_ST.capName=""; CMP_ST.page=1; if(CMP_DATA) renderCompetitors(); return; }
-    if(e.target.closest("#cmpMoreBtn") || e.target.closest("#cmpMoreBtnTop")){ CMP_ST.page+=2; if(CMP_DATA) cmpRenderAwards(); return; }
-    if(e.target.closest("#cmpCollapseBtn") || e.target.closest("#cmpCollapseBtnTop")){ CMP_ST.page=1; if(CMP_DATA) cmpRenderAwards(); return; }
+    const grpHdr = e.target.closest("[data-cmp-grp]");
+    if(grpHdr){ const gi=Number(grpHdr.getAttribute("data-cmp-grp")); CMP_GRP_OPEN[gi]=!CMP_GRP_OPEN[gi]; if(CMP_DATA) cmpRenderAwards(); return; }
+    if(e.target.closest("#cmpMoreBtn") || e.target.closest("#cmpMoreBtnTop")){ CMP_GRP_SHOW+=10; if(CMP_DATA) cmpRenderAwards(); return; }
+    if(e.target.closest("#cmpCollapseBtn") || e.target.closest("#cmpCollapseBtnTop")){ const anyO=Object.keys(CMP_GRP_OPEN).some(k=>CMP_GRP_OPEN[k]); CMP_GRP_OPEN=anyO?{}:{0:true}; if(CMP_DATA) cmpRenderAwards(); return; }
     if(e.target.closest("#cmpExpandBtn") || e.target.closest("#cmpExpandBtnTop")){ CMP_ST.expanded=!CMP_ST.expanded; if(CMP_DATA) cmpRenderMatrix(); return; }
     const inf=e.target.closest("[data-cm-info]");
     if(inf){ openCmpProfile(inf.getAttribute("data-cm-info")); return; }
