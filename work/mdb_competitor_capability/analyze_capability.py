@@ -874,6 +874,9 @@ def validate(companies, data):
             exp = raw["local_b"]["backlog"] / base
             if abs(exp - c["backlog_to_revenue"]) > 0.011:
                 issues.append(f"{c['name_ko']}: backlog ratio mismatch {exp} vs {c['backlog_to_revenue']}")
+        # v7.0.2: name_ko에 한자(간체/번체) 잔존 방지
+        if any("\u4e00" <= ch <= "\u9fff" for ch in (c.get("name_ko") or "")):
+            issues.append(f"{c['id']}: name_ko contains CJK Hanzi ({c.get('name_ko')})")
     return issues
 
 
