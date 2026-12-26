@@ -322,27 +322,104 @@ def build_cap_blocks(cap):
                                gs_cap.get("win_momentum") or "미확인"))
     B.append(("bullets", cap_bullets))
 
-    # ---------- 8-2. 25개사 Capability 표 ----------
+    # ---------- 8-2. Capability 표 (신호등 + 균형 열 너비) ----------
     B.append(("h3", "8-2. %d개사 Capability 표 (등급 → 점수 순)" % n_total))
     order = {"A": 0, "B": 1, "C": 2, "D": 3}
     rows_sorted = sorted(comps, key=lambda c: (order.get(c.get("grade"), 9), -(c.get("score") or 0)))
-    cap_table = []
+
+    def _tl_cls(val):
+        if val in ("우수", "양호", "안정", "확대", "적정"):
+            return "g"
+        if val in ("보통", "유지", "과밀", "과다"):
+            return "y"
+        if val in ("주의", "위험", "부족", "축소"):
+            return "r"
+        if val == "소극":
+            return "b"
+        return "n"
+
+    def _tl_pill(label, cls, tip=""):
+        t_attr = (' title="%s"' % esc(tip)) if tip else ""
+        return '<span class="ci-tl ci-tl-%s"%s><i class="ci-dot"></i>%s</span>' % (cls, t_attr, esc(label))
+
+    def _grade_pill(g, sc):
+        gc = (g or "D").lower()
+        txt = "%s %s" % (g or "D", _fmt(sc, 1)) if sc is not None else (g or "D")
+        return '<span class="ci-g ci-g-%s">%s</span>' % (gc, esc(txt))
+
+    cap_table_md = []
+    cap_table_html = []
     for c in rows_sorted:
-        cap_table.append([
-            c.get("name_ko") or "—", "%s/%s" % (c.get("nat") or "—", c.get("listing_status") or "미확인"),
-            "%s %s" % (c.get("grade") or "D", _fmt(c.get("score"), 1)),
-            _fmt(c.get("revenue_usd_b"), 2), _fmt(c.get("operating_margin_pct"), 2),
-            _fmt(c.get("debt_to_equity_pct"), 1), _fmt(c.get("backlog_to_revenue"), 2),
-            _short_credit(c.get("credit_rating")),
-            "%s %s%%" % (c.get("mdb_intensity_tag") or "미확인", _fmt(c.get("mdb_intensity_pct"), 1))
-            if c.get("mdb_intensity_pct") is not None else "미확인",
-            c.get("win_momentum") or "미확인",
-            "%s · %s" % (c.get("financial_health") or "미확인", c.get("backlog_status") or "미확인"),
+        name = c.get("name_ko") or "—"
+        nat = c.get("nat") or "—"
+        ls_full = c.get("listing_status") or "미확인"
+        ls_short = c.get("listing_status_short") or ls_full.split("(")[0].split("·")[0].strip() or "미확인"
+        cr_full = c.get("credit_rating") or "미확인"
+        cr_short = c.get("credit_rating_short") or _short_credit(cr_full)
+        if cr_short == "미확인":
+            cr_short = "—"
+        g = c.get("grade") or "D"
+        sc = c.get("score")
+        rev = _fmt(c.get("revenue_usd_b"), 2)
+        opm = _fmt(c.get("operating_margin_pct"), 2)
+        de = _fmt(c.get("debt_to_equity_pct"), 1)
+        br = _fmt(c.get("backlog_to_revenue"), 2)
+
+        mi_tag = c.get("mdb_intensity_tag") or "미확인"
+        mi_pct = c.get("mdb_intensity_pct")
+        mi_md = ("%s %s%%" % (mi_tag, _fmt(mi_pct, 1))) if mi_pct is not None else ("—" if mi_tag in ("원장 미등재", "산출불가", "미확인") else mi_tag)
+        mi_html = _tl_pill(
+            ("%s %s%%" % (mi_tag, _fmt(mi_pct, 1))) if mi_pct is not None else "—",
+            _tl_cls(mi_tag) if mi_pct is not None else "n",
+            tip=("%s (%s%%)" % (mi_tag, _fmt(mi_pct, 1))) if mi_pct is not None else mi_tag,
+        )
+
+        wm = c.get("win_momentum") or "표본 부족"
+        wm_lbl = "—" if wm == "표본 부족" else wm
+        wm_html = _tl_pill(wm_lbl, _tl_cls(wm), tip="성장동력: %s" % wm)
+
+        fh = c.get("financial_health") or "산출불가"
+        bl = c.get("backlog_status") or "미확인"
+        fh_lbl = "—" if fh == "산출불가" else fh
+        bl_lbl = "—" if bl == "미확인" else bl
+        fb_html = '<div class="ci-tl-pair">%s%s</div>' % (
+            _tl_pill(fh_lbl, _tl_cls(fh), tip="재무건전성: %s" % fh),
+            _tl_pill(bl_lbl, _tl_cls(bl), tip="수주잔고: %s" % bl),
+        )
+
+        cap_table_md.append([
+            name, "%s · %s" % (nat, ls_short),
+            "%s %s" % (g, _fmt(sc, 1)),
+            rev, opm, de, br, cr_short, mi_md, wm_lbl, "%s · %s" % (fh_lbl, bl_lbl),
         ])
+        cap_table_html.append([
+            '<span class="ci-cname" title="%s">%s</span>' % (esc(name), esc(name)),
+            '<span class="ci-csub" title="%s">%s · %s</span>' % (esc(ls_full), esc(nat), esc(ls_short)),
+            _grade_pill(g, sc),
+            esc(rev), esc(opm), esc(de), esc(br),
+            '<span class="ci-cr" title="%s">%s</span>' % (esc(cr_full), esc(cr_short)),
+            mi_html, wm_html, fb_html,
+        ])
+
     B.append(("table", {
-        "head": ["업체", "국적/상장", "등급(점수)", "연매출($B)", "영업이익률(%)", "부채비율(%)", "수주잔고/매출(배)",
-                 "신용등급", "MDB 경험도", "성장동력", "재무건전성 · 수주잔고"],
-        "rows": cap_table, "num": [3, 4, 5, 6],
+        "head": ["업체", "국적 · 상장", "등급", "매출\n($B)", "영업\n이익률%", "부채\n비율%", "잔고/\n매출(배)",
+                 "신용\n등급", "MDB\n경험도", "성장\n동력", "재무 · 잔고"],
+        "rows": cap_table_md,
+        "html_rows": cap_table_html,
+        "cls": "ci-cap-table",
+        "cols": ["15.5%", "10.5%", "8.5%", "6.5%", "6.8%", "6.5%", "6.5%", "6.7%", "9.5%", "7.5%", "15.5%"],
+        "num": [3, 4, 5, 6],
+        "center": [2, 7, 8, 9, 10],
+        "legend": (
+            '<div class="ci-legend">'
+            '<span><i class="ci-dot ci-dot-g"></i>우수·양호·안정·확대·적정</span>'
+            '<span><i class="ci-dot ci-dot-y"></i>보통·유지·과밀·과다</span>'
+            '<span><i class="ci-dot ci-dot-r"></i>주의·위험·부족·축소</span>'
+            '<span><i class="ci-dot ci-dot-b"></i>소극</span>'
+            '<span><i class="ci-dot ci-dot-n"></i>미확인·표본부족</span>'
+            '<span class="ci-legend-note">국적·상장 / 신용등급 상세는 마우스 오버</span>'
+            '</div>'
+        ),
         "note": "연매출·영업이익률·부채비율·수주잔고는 기업별 최신 결산(한국·중국·튀르키예·이태리·중동·중남미·베트남 PC1·FCN·TV2·우즈베키스탄·포르투갈·스페인·프랑스·모로코·나이지리아·인도네시아 Adhi·태국 CK·중국·브라질 Odebrecht FY2025, 일본·인도·말레이시아 IJM FY2026/3 또는 FY2025/12, 유럽·캐나다(AtkinsRéalis·WSP·Aecon)·벨기에·룩셈부르크·스위스 FY2025, 미국 Fluor·Quanta·KBR(FY2025/1-2)·AECOM·Jacobs(FY2025/9 결산), 베트남 Coteccons·남아공 WBHO·Aveng FY2026/6, Raubex FY2026/2, 오세아니아·Gamuda FY2025/6·Gamuda FY2025/7) 기준. "
                 "부채비율 = 부채총계 ÷ 자본총계 × 100(연결) — L&T는 금융서비스(L&T Finance) 연결분이 포함되어, Vinci·Acciona·Webuild·MAIRE·ACS·Bouygues·Mota-Engil 등 유럽 대형사는 "
                 "계약부채·선수금 등 영업부채가 포함되어 높게 나타나므로 동종 비교에 주의. USD 환산은 2026-12-24(기존 6개 통화)·2026-12-25(신규 31개 통화 — v5.1 12·v5.2 7·v5.3 6·v5.5 2[CAD·CHF]·v5.7 10[LKR·BDT·PKR·NPR·BTN·SGD·KHR·MMK·BND·LAK]) 고정 환율. "
@@ -1157,12 +1234,27 @@ def render_html(blocks, meta):
         elif kind == "table":
             head = payload["head"]
             num = set(payload.get("num", []))
-            th = "".join('<th class="%s">%s</th>' % ("r" if i in num else "", esc(h)) for i, h in enumerate(head))
+            ctr = set(payload.get("center", []))
+            tcls = ("ci-table " + payload["cls"]) if payload.get("cls") else "ci-table"
+            cg = ""
+            if payload.get("cols"):
+                cg = "<colgroup>" + "".join('<col style="width:%s">' % w for w in payload["cols"]) + "</colgroup>"
+            def _align(i):
+                return "r" if i in num else ("c" if i in ctr else "")
+            th = "".join('<th class="%s">%s</th>' % (_align(i), esc(h).replace("\n", "<br>")) for i, h in enumerate(head))
             trs = []
-            for r in payload["rows"]:
-                tds = "".join('<td class="%s">%s</td>' % ("r" if i in num else "", md_to_html(c)) for i, c in enumerate(r))
-                trs.append("<tr>%s</tr>" % tds)
-            out.append('<div class="ci-table-wrap"><table class="ci-table"><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>' % (th, "".join(trs)))
+            hrows = payload.get("html_rows")
+            if hrows is not None:
+                for r in hrows:
+                    tds = "".join('<td class="%s">%s</td>' % (_align(i), c) for i, c in enumerate(r))
+                    trs.append("<tr>%s</tr>" % tds)
+            else:
+                for r in payload["rows"]:
+                    tds = "".join('<td class="%s">%s</td>' % (_align(i), md_to_html(c)) for i, c in enumerate(r))
+                    trs.append("<tr>%s</tr>" % tds)
+            if payload.get("legend"):
+                out.append(payload["legend"])
+            out.append('<div class="ci-table-wrap"><table class="%s">%s<thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>' % (tcls, cg, th, "".join(trs)))
             if payload.get("note"):
                 out.append('<div class="ci-note">※ %s</div>' % md_to_html(payload["note"]))
         elif kind == "three":
