@@ -6525,7 +6525,7 @@ function cmpRenderAwards(){
   }else{
     selBadge.textContent=""; clearBtn.hidden=true;
   }
-  const head='<thead><tr><th>연도</th><th>권역 / 국가</th><th>재원</th><th>업체명 (국적/그룹)</th><th>JV 파트너</th><th>프로젝트명</th><th>세부분야</th><th title="USD 고정 참고환율 환산 추정치 — 원문 통화는 각 행 금액 아래·툴팁에 표시">금액(환산)</th><th>원문</th></tr></thead>';
+  const head='<thead><tr><th>연도</th><th>권역 / 국가</th><th>재원</th><th>업체명 (국적/그룹)</th><th>JV 파트너</th><th>프로젝트명</th><th>세부분야</th><th title="USD 고정 참고환율 환산 추정치 — 원문 통화는 각 행 금액 아래·툴팁에 표시">USD 환산</th><th>원문</th></tr></thead>';
   let bodyHtml="";
   if(total===0){
     bodyHtml='<tr><td colspan="9"><div class="cmp-empty">조건에 맞는 검증 낙찰 사례가 없습니다.<br>필터를 바꾸거나 ‘선택 해제’를 눌러 보세요.</div></td></tr>';
