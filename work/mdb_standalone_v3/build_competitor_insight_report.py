@@ -1191,20 +1191,55 @@ def build_blocks(s, cap=None):
         "center": [0, 6, 7],
         "note": "프로필 %d개사 중 누적 MDB 낙찰 금액(USD 환산, 프레임워크 제외) 상위 12곳. JV 양사 계상을 포함하므로 업체별 합계를 더해 전체와 비교할 수 없다. ‘미연동’은 종합상사·개별 자회사 법인명 등 Capability(§8) 재무 비교표에 별도 행이 없는 프로필이다." % k["profiles"],
     }))
-    ap_concl_parts = [
-        "**교차 검증 결론 (A %d · B %d · C %d · D %d · 미연동 %d곳)**: "
-        "현재 MDB 누적 낙찰 최상위 시장은 재무·잔고 1군(A등급)이 아니라 **실적 중심 대형사(B·C등급)**가 주도하고 있다."
-        % (ap_gcnt["A"], ap_gcnt["B"], ap_gcnt["C"], ap_gcnt["D"], ap_gcnt["미연동"])
+    # 고정 포맷 시각화: 분포 막대 + 4분할 결론 카드 (자동 갱신 시 포맷 유지 · 내용만 갱신)
+    total_ap = max(1, sum(ap_gcnt.values()))
+    bar_segs = []
+    for gk, glbl, gcls in [("A", "A", "a"), ("B", "B", "b"), ("C", "C", "c"), ("D", "D", "d"), ("미연동", "미연동", "u")]:
+        cnt = ap_gcnt.get(gk, 0)
+        if cnt:
+            bar_segs.append(
+                '<span class="ci-ap-seg ci-ap-seg-%s" style="flex:%d" title="%s %d곳">%s %d</span>'
+                % (gcls, cnt, glbl, cnt, glbl, cnt)
+            )
+    def _ap_card(title, sub, chips, cls):
+        chip_html = "".join('<span class="ci-ap-chip">%s</span>' % esc(nm) for nm in chips) if chips else '<span class="ci-ap-empty">해당 없음</span>'
+        return (
+            '<div class="ci-ap-card ci-ap-%s">'
+            '<div class="ci-ap-ch"><strong>%s</strong><span>%d곳</span></div>'
+            '<div class="ci-ap-sub">%s</div>'
+            '<div class="ci-ap-chips">%s</div>'
+            '</div>'
+        ) % (cls, esc(title), len(chips), esc(sub), chip_html)
+
+    ap_headline = (
+        "상위 %d곳 중 A등급 %d곳 — 절대 체력 1군이 아닌 실적 중심 B·C등급 대형사 주도 구도"
+        % (sum(ap_gcnt.values()), ap_gcnt["A"])
+        if ap_gcnt["A"] == 0
+        else "상위 %d곳 중 A등급 %d곳 · B등급 %d곳 · C등급 %d곳 · 미연동 %d곳 분포"
+        % (sum(ap_gcnt.values()), ap_gcnt["A"], ap_gcnt["B"], ap_gcnt["C"], ap_gcnt["미연동"])
+    )
+    ap_html = (
+        '<div class="ci-ap-viz">'
+        '<div class="ci-ap-head"><strong>교차 검증 결론</strong><span>%s</span></div>'
+        '<div class="ci-ap-bar">%s</div>'
+        '<div class="ci-ap-grid">%s%s%s%s</div>'
+        '</div>'
+    ) % (
+        esc(ap_headline),
+        "".join(bar_segs),
+        _ap_card("핵심 견제", "실적 + B등급 (직접 경쟁)", ap_b_names, "b"),
+        _ap_card("재무 주의", "C등급 + 주의·위험 (수행 안정성 차별화)", ap_c_risk_names, "r"),
+        _ap_card("보완 관찰", "C등급 (잔고·성장 보완 필요)", ap_c_other_names, "y"),
+        _ap_card("별도 관리", "단일 EPC 재무 비교표 미연동", ap_unlinked_names, "u"),
+    )
+    ap_md_parts = [
+        "**교차 검증 결론**: %s" % ap_headline,
+        "- **핵심 견제(B등급 %d곳)**: %s" % (len(ap_b_names), " · ".join(ap_b_names) or "없음"),
+        "- **재무 주의(C등급+주의·위험 %d곳)**: %s" % (len(ap_c_risk_names), " · ".join(ap_c_risk_names) or "없음"),
+        "- **보완 관찰(C등급 %d곳)**: %s" % (len(ap_c_other_names), " · ".join(ap_c_other_names) or "없음"),
+        "- **별도 관리(미연동 %d곳)**: %s" % (len(ap_unlinked_names), " · ".join(ap_unlinked_names) or "없음"),
     ]
-    if ap_b_names:
-        ap_concl_parts.append("**① 핵심 견제(실적+B등급 %d곳)**: %s — 검증된 대형 수주력과 최소한의 재무 체력을 동시에 갖춘 직접 경쟁사." % (len(ap_b_names), " · ".join(ap_b_names)))
-    if ap_c_risk_names:
-        ap_concl_parts.append("**② 재무 주의(C등급+주의·위험 %d곳)**: %s — 누적 실적은 크나 재무 부담이 높아 저가 수주보다 수행 안정성·조달 조건으로 차별화할 상대." % (len(ap_c_risk_names), " · ".join(ap_c_risk_names)))
-    if ap_c_other_names:
-        ap_concl_parts.append("**③ 잔고·성장 보완 필요(C등급 %d곳)**: %s." % (len(ap_c_other_names), " · ".join(ap_c_other_names)))
-    if ap_unlinked_names:
-        ap_concl_parts.append("**④ 별도 관리(미연동 %d곳)**: %s(종합상사·계열 법인 등으로 단일 EPC 재무 비교표 제외)." % (len(ap_unlinked_names), " · ".join(ap_unlinked_names)))
-    B.append(("callout", " ".join(ap_concl_parts)))
+    B.append(("raw_viz", {"html": ap_html, "md": "\n".join(ap_md_parts)}))
 
     return B, {"meta_line": meta_line, "stamp": s["meta"]["generated_at_kst"], "total": total, "profiles": k["profiles"], "cap_n": (len(cap.get("companies") or []) if cap else 0)}
 
@@ -1264,6 +1299,8 @@ def render_md(blocks, meta):
                 out.append("")
                 out.append("※ " + payload["note"])
             out.append("")
+        elif kind == "raw_viz":
+            out.append(payload["md"] + "\n")
         elif kind == "three":
             for cls, title, sub, body in payload:
                 out.append("#### %s — %s" % (title, sub))
@@ -1336,6 +1373,8 @@ def render_html(blocks, meta):
                 '<div class="ci-box ci-%s"><h4>%s</h4><div class="ci-box-sub">%s</div><div class="ci-box-body">%s</div></div>' % (
                     cls, esc(title), esc(sub), body.replace("<br>", "<br>"))
                 for cls, title, sub, body in payload) + "</div>")
+        elif kind == "raw_viz":
+            out.append(payload["html"])
     return "\n".join(out)
 
 
