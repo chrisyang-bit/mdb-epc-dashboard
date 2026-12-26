@@ -935,7 +935,10 @@ def build_blocks(s, cap=None):
                     jv_partners[part] += 1
     B.append(("table", {
         "head": ["연도", "재원 · 국가", "사업", "구성(리드 + 파트너)", "금액(환산)"],
-        "rows": jv_rows, "num": [],
+        "rows": jv_rows,
+        "cols": ["7.5%", "17%", "33.5%", "31%", "11%"],
+        "num": [4],
+        "center": [0],
         "note": "JV 표기 기준: 한국계 %d건 중 %d건(%s) — EDCF %d건, 비EDCF %d건. EDCF JV 상대 상위: %s." % (
             korea["all"]["n"], korea["jv_n"], share(korea["jv_n"], korea["all"]["n"]), korea["jv_edcf"], korea["jv_non"],
             " · ".join("%s %d" % (nm, ct) for nm, ct in jv_partners.most_common(6)) or "—"),
@@ -948,7 +951,10 @@ def build_blocks(s, cap=None):
                             usd(a["u"]) if a.get("u") is not None else "미공시", (a.get("jv") if a.get("jv") and a.get("jv") != "-" else "—")])
     B.append(("table", {
         "head": ["연도", "재원", "국가", "사업", "세부분야", "금액(환산)", "JV 파트너"],
-        "rows": gs_rows_tbl, "num": [5],
+        "rows": gs_rows_tbl,
+        "cols": ["7%", "8%", "11%", "35%", "15%", "11%", "13%"],
+        "num": [5],
+        "center": [0],
         "note": "GS건설 %d건 %s — %s. EDCF %d건 중 건수 %s·금액 %s." % (
             gs["n"], usd(gs["usd"]), " · ".join("%s %d건" % (nm, ct) for nm, ct in gs_sub_cnt.most_common()),
             edcf["n"], share(gs["n"], edcf["n"]), share(gs["usd"], edcf["usd"])),
