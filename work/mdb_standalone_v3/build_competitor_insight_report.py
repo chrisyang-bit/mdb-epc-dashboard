@@ -1218,11 +1218,17 @@ def build_blocks(s, cap=None):
         else "상위 %d곳 중 A등급 %d곳 · B등급 %d곳 · C등급 %d곳 · 미연동 %d곳 분포"
         % (sum(ap_gcnt.values()), ap_gcnt["A"], ap_gcnt["B"], ap_gcnt["C"], ap_gcnt["미연동"])
     )
+    ap_note = (
+        "MDB 대형 입찰은 가격·현장 이력 비중이 높아 재무 부담이 있는 대형사도 상위권에 오르며, "
+        "재무·잔고 A등급사는 선별 수주·비MDB 비중이 커 최상위권에 드물다. "
+        "따라서 <b>핵심 견제</b>는 정면 경쟁 상대로, <b>재무 주의</b>는 가격 대신 수행 안정성·조달 조건으로 차별화할 상대로 구분한다."
+    )
     ap_html = (
         '<div class="ci-ap-viz">'
         '<div class="ci-ap-head"><strong>교차 검증 결론</strong><span>%s</span></div>'
         '<div class="ci-ap-bar">%s</div>'
         '<div class="ci-ap-grid">%s%s%s%s</div>'
+        '<div class="ci-ap-foot">%s</div>'
         '</div>'
     ) % (
         esc(ap_headline),
@@ -1231,6 +1237,7 @@ def build_blocks(s, cap=None):
         _ap_card("재무 주의", "C등급 + 주의·위험 (수행 안정성 차별화)", ap_c_risk_names, "r"),
         _ap_card("보완 관찰", "C등급 (잔고·성장 보완 필요)", ap_c_other_names, "y"),
         _ap_card("별도 관리", "단일 EPC 재무 비교표 미연동", ap_unlinked_names, "u"),
+        ap_note,
     )
     ap_md_parts = [
         "**교차 검증 결론**: %s" % ap_headline,
@@ -1238,6 +1245,7 @@ def build_blocks(s, cap=None):
         "- **재무 주의(C등급+주의·위험 %d곳)**: %s" % (len(ap_c_risk_names), " · ".join(ap_c_risk_names) or "없음"),
         "- **보완 관찰(C등급 %d곳)**: %s" % (len(ap_c_other_names), " · ".join(ap_c_other_names) or "없음"),
         "- **별도 관리(미연동 %d곳)**: %s" % (len(ap_unlinked_names), " · ".join(ap_unlinked_names) or "없음"),
+        "> MDB 대형 입찰은 가격·현장 이력 비중이 높아 재무 부담이 있는 대형사도 상위권에 오르며, 재무·잔고 A등급사는 선별 수주·비MDB 비중이 커 최상위권에 드물다. 따라서 핵심 견제는 정면 경쟁 상대로, 재무 주의는 가격 대신 수행 안정성·조달 조건으로 차별화할 상대로 구분한다.",
     ]
     B.append(("raw_viz", {"html": ap_html, "md": "\n".join(ap_md_parts)}))
 
