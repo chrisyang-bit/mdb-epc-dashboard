@@ -885,6 +885,27 @@ def _fmt(v, nd=1, dash="미확인"):
     return f"{v:,.{nd}f}"
 
 
+def short_listing_status(s):
+    """v7.0.1: 표 배지용 2~3자 라벨 (원문 전체는 listing_status·listing_detail 보존)."""
+    t = str(s or "").strip()
+    if not t or t == "미확인":
+        return "미확인"
+    if t.startswith("상장폐지"):
+        return "상폐"
+    if t.startswith("비상장"):
+        return "비상장"
+    if t.startswith("국영"):
+        return "국영"
+    if t.startswith("상장모회사"):
+        return "자회사"
+    if t.startswith("상장"):
+        return "상장"
+    for sep in ("(", "·", "—", " "):
+        if sep in t:
+            t = t.split(sep, 1)[0]
+    return t.strip() or "미확인"
+
+
 def build_compact(report):
     """대시보드 탭 3 임베드용 초경량 JSON (표·카드에 필요한 필드만)."""
     rows = []
@@ -898,6 +919,7 @@ def build_compact(report):
             "nat": c["nat"],
             "nat_group": c.get("nat_group"),
             "listing_status": c["listing_status"],
+            "listing_status_short": short_listing_status(c["listing_status"]),
             "listing_detail": c.get("listing_detail"),
             "notes": c.get("notes"),
             "missing": sorted((c.get("missing_fields") or {}).keys()),
