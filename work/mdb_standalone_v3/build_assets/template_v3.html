@@ -1080,9 +1080,11 @@ footer .foot-lead{margin:4px 0 0;font-size:11.5px;color:#64748b}
 .brief-summary b{color:#0f2140}
 .brief-summary ul{margin:4px 0 0;padding-left:16px}
 .brief-sec-title{margin:10px 0 5px;font-size:13px;color:#0f2140;border-left:4px solid #1d4ed8;padding-left:7px}
-table.brief-table{width:100%;border-collapse:collapse;font-size:9.6px;line-height:1.38}
-table.brief-table th{background:#0f2140;color:#fff;padding:4px 5px;text-align:left;font-size:9.3px;vertical-align:bottom}
-table.brief-table td{border-bottom:1px solid #e2e8f0;padding:4px 5px;vertical-align:top;overflow-wrap:anywhere}
+table.brief-table{width:100%;border-collapse:collapse;font-size:9.6px;line-height:1.38;table-layout:fixed}
+table.brief-table th{background:#0f2140;color:#fff;padding:5px 4px;text-align:left;font-size:9.2px;vertical-align:middle;white-space:nowrap}
+table.brief-table td{border-bottom:1px solid #e2e8f0;padding:4px 4px;vertical-align:top;overflow-wrap:break-word;word-break:keep-all}
+table.brief-table th:first-child,table.brief-table td:first-child,table.brief-table th:last-child,table.brief-table td:last-child{text-align:center;white-space:nowrap}
+table.brief-table td:nth-child(5),table.brief-table td:nth-child(6){white-space:nowrap}
 table.brief-table tr:nth-child(even) td{background:#fafbfd}
 table.brief-table .bt-title{font-weight:700;color:#12203a}
 table.brief-table .bt-sub{color:#64748b}
@@ -4030,7 +4032,9 @@ function buildBriefingHTML(){
       '<li><b>마감 임박 Top 3</b>:<br>'+soon+'</li>'+
     '</ul></div>'+
     '<div class="brief-sec-title">발주 목록 · 매칭 경쟁사 Top 3 <span class="hint" style="font-weight:600">('+D.total+'건 중 '+shown.length+'건 수록'+(D.total>REPORT_DETAIL_CAP?' · 나머지 '+(D.total-REPORT_DETAIL_CAP)+'건은 Excel 보고서에 전체 수록':'')+')</span></div>'+
-    '<table class="brief-table"><thead><tr>'+
+    '<table class="brief-table"><colgroup>'+
+      '<col style="width:3.5%"><col style="width:9.5%"><col style="width:24.5%"><col style="width:10.5%"><col style="width:7.5%"><col style="width:7.5%"><col style="width:8.5%"><col style="width:9.5%"><col style="width:14%"><col style="width:5%">'+
+    '</colgroup><thead><tr>'+
       '<th>#</th><th>재원 · 국가</th><th>공고명 · 발주처</th><th>분야 · 계약</th><th>마감</th><th>상태 · 단계</th><th>금액</th><th>관심 · 메모</th><th>매칭 경쟁사 Top 3</th><th>원문</th>'+
     '</tr></thead><tbody>'+(rows||'<tr><td colspan="10">현재 필터에 맞는 공고가 없습니다.</td></tr>')+'</tbody></table>'+
     '<div class="brief-note">※ 프로젝트 상태는 데이터의 <b>stage</b> 매핑 기준 — 입찰 진행(마감임박·입찰 중·PQ, 시공사 선정 전) / 낙찰·후속(시공사 선정 후) / 사전예고(사전예고·IFB 예정) / On Hold(추정).<br>'+
