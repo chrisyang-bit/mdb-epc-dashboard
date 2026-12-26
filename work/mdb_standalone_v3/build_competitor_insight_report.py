@@ -464,7 +464,7 @@ def build_blocks(s, cap=None):
         "sub": "%s개 재원 · 프로필 %s개사 · competitors.json v1.1 · 데이터 기준 %s KST · 작성 %s KST" % (
             s["meta"]["sources_active"], k["profiles"], s["meta"]["generated_at_kst"],
             datetime.datetime.now(KST).strftime("%Y-%m-%d %H:%M")),
-        "tag": "GS건설 BD 관점 · A4 세로",
+        "tag": "GS건설 사업개발 관점 · A4 세로",
         "id": "cmpInsightTitle",
     }))
 
@@ -960,8 +960,8 @@ def build_blocks(s, cap=None):
             edcf["n"], share(gs["n"], edcf["n"]), share(gs["usd"], edcf["usd"])),
     }))
 
-    # ---------------- 6. GS건설 BD 관점 시사점 ----------------
-    B.append(("h2", "6. GS건설 BD 관점 시사점 (Action Takeaways)"))
+    # ---------------- 6. GS건설 사업개발 관점 시사점 ----------------
+    B.append(("h2", "6. GS건설 사업개발 관점 시사점 (Action Takeaways)"))
 
     edcf_avg = edcf["avg"] if edcf else 0
     gs_band = [a for a in gs_rows if a.get("m") == "EDCF" and a.get("u") is not None and edcf_avg and 0.75 * edcf_avg <= a["u"] <= 1.25 * edcf_avg]
@@ -1265,7 +1265,7 @@ def render_md(blocks, meta):
     out.append("")
     out.append("> **검증 낙찰 원장 %s건 · 13개 재원 · 프로필 %d개사** · 데이터 기준 %s KST · 작성 %s KST  " % (
         "{:,}".format(meta.get("total", 0)), meta.get("profiles", 0), meta["stamp"], datetime.datetime.now(KST).strftime("%Y-%m-%d %H:%M")))
-    out.append("> GS건설 BD 관점 · 대시보드 탭 3 `검증 낙찰 사례`의 **📄 수주 시사점 보고서** 인페이지 모달과 동일한 내용입니다. 숫자·문장·§8 Capability 진단은 모두 Python 규칙으로 자동 생성됩니다.")
+    out.append("> GS건설 사업개발 관점 · 대시보드 탭 3 `검증 낙찰 사례`의 **📄 수주 시사점 보고서** 인페이지 모달과 동일한 내용입니다. 숫자·문장·§8 Capability 진단은 모두 Python 규칙으로 자동 생성됩니다.")
     out.append("")
     for kind, payload in blocks:
         if kind == "title":
