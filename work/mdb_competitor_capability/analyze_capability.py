@@ -906,6 +906,26 @@ def short_listing_status(s):
     return t.strip() or "미확인"
 
 
+def short_credit_rating(s):
+    """v7.0.1: 표 셀용 짧은 신용등급 라벨 (원문 기관·전망·일자는 title·모달 보존)."""
+    import re
+    t = str(s or "").strip()
+    if not t or t == "미확인" or t.startswith("미확인") or t.startswith("현행 공개 발행사 등급 미확인"):
+        return "미확인"
+    if t.startswith("무등급") or t.startswith("발행사 무등급") or "무등급" in t[:10]:
+        return "무등급"
+    m_id = re.search(r"\b(idSD|idD|ilA[+\-]?|AA3|A1|A2|A3)\b", t)
+    if m_id and ("PEFINDO" in t or "מעלות" in t or "RAM Ratings" in t):
+        return m_id.group(1)
+    head = re.split(r"[\(（—;/·]", t, maxsplit=1)[0].strip()
+    m = re.search(r"(?<![A-Za-z])(AAA|AA[+\-]?|A[+\-]?|BBB[+\-]?|BB[+\-]?|B[+\-]?|CCC[+\-]?|CC|C|D|Aaa|Aa[1-3]|A[1-3]|Baa[1-3]|Ba[1-3]|B[1-3]|Caa[1-3])(?![A-Za-z])", head)
+    if not m:
+        m = re.search(r"(?<![A-Za-z])(AAA|AA[+\-]?|A[+\-]?|BBB[+\-]?|BB[+\-]?|B[+\-]?|CCC[+\-]?|CC|C|D|Aaa|Aa[1-3]|A[1-3]|Baa[1-3]|Ba[1-3]|B[1-3]|Caa[1-3])(?![A-Za-z])", t)
+    if m:
+        return m.group(1)
+    return head[:9] + "…" if len(head) > 10 else (head or "미확인")
+
+
 def build_compact(report):
     """대시보드 탭 3 임베드용 초경량 JSON (표·카드에 필요한 필드만)."""
     rows = []
@@ -931,6 +951,7 @@ def build_compact(report):
             "backlog_usd_b": c["backlog_usd_b"],
             "backlog_to_revenue": c["backlog_to_revenue"],
             "credit_rating": c["credit_rating"],
+            "credit_rating_short": short_credit_rating(c["credit_rating"]) if c["credit_rating"] else None,
             "enr_intl_rank": c.get("enr_intl_rank"),
             "enr_year": c.get("enr_year"),
             "enr_tier": c.get("enr_tier"),
