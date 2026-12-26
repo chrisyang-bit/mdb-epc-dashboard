@@ -7,11 +7,13 @@ name: MDB EPC data auto-update
 #   17:00 KST (월~금) = UTC 월~금 08:00  → "0 8 * * 1-5"
 #   22:00 KST (월~금) = UTC 월~금 13:00  → "0 13 * * 1-5"
 on:
+
+
   schedule:
-    - cron: "0 22 * * 0-4"
-    - cron: "0 3 * * 1-5"
-    - cron: "0 8 * * 1-5"
-    - cron: "0 13 * * 1-5"
+    - cron: '0 22 * * *'   # 매일 07:00 KST
+    - cron: '0 3 * * *'    # 매일 12:00 KST
+    - cron: '0 8 * * *'    # 매일 17:00 KST
+    - cron: '0 13 * * *'   # 매일 22:00 KST
   workflow_dispatch:
 
 permissions:
