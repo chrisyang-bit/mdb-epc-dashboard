@@ -1139,6 +1139,7 @@ def build_blocks(s, cap=None):
     ap_rows_md = []
     ap_rows_html = []
     ap_gcnt = {"A": 0, "B": 0, "C": 0, "D": 0, "미연동": 0}
+    ap_b_names, ap_c_risk_names, ap_c_other_names, ap_unlinked_names = [], [], [], []
     def _ap_g_pill(cc):
         if not cc:
             return '<span class="ci-g ci-g-d">미연동</span>'
@@ -1155,8 +1156,16 @@ def build_blocks(s, cap=None):
             sc = cc.get("score")
             g_md = ("%s %.1f" % (g, sc)) if sc is not None else g
             fh = cc.get("financial_health") or "—"
+            if g == "B":
+                ap_b_names.append(c["short"])
+            elif g == "C":
+                if fh in ("주의", "위험"):
+                    ap_c_risk_names.append(c["short"])
+                else:
+                    ap_c_other_names.append(c["short"])
         else:
             ap_gcnt["미연동"] += 1
+            ap_unlinked_names.append(c["short"])
             g_md = "미연동"
             fh = "—"
         mdb_txt = " · ".join("%s %d" % (x, y) for x, y in c["mdb"][:2])
@@ -1182,12 +1191,20 @@ def build_blocks(s, cap=None):
         "center": [0, 6, 7],
         "note": "프로필 %d개사 중 누적 MDB 낙찰 금액(USD 환산, 프레임워크 제외) 상위 12곳. JV 양사 계상을 포함하므로 업체별 합계를 더해 전체와 비교할 수 없다. ‘미연동’은 종합상사·개별 자회사 법인명 등 Capability(§8) 재무 비교표에 별도 행이 없는 프로필이다." % k["profiles"],
     }))
-    B.append(("callout",
-        "**핵심 시사점 — 실적 ≠ 체력**: 상위 12곳의 §8 Capability 분포는 **A %d · B %d · C %d · D %d · 미연동 %d곳**이다. "
-        "MDB에서 가장 많은 금액을 수주하는 최상위권이라도 부채비율·수익성(주의)·성장동력이 뒷받침되지 않으면 A등급이 되지 못한다. "
-        "따라서 입찰 경쟁사를 판단할 때는 **누적 수주 실적(부록)**만 보지 말고 **현재 재무·수주잔고 여력(§8)**을 반드시 함께 교차 확인해야 한다."
+    ap_concl_parts = [
+        "**교차 검증 결론 (A %d · B %d · C %d · D %d · 미연동 %d곳)**: "
+        "현재 MDB 누적 낙찰 최상위 시장은 재무·잔고 1군(A등급)이 아니라 **실적 중심 대형사(B·C등급)**가 주도하고 있다."
         % (ap_gcnt["A"], ap_gcnt["B"], ap_gcnt["C"], ap_gcnt["D"], ap_gcnt["미연동"])
-    ))
+    ]
+    if ap_b_names:
+        ap_concl_parts.append("**① 핵심 견제(실적+B등급 %d곳)**: %s — 검증된 대형 수주력과 최소한의 재무 체력을 동시에 갖춘 직접 경쟁사." % (len(ap_b_names), " · ".join(ap_b_names)))
+    if ap_c_risk_names:
+        ap_concl_parts.append("**② 재무 주의(C등급+주의·위험 %d곳)**: %s — 누적 실적은 크나 재무 부담이 높아 저가 수주보다 수행 안정성·조달 조건으로 차별화할 상대." % (len(ap_c_risk_names), " · ".join(ap_c_risk_names)))
+    if ap_c_other_names:
+        ap_concl_parts.append("**③ 잔고·성장 보완 필요(C등급 %d곳)**: %s." % (len(ap_c_other_names), " · ".join(ap_c_other_names)))
+    if ap_unlinked_names:
+        ap_concl_parts.append("**④ 별도 관리(미연동 %d곳)**: %s(종합상사·계열 법인 등으로 단일 EPC 재무 비교표 제외)." % (len(ap_unlinked_names), " · ".join(ap_unlinked_names)))
+    B.append(("callout", " ".join(ap_concl_parts)))
 
     return B, {"meta_line": meta_line, "stamp": s["meta"]["generated_at_kst"], "total": total, "profiles": k["profiles"], "cap_n": (len(cap.get("companies") or []) if cap else 0)}
 
