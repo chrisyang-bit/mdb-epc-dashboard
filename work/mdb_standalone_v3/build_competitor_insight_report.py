@@ -934,7 +934,7 @@ def build_blocks(s, cap=None):
                 if part:
                     jv_partners[part] += 1
     B.append(("table", {
-        "head": ["연도", "재원 · 국가", "사업", "구성(리드 + 파트너)", "금액(환산)"],
+        "head": ["연도", "재원 · 국가", "사업", "구성(리드 + 파트너)", "USD 환산"],
         "rows": jv_rows,
         "cols": ["7.5%", "17%", "33.5%", "31%", "11%"],
         "num": [4],
@@ -950,7 +950,7 @@ def build_blocks(s, cap=None):
         gs_rows_tbl.append([a["y"] or "미상", a["m"], a["c"], a["p"][:70] + ("…" if len(a["p"]) > 70 else ""), a["s"],
                             usd(a["u"]) if a.get("u") is not None else "미공시", (a.get("jv") if a.get("jv") and a.get("jv") != "-" else "—")])
     B.append(("table", {
-        "head": ["연도", "재원", "국가", "사업", "세부분야", "금액(환산)", "JV 파트너"],
+        "head": ["연도", "재원", "국가", "사업", "세부분야", "USD 환산", "JV 파트너"],
         "rows": gs_rows_tbl,
         "cols": ["7%", "8%", "11%", "35%", "15%", "11%", "13%"],
         "num": [5],
