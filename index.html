@@ -2110,7 +2110,7 @@ window.__EMBEDDED_CAPABILITY_GZ__ = "H4sIAAAAAAACA+y9+3NTV5Yv/q/scoUgV+SDjqSjB/2
         <span id="diffSummary" class="hint"></span>
         <button id="btnSelectAll" class="btn-ghost btn-sm" type="button">현재 결과 전체 선택</button>
         <button id="btnListCsv" class="btn-ghost btn-sm" type="button" title="현재 필터가 적용된 발주 목록 전체를 CSV(엑셀 한글 호환)로 저장">📥 발주 목록 CSV</button>
-        <button id="btnBriefingReport" class="btn-ghost btn-sm" type="button" title="현재 필터 결과와 공고별 매칭 경쟁사 Top 3를 A4 가로 임원 브리핑 보고서(인쇄/PDF)로 미리보기">📄 브리핑 보고서 (인쇄/PDF)</button>
+        <button id="btnBriefingReport" class="btn-ghost btn-sm" type="button" title="현재 필터 결과와 공고별 매칭 경쟁사 Top 3를 A4 가로 발주 브리핑 보고서(인쇄/PDF)로 미리보기">📄 발주 브리핑 보고서</button>
         <button id="btnReportXls" class="btn-ghost btn-sm" type="button" title="현재 필터 결과를 Excel(.xls) 2시트로 저장 — 1_필터_발주목록(메모·즐겨찾기·매칭 경쟁사 Top 3) + 2_매칭_경쟁사_요약">📊 보고서 Excel (.xls)</button>
       </div>
     </div>
@@ -2309,7 +2309,8 @@ window.__EMBEDDED_CAPABILITY_GZ__ = "H4sIAAAAAAACA+y9+3NTV5Yv/q/scoUgV+SDjqSjB/2
         <div class="list-tools">
           <span id="cmpSelBadge" class="hint"></span>
           <button type="button" id="cmpCsvAwards" class="btn-ghost btn-sm cmp-list-csv" title="현재 필터의 전체 검증 낙찰 사례를 CSV로 내려받기 (UTF-8 BOM · Excel 호환)">📥 낙찰 사례 CSV</button>
-          <button type="button" id="btnCmpInsightReport" class="btn-ghost btn-sm" title="검증 낙찰 원장 전체(3,383건) 기준 경쟁사 수주 시사점 보고서를 인쇄·PDF용으로 미리보기 (현재 표 필터와 무관)">📄 수주 시사점 보고서</button>
+          <button type="button" id="btnCmpInsightReport" class="btn-ghost btn-sm" title="검증 낙찰 원장 전체(3,383건) 기준 경쟁사 수주 시사점 보고서를 인쇄·PDF용으로 미리보기 (현재 표 필터와 무관)">📄 경쟁사 수주 시사점 보고서</button>
+          <button type="button" id="btnCmpReportXls" class="btn-ghost btn-sm" title="현재 경쟁사 현황 탭 필터가 적용된 검증 낙찰 사례 + 현재 Capability 필터 기준 핵심 경쟁사 Capability + 업체별 낙찰 요약을 Excel(.xls) 3시트로 저장">📊 보고서 Excel (.xls)</button>
           <button type="button" id="cmpClearSel" class="btn-ghost btn-sm" hidden>선택 해제 ✕</button>
         </div>
       </div>
@@ -4830,7 +4831,7 @@ function openCmpInsightReport(){
     document.body.style.overflow="hidden";
     window.__LAST_CMP_INSIGHT_AT = new Date().toISOString();
   }catch(e){
-    showToast("수주 시사점 보고서를 열지 못했습니다: "+((e&&e.message)||e), 5000);
+    showToast("경쟁사 수주 시사점 보고서를 열지 못했습니다: "+((e&&e.message)||e), 5000);
   }
 }
 function closeCmpInsightReport(){
@@ -4924,6 +4925,163 @@ function exportReportXls(){
   }catch(e){
     const msg=(e && e.message) || String(e);
     showToast("보고서 Excel 생성에 실패했습니다 ("+msg+") — ‘📥 발주 목록 CSV’로 대체해 주세요.", 6000);
+    return {ok:false, error:msg};
+  }
+}
+
+/* ===== v7.1: 📊 경쟁사 현황 보고서 Excel(.xls) — 3시트 (검증 낙찰 사례 · 핵심 경쟁사 Capability · 업체별 낙찰 요약) ===== */
+function capFilterList(){
+  const L=[];
+  if(CAP_ST.grade!=="전체") L.push("등급 "+CAP_ST.grade);
+  if(CAP_ST.nat!=="전체") L.push("권역 "+CAP_ST.nat);
+  if(CAP_ST.enr!=="전체") L.push("ENR "+CAP_ST.enr);
+  if(CAP_ST.kw) L.push("검색 ‘"+String(CAP_ST.kw).slice(0,30)+"’");
+  return L;
+}
+function cmpReportFilterList(){
+  let L=[];
+  try{ L=(typeof cmpInsightActiveFilters==="function")?cmpInsightActiveFilters().slice():[]; }catch(e){ L=[]; }
+  if(CMP_ST.capCos && CMP_ST.capCos.length) L.push("Capability 업체 "+(CMP_ST.capName||CMP_ST.capCos.join(" · ")));
+  return L;
+}
+function cmpReportXlsTitleText(){
+  const aL=cmpReportFilterList();
+  const cL=capFilterList();
+  const nCap=(typeof CAP_DATA!=="undefined" && CAP_DATA && typeof capFiltered==="function")?capFiltered().length:null;
+  const capTxt=(nCap==null)?("Capability "+(cL.length?("필터: "+cL.join(" · ")):"전체")):((cL.length?("현재 Capability 필터 적용 "):("Capability 전체 "))+nCap+"개사");
+  return "현재 경쟁사 현황 탭 필터 기준 Excel(.xls) 3시트 저장 — 1_필터_검증낙찰사례("+(aL.length?("현재 필터: "+aL.join(" · ")):"전체")+") + 2_핵심경쟁사_Capability("+capTxt+") + 3_업체별_낙찰요약";
+}
+function cmpRefreshReportXlsTitle(){
+  const b=$("btnCmpReportXls");
+  if(b) b.title=cmpReportXlsTitleText();
+}
+async function exportCmpReportXls(){
+  try{
+    if(!CMP_DATA && typeof cmpLoad==="function") await cmpLoad();
+    if(!CMP_DATA) throw new Error("경쟁사 데이터가 아직 로드되지 않았습니다");
+    if(!CAP_DATA && typeof capLoad==="function"){ try{ await capLoad(); }catch(e){} }
+    const meta=(CMP_DATA.meta||{});
+    const gen=meta.generated_at_kst || todayKstStr();
+    const awardL=cmpReportFilterList();
+    const res=cmpResult().slice().sort(cmpAwardSort);
+    const totAll=(CMP_DATA.awards||[]).length;
+
+    /* ---- Sheet 1: 1_필터_검증낙찰사례 ---- */
+    const h1=["순번","연도","재원(MDB)","권역","국가","업체명(프로필)","원문 업체명","국적/그룹","JV 파트너","프로젝트명","대분류","세부분야","계약금액(원문)","USD 환산","원문 URL","비고"];
+    const w1=[34,46,76,96,120,130,180,70,110,240,84,96,170,76,190,140];
+    const rows1=[
+      {h:24, cells:[{v:"검증 낙찰 사례 — 필터 결과 "+res.length.toLocaleString()+"건 (전체 "+totAll.toLocaleString()+"건 · 데이터 기준 "+gen+" KST)",s:"title",merge:h1.length-1}]},
+      {h:18, cells:[{v:"적용 필터: "+(awardL.length?awardL.join(" · "):"전체 (필터 없음)"),s:"note",merge:h1.length-1}]},
+      h1.map(h=>({v:h,s:"hdr"}))
+    ];
+    let usdSum=0, fwN=0;
+    res.forEach((a,i)=>{
+      const prof=(a.cids||[]).map(id=>cmpCompanyLabel(id)).filter(Boolean).join(" / ");
+      if(a.u!=null) usdSum+=a.u;
+      if(a.fw) fwN++;
+      rows1.push([
+        {v:i+1,t:"Number",s:"num"}, a.y||"미상", a.m, a.r, a.c, prof, a.co, a.n, a.jv||"",
+        a.p, a.g, a.s, a.a||"",
+        (a.u==null?{v:null,s:"num"}:{v:Math.round(a.u),t:"Number",s:"num"}),
+        a.url||"", a.fw?"다년·프레임워크 총액(단건 비교 주의)":""
+      ]);
+    });
+    if(res.length){
+      rows1.push({h:18, cells:[{v:"합계 — "+res.length.toLocaleString()+"건 · USD 공시분 합계 "+cmpFmtUsd(usdSum)+(" ($"+Math.round(usdSum).toLocaleString()+")")+(fwN?(" · ⚠ 다년·프레임워크 총액 "+fwN+"건 포함"):""),s:"note",merge:h1.length-1}]});
+    }else{
+      rows1.push({h:18, cells:[{v:"조건에 맞는 검증 낙찰 사례가 없습니다.",s:"note",merge:h1.length-1}]});
+    }
+    rows1.push({h:18, cells:[{v:"※ JV·컨소시엄은 원문 표기 그대로 1건으로 계상 · USD 환산은 고정 참고환율 추정치(원문 통화는 계약금액(원문) 열) · 전체 시장점유율 아님",s:"note",merge:h1.length-1}]});
+
+    /* ---- Sheet 2: 2_핵심경쟁사_Capability (현재 Capability 필터 기준) ---- */
+    const capRows=(CAP_DATA && typeof capFiltered==="function")?capFiltered():[];
+    const capAllN=(CAP_DATA && CAP_DATA.companies)?CAP_DATA.companies.length:0;
+    const capF=capFilterList();
+    const capGen=(CAP_DATA && CAP_DATA.meta)?(CAP_DATA.meta.generated_at_kst || CAP_DATA.meta.as_of_kst || gen):gen;
+    const cv=(v)=> (v==null || v==="" || (typeof v==="number" && isNaN(v))) ? "미확인" : v;
+    const h2=["순위","종합등급","종합점수","업체명","영문명","구 사명·M&A 이력","국적","권역","상장상태(축약)","상장상태(원문)","신용등급(축약)","신용등급(원문)","연매출(USD십억)","영업이익률(%)","순이익(USD십억)","부채비율(%)","수주잔고(USD십억)","수주잔고/매출(배)","ENR 해외순위","ENR 연도","MDB 경험도(%)","MDB 경험도 판정","MDB 최근3년 건수","MDB 최근3년 금액(USD십억)","재무건전성","수주잔고 상태","수주 성장동력","점수 구성(재무/수주잔고/MDB/성장동력)","특별 리스크","규칙 자동 진단"];
+    const w2=[34,48,52,150,160,130,60,84,64,130,64,200,70,64,64,64,70,72,64,48,64,72,64,72,68,64,68,120,120,320];
+    const rows2=[
+      {h:24, cells:[{v:"핵심 경쟁사 Capability — "+capRows.length+"개사 (전체 "+capAllN+"개사 중 · "+(capF.length?"현재 Capability 필터 적용":"Capability 필터 없음(전체)")+" · 데이터 기준 "+capGen+" KST)",s:"title",merge:h2.length-1}]},
+      {h:18, cells:[{v:"적용 Capability 필터: "+(capF.length?capF.join(" · "):"전체 (필터 없음)"),s:"note",merge:h2.length-1}]},
+      h2.map(h=>({v:h,s:"hdr"}))
+    ];
+    if(!CAP_DATA){
+      rows2.push({h:18, cells:[{v:"Capability 데이터를 불러오지 못해 이 시트는 비어 있습니다.",s:"note",merge:h2.length-1}]});
+    }else{
+      capRows.forEach((c,i)=>{
+        const ss=c.subscores||{};
+        const creditShort=(typeof capCreditShort==="function")?capCreditShort(c.credit_rating):null;
+        const subTxt="재무 "+cv(ss.financial_health)+"/40 · 수주잔고 "+cv(ss.backlog)+"/25 · MDB경험도 "+cv(ss.mdb_intensity)+"/15 · 성장동력 "+cv(ss.win_momentum)+"/20";
+        rows2.push([
+          {v:i+1,t:"Number",s:"num"}, c.grade||"", (c.score==null||isNaN(c.score)?{v:"미확인",s:"num"}:{v:Number(c.score),t:"Number",s:"num"}),
+          c.name_ko||"", c.name_en||"", (c.former_names||[]).join(" / "), c.nat||"", c._natgrp||c.nat_group||"",
+          (typeof capListingShort==="function"?capListingShort(c.listing_status):cv(c.listing_status)), c.listing_status||"미확인",
+          cv(creditShort), c.credit_rating||"미확인",
+          cv(c.revenue_usd_b), cv(c.operating_margin_pct), cv(c.net_income_usd_b), cv(c.debt_to_equity_pct),
+          cv(c.backlog_usd_b), cv(c.backlog_to_revenue), cv(c.enr_intl_rank), cv(c.enr_year),
+          cv(c.mdb_intensity_pct), cv(c.mdb_intensity_tag), cv(c.mdb_recent3_count), cv(c.mdb_recent3_usd_b),
+          cv(c.financial_health), cv(c.backlog_status), cv(c.win_momentum), subTxt,
+          (c.risk_flags&&c.risk_flags.length)?c.risk_flags.join(" · "):"", c.diagnosis||""
+        ]);
+      });
+      rows2.push({h:18, cells:[{v:"※ Capability 점수·등급은 analyze_capability.py 규칙 기반 자동 산출(재무 건전성 40 + 수주잔고 25 + MDB 경험도 15 + 수주 성장동력 20) · 미확인 항목은 추정 없이 ‘미확인’",s:"note",merge:h2.length-1}]});
+    }
+
+    /* ---- Sheet 3: 3_업체별_낙찰요약 (현재 필터된 검증 낙찰 사례 기준) ---- */
+    const agg={};
+    res.forEach(a=>{
+      const cids=(a.cids||[]).filter(Boolean);
+      const add=(key,init)=>{
+        const r=agg[key]||(agg[key]=Object.assign({name:"",kind:"",natgrp:"",n:0,usd:0,year:"",fw:0,mdbs:{},regs:{},subs:{}},init));
+        r.n++; if(a.u!=null) r.usd+=a.u; if(a.fw) r.fw++;
+        if(String(a.y||"")>String(r.year||"")) r.year=a.y||"";
+        if(a.m) r.mdbs[a.m]=(r.mdbs[a.m]||0)+1;
+        if(a.r) r.regs[a.r]=(r.regs[a.r]||0)+1;
+        if(a.s) r.subs[a.s]=(r.subs[a.s]||0)+1;
+      };
+      if(cids.length){
+        cids.forEach(id=>{ const c=CMP_DATA.byId[id]||null; add("P:"+id, {name:(c&&(c.short||c.name))||id, kind:"프로필 업체", natgrp:c?((c.nat||"")+(c.grp?(" · "+c.grp):"")):""}); });
+      }else{
+        add("R:"+String(a.co||"미확인"), {name:a.co||"미확인", kind:"원장 업체명(프로필 미등재)", natgrp:a.n||""});
+      }
+    });
+    const top3=(o)=>Object.entries(o||{}).sort((x,y)=>y[1]-x[1]||String(x[0]).localeCompare(String(y[0]),"ko")).slice(0,3).map(([k,v])=>k+" "+v).join(" · ");
+    const agList=Object.values(agg).sort((a,b)=> b.n-a.n || b.usd-a.usd || String(a.name).localeCompare(String(b.name),"ko"));
+    const h3=["순위","업체명","구분","국적/그룹","낙찰 건수","USD 환산 합계(공시분)","최근 연도","다년·프레임워크 건수","주요 재원 Top 3","주요 권역 Top 3","주요 세부분야 Top 3"];
+    const w3=[34,200,150,120,68,110,56,90,170,150,170];
+    const rows3=[
+      {h:24, cells:[{v:"업체별 낙찰 요약 — 필터 결과 "+res.length.toLocaleString()+"건 기준 · "+agList.length.toLocaleString()+"개 업체",s:"title",merge:h3.length-1}]},
+      {h:18, cells:[{v:"적용 필터: "+(awardL.length?awardL.join(" · "):"전체 (필터 없음)")+" · 데이터 기준 "+gen+" KST",s:"note",merge:h3.length-1}]},
+      h3.map(h=>({v:h,s:"hdr"}))
+    ];
+    agList.forEach((a,i)=>{
+      rows3.push([{v:i+1,t:"Number",s:"num"}, a.name, a.kind, a.natgrp, {v:a.n,t:"Number",s:"num"}, {v:Math.round(a.usd),t:"Number",s:"num"}, a.year||"", {v:a.fw,t:"Number",s:"num"}, top3(a.mdbs), top3(a.regs), top3(a.subs)]);
+    });
+    if(!agList.length) rows3.push({h:18, cells:[{v:"조건에 맞는 검증 낙찰 사례가 없습니다.",s:"note",merge:h3.length-1}]});
+    rows3.push({h:18, cells:[{v:"※ JV·컨소시엄 낙찰은 참여 프로필 업체 각각에 계상(양사 계상) — 업체별 건수 합은 필터 건수보다 클 수 있음 · USD는 공시분만 합산(다년·프레임워크 총액 포함)",s:"note",merge:h3.length-1}]});
+
+    const workbook='<?xml version="1.0" encoding="UTF-8"?>\n<?mso-application progid="Excel.Sheet"?>\n'+
+      '<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet" xmlns:html="http://www.w3.org/TR/REC-html40">'+
+      reportXlsStyles()+
+      sheetXml("1_필터_검증낙찰사례", w1, rows1, 3)+
+      sheetXml("2_핵심경쟁사_Capability", w2, rows2, 3)+
+      sheetXml("3_업체별_낙찰요약", w3, rows3, 3)+
+      '</Workbook>';
+    const blob=new Blob(["\uFEFF"+workbook],{type:"application/vnd.ms-excel;charset=utf-8"});
+    const url=URL.createObjectURL(blob);
+    const fn="MDB_경쟁사현황_보고서_"+todayKstStr()+".xls";
+    const a=document.createElement("a"); a.href=url; a.download=fn; a.style.display="none";
+    document.body.appendChild(a); a.click();
+    setTimeout(()=>{ try{a.remove();}catch(e){} try{URL.revokeObjectURL(url);}catch(e){} }, 4000);
+    const capN=CAP_DATA?capRows.length:0;
+    const capState=CAP_DATA ? (capF.length?("현재 Capability 필터 적용 "+capN+"개사"):("Capability 전체 "+capN+"개사")) : "Capability 미로드";
+    window.__LAST_CMP_REPORT_XLS={filename:fn, bytes:workbook.length, awards:res.length, capRows:capN, capFiltered:!!capF.length, capAll:capAllN, companies:agList.length, sheets:3};
+    showToast("📊 경쟁사 보고서 Excel 저장 완료 · 낙찰 "+res.length.toLocaleString()+"건 · "+capState+" · 3개 시트", 3800);
+    return {ok:true, filename:fn, bytes:workbook.length, awards:res.length, capRows:capN, companies:agList.length, sheets:3};
+  }catch(e){
+    const msg=(e && e.message) || String(e);
+    showToast("경쟁사 보고서 Excel 생성에 실패했습니다 ("+msg+") — ‘📥 낙찰 사례 CSV’로 대체해 주세요.", 6000);
     return {ok:false, error:msg};
   }
 }
@@ -6691,6 +6849,7 @@ function renderCompetitors(){
   cmpRenderMatrix();
   cmpRenderAwards();
   if(typeof capRender==="function") capRender();   // v5.0: 🏭 핵심 경쟁사 Capability 카드
+  if(typeof cmpRefreshReportXlsTitle==="function") cmpRefreshReportXlsTitle();   // v7.1: 경쟁사 보고서 Excel 버튼 툴팁(현재 필터 기준)
 }
 function renderCompetitorsIfVisible(){
   if(PM.view!=="competitors") return;
@@ -6796,6 +6955,8 @@ function wireCompetitorEvents(){
   const csvM=$("cmpCsvMatrix"); if(csvM) csvM.addEventListener("click", exportCmpMatrixCsv);
   const csvA=$("cmpCsvAwards"); if(csvA) csvA.addEventListener("click", exportCmpAwardsCsv);
   const insBtn=$("btnCmpInsightReport"); if(insBtn) insBtn.addEventListener("click", openCmpInsightReport);
+  const rxBtn=$("btnCmpReportXls"); if(rxBtn) rxBtn.addEventListener("click", exportCmpReportXls);   // v7.1: 경쟁사 현황 보고서 Excel(.xls)
+  if(typeof cmpRefreshReportXlsTitle==="function") cmpRefreshReportXlsTitle();
   const insPrint=$("btnCmpInsightPrint"); if(insPrint) insPrint.addEventListener("click", printCmpInsightReport);
   const insClose=$("btnCmpInsightClose"); if(insClose) insClose.addEventListener("click", closeCmpInsightReport);
   const insBack=$("cmpInsightBack"); if(insBack) insBack.addEventListener("click", closeCmpInsightReport);
@@ -7216,6 +7377,7 @@ function capRender(){
   }
   capRenderNotes();
   capRenderArchive();
+  if(typeof cmpRefreshReportXlsTitle==="function") cmpRefreshReportXlsTitle();   // v7.1: Capability 필터 상태를 Excel 버튼 툴팁에 반영
   if(!tbl) return;
   if(!rows.length){
     tbl.innerHTML = '<tbody><tr><td style="padding:14px" class="hint">조건에 맞는 업체가 없습니다. 등급·국적 필터를 바꿔 보세요.</td></tr></tbody>';
