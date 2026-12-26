@@ -1,6 +1,6 @@
 {
  "meta": {
-  "title": "MDB·EDCF 경쟁사 재무·역량(Capability) 원천 데이터 — 핵심 경쟁사 253개사 (v6.5.1 · 12개 권역 · 아카이브 215개사 별도 보존)",
+  "title": "MDB·EDCF 경쟁사 재무·역량(Capability) 원천 데이터 — 핵심 경쟁사 293개사 (v7.0 · 12개 권역 · 아카이브 201개사 별도 보존)",
   "as_of_kst": "2026-12-26",
   "ledger_file": "work/mdb_standalone_v3/competitors.json",
   "fx_rates_per_usd": {
@@ -76,7 +76,21 @@
    "TWD": 33.032038,
    "HKD": 7.838094,
    "ETB": 161.25747,
-   "ILS": 3.30054
+   "ILS": 3.30054,
+   "TND": 3.106803,
+   "DZD": 140.042076,
+   "LYD": 6.545295,
+   "AOA": 927.339221,
+   "GHS": 12.054025,
+   "XAF": 612.83962,
+   "PLN": 4.134797,
+   "CLP": 1013.416145,
+   "OMR": 0.384497,
+   "BHD": 0.376,
+   "JOD": 0.709,
+   "GEL": 2.585852,
+   "AMD": 356.953418,
+   "MKD": 57.34266
   },
   "fx_source": "exchangerate-api.com open.er-api.com/v6/latest/USD. 기존 6개 통화(KRW·JPY·CNY·INR·EUR·IDR)는 time_last_update_utc 2026-12-24 00:02:31 UTC 스냅샷 유지, v5.1 신규 통화(USD·TRY·EGP·AED·SAR·MXN·PEN·COP·VND·UZS·AUD·ZAR)는 2026-12-25 00:02:31 UTC 스냅샷. 모든 USD 환산은 이 환율을 일관 적용.; v5.2 신규 통화(NZD·MYR·THB·PHP·NGN·MAD·BRL)는 2026-12-25 00:02:31 UTC 스냅샷.; v5.3 신규 통화(RSD·UAH·KZT·AZN·GBP·SEK)는 2026-12-25 00:02:31 UTC 스냅샷.; v5.5 신규 통화(CAD·CHF)는 2026-12-25 00:02:31 UTC 스냅샷.; v5.7 신규 통화(LKR·BDT·PKR·NPR·BTN·SGD·KHR·MMK·BND·LAK)는 2026-12-25 00:02:31 UTC 스냅샷.; v6.5 신규 통화 ILS 3.30054는 open.er-api.com 2026-12-25 00:02:31 UTC 스냅샷(time_last_update_utc, 기존 v5.1+ 통화와 같은 시각).",
   "fiscal_year_convention": "기업별 최신 결산 기준. 한국·중국·튀르키예·이태리·중동·중남미·베트남(PC1·FCN·TV2)·우즈베키스탄은 FY2025(2025-12-31), 일본·인도는 FY2026/3(2026-03-31) 또는 FY2025/12(다케나카), 유럽은 FY2025(2025-12-31), 베트남 Coteccons는 FY2026(2026-06-30 결산), 남아공은 WBHO·Aveng FY2026(2026-06-30)·Raubex FY2026(2026-02-28). 각 기업 fiscal_period에 명시. v5.7 신규: 인도·스리랑카 FY2026(2026-03-31 결산), 방글라데시 Mir Akhter FY2025(2025-06-30), 동남아 상장사는 대부분 FY2025(2025-12-31), 말레이시아 YTL·싱가포르 Lum Chang은 FY2026(2026-06-30), 태국·필리핀·인도네시아·베트남은 FY2025(2025-12-31). 각 기업 fiscal_period에 명시.",
@@ -248,6 +262,10 @@
    {
     "name": "모리셔스 — Gamma Civic Ltd (SEM: GCL)",
     "reason": "상장 복합그룹이지만 건설(Contracting) 매출이 47%(MUR 3.87bn/8.16bn)이고 복권·시멘트·호텔 등 비건설이 과반 → EPC 비교 대상 아님(제외)."
+   },
+   {
+    "name": "Dangote Projects Limited (나이지리아 · Dangote Industries 100% 자회사)",
+    "reason": "[v6.7] 등재 의미 없음 — capability_data.json(EPC 경쟁사 재무·역량 원장)에 넣지 않는다. — 캡티브(그룹 내부 전용) 시공·EPC 관리 조직으로 그룹 밖 제3자·MDB EPC 입찰 실적 없음, 독립 감사재무 비공개 → EPC 경쟁사 비교 대상 아님. (원문 근거: Dangote Group의 시공은 Dangote Industries Limited(DIL) 100% 비상장 자회사 'Dangote Projects Limited'(RC 1442588, 2017-10-04 설립)가 맡는 캡티브(내부 전용) 시공·EPC 관리 조직이다. 자체 정유·비료·시멘트·사옥 공사 전용으로 장비 6,50)"
    }
   ],
   "v52_notes": "v5.2: 49개사 → 64개사(+15) — 오세아니아 4(Worley·Monadelphous·Downer EDI·Fletcher Building), 동남아 5(Gamuda·IJM·Ch. Karnchang·DMCI Holdings·Adhi Karya), 유럽 3(Mota-Engil·ACS Group·Bouygues), 아프리카 2(Julius Berger Nigeria·TGCC), 중남미 1(Odebrecht Engenharia e Construção — 회생 종결·비교 제한으로 N/A 등재). CIS 추가 없음(제외 사유 meta.excluded_candidates).",
@@ -346,6 +364,127 @@
    "cn_shanghai_urban_construction",
    "it_ghella",
    "tr_nurol_construction_trading"
+  ],
+  "v70_notes": "v7.0 병합: 독립 조사 배치 5개에서 upgrade_eligible 기업 52개사 병합 · 아카이브 복원 26개사. 신규 환율 14개 통화 추가(AMD, AOA, BHD, CLP, DZD, GEL, GHS, JOD, LYD, MKD, OMR, PLN, TND, XAF). 3대 감사재무(revenue·operating_margin·debt_to_equity) 미달 1건 제외.",
+  "v70_fx_added": {
+   "TND": 3.106803,
+   "DZD": 140.042076,
+   "LYD": 6.545295,
+   "AOA": 927.339221,
+   "GHS": 12.054025,
+   "XAF": 612.83962,
+   "PLN": 4.134797,
+   "CLP": 1013.416145,
+   "OMR": 0.384497,
+   "BHD": 0.376,
+   "JOD": 0.709,
+   "GEL": 2.585852,
+   "AMD": 356.953418,
+   "MKD": 57.34266
+  },
+  "v70_merged": [
+   "am_dorozhnik_a",
+   "ao_griner",
+   "bh_nass",
+   "cl_besalco",
+   "cl_echeverria_izquierdo",
+   "cl_ingevec",
+   "cl_moller_mpc",
+   "cl_salfacorp",
+   "cn_anhui_construction_engineering",
+   "cn_beijing_construction_engineering",
+   "cn_china_aluminum_international",
+   "cn_china_nerin_engineering",
+   "cn_china_nonferrous_metal",
+   "cn_china_nuclear_eng",
+   "cn_china_wu_yi",
+   "cn_hebei_construction",
+   "cn_hunan_construction_investment",
+   "cn_jereh_oil_gas",
+   "cn_jiangxi_construction_engineering",
+   "cn_long_jian_road",
+   "cn_shaanxi_construction_engineering",
+   "cn_shanghai_construction",
+   "cn_shanxi_construction_investment",
+   "cn_shenyang_yuanda_aluminum",
+   "cn_sichuan_road_bridge",
+   "cn_sinopec_zhongyuan_petroleum",
+   "cn_sinosteel_equipment_engineering",
+   "cn_xpcc_construction_engineering",
+   "cn_yunnan_const_invest",
+   "cn_zhejiang_communications_constr",
+   "hu_duna_aszfalt",
+   "hu_epduferr",
+   "ma_jet_contractors",
+   "ma_sgtm",
+   "mk_granit",
+   "ng_ronchess",
+   "om_galfar",
+   "om_oneic",
+   "pl_budimex",
+   "pl_erbud",
+   "pl_mirbud",
+   "pl_polimex_mostostal",
+   "pl_torpol",
+   "pl_trakcja",
+   "pl_unibep",
+   "pl_zue",
+   "pt_conduril",
+   "ro_napoca",
+   "ro_simtel",
+   "sk_vahostav",
+   "tn_steg_is",
+   "tr_gap_yatirim"
+  ],
+  "v70_restored": [
+   "cl_salfacorp",
+   "cn_anhui_construction_engineering",
+   "cn_beijing_construction_engineering",
+   "cn_china_aluminum_international",
+   "cn_china_nerin_engineering",
+   "cn_china_nonferrous_metal",
+   "cn_china_nuclear_eng",
+   "cn_china_wu_yi",
+   "cn_hebei_construction",
+   "cn_hunan_construction_investment",
+   "cn_jereh_oil_gas",
+   "cn_jiangxi_construction_engineering",
+   "cn_long_jian_road",
+   "cn_shaanxi_construction_engineering",
+   "cn_shanghai_construction",
+   "cn_shanxi_construction_investment",
+   "cn_shenyang_yuanda_aluminum",
+   "cn_sichuan_road_bridge",
+   "cn_sinopec_zhongyuan_petroleum",
+   "cn_sinosteel_equipment_engineering",
+   "cn_xpcc_construction_engineering",
+   "cn_yunnan_const_invest",
+   "cn_zhejiang_communications_constr",
+   "hu_duna_aszfalt",
+   "sk_vahostav",
+   "tr_gap_yatirim"
+  ],
+  "v70_skipped": [
+   {
+    "id": "cn_china_general_technology",
+    "name": "中国通用技术",
+    "reason": "3대 감사재무 미달 — operating_income(영업이익률) 미확인"
+   }
+  ],
+  "v70_gate_notes": "품질 게이트(v7.0): 전체 305개사 스캔 → 통과 규칙 [감사재무 3항목 + (연매출 ≥ $100M OR ENR 등재 OR MDB 원장 낙찰 ≥ 1건)]. 기준 미달 12개사 아카이브 이동: am_dorozhnik_a, ar_ieb, bd_mirakhter, et_ecwc, hu_epduferr, kz_kazstroyservice, ng_ronchess, ro_napoca, rs_energoprojekt, rs_jedinstvo, vn_tv2, zw_masimba. 화이트리스트 3개사(D등급 유지): br_odebrecht, sa_sbg, ar_techint.",
+  "v70_gate_moved": [
+   "am_dorozhnik_a",
+   "ar_ieb",
+   "bd_mirakhter",
+   "et_ecwc",
+   "hu_epduferr",
+   "kz_kazstroyservice",
+   "ng_ronchess",
+   "ro_napoca",
+   "rs_energoprojekt",
+   "rs_jedinstvo",
+   "vn_tv2",
+   "zw_masimba"
   ]
  },
  "companies": [
@@ -2038,97 +2177,6 @@
    "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
    "enr_prev_rank": 3,
    "enr_prev_year": 2025
-  },
-  {
-   "id": "rs_energoprojekt",
-   "profile_ids": [],
-   "name_ko": "Energoprojekt Holding",
-   "name_en": "Energoprojekt Holding a.d. Beograd",
-   "nat": "세르비아",
-   "listing_status": "상장",
-   "listing_detail": "BELEX(베오그라드): ENHL — Open Market(2022-12-19 상장, 2026년 squeeze-out 추진)",
-   "fiscal_period": "FY2025 (2025-01~2025-12 / 2025-12-31 결산 · 감사)",
-   "currency": "RSD",
-   "local_b": {
-    "revenue": 9.958481,
-    "operating_income": 1.507636,
-    "net_income": 1.312839,
-    "total_liabilities": 8.362119,
-    "total_equity": 18.845625,
-    "backlog": null
-   },
-   "debt_to_equity_pct_reported": 44.4,
-   "backlog_basis": "미확인 — FY2025 연차보고서에 결산일 수주잔고 절대액 미공시. 2025-06-30 반기보고서 기준 시스템 전체 잔여 계약 약 €163M(국내 26M·해외 137M)만 확인.",
-   "operating_margin_basis": "POSLOVNI DOBITAK(영업이익) 1,507,636천 RSD ÷ POSLOVNI PRIHODI(영업수익) 9,958,481천 RSD — 15.14% (총수익 12,168,792에는 금융수익 1,637,225 포함; 2025 순이익 1,312,839, 지배 1,268,489)",
-   "credit_rating": null,
-   "missing_fields": {
-    "backlog": "미확인 — FY2025 연차보고서에 결산일 잔여 수주잔고 미공시(2025-06-30 반기 €163M만 확인)",
-    "credit_rating": "미확인 — 확인된 발행사 신용등급 없음"
-   },
-   "sources": [
-    {
-     "label": "Energoprojekt Holding 2025 연결 연차보고서(감사 재무제표·사업보고서)",
-     "url": "https://www.energoprojekt.rs/wp-content/uploads//2026/06/ENHL-Godisnji-konsolidovani-izvestaj-za-2025.-godinu-izmenjeni.pdf"
-    },
-    {
-     "label": "Energoprojekt Holding 투자자 페이지(2025 결산 공시)",
-     "url": "https://www.energoprojekt.rs/investitori/"
-    },
-    {
-     "label": "Biznis.rs — Energoprojekt 2025 연결 실적(총수익 12.18B·순이익 1.31B RSD)",
-     "url": "https://biznis.rs/vesti/srbija/profit-energoprojekta-nizi-za-70-odsto-osnovno-poslovanje-u-cistom-gubitku/"
-    }
-   ],
-   "notes": "세르비아 대표 EPC·엔지니어링 그룹(수력·발전·산업플랜트·도로·건축). FY2025 연결: 영업수익 9.96B RSD(−1.2%), 영업이익 1.51B(2024 영업손실 48M), 순이익 1.31B RSD(2024 23M). 총자산 27.21B·자본 18.85B·부채 8.36B(부채비율 44.4%), 순현금 3.15B. 2025-06 반기 기준 시스템 잔여 계약 €163M. 2026년 상반기에는 국내매출 급감으로 순이익 70% 감소(−). ENR 2026년판 250위권 밖(전년 2025년판 245위).",
-   "backlog_revenue_basis_local_b": null,
-   "enr_intl_rank": null,
-   "enr_year": 2026,
-   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
-   "nat_group": "유럽",
-   "enr_prev_rank": 245,
-   "enr_prev_year": 2025
-  },
-  {
-   "id": "rs_jedinstvo",
-   "profile_ids": [],
-   "name_ko": "MPP Jedinstvo",
-   "name_en": "MPP Jedinstvo a.d. Sevojno",
-   "nat": "세르비아",
-   "listing_status": "상장",
-   "listing_detail": "BELEX(베오그라드): JESV",
-   "fiscal_period": "FY2025 (2025-01~2025-12 / 2025-12-31 결산 · 연결 감사)",
-   "currency": "RSD",
-   "local_b": {
-    "revenue": 8.073974,
-    "operating_income": 0.385166,
-    "net_income": 0.259441,
-    "total_liabilities": 5.478601,
-    "total_equity": 4.815797,
-    "backlog": 14.142
-   },
-   "debt_to_equity_pct_reported": 113.8,
-   "backlog_basis": "2026년 초 회사 발표 기준 잔여 수행 계약 약 €120M(수주 추진 중 €45M 별도) — Biznis.rs 2026-04-24 보도 인용. RSD 환산은 교차환율(RSD 110.1030/USD ÷ EUR 0.9343/USD = 117.85 RSD/EUR) 적용 → RSD 14.142B.",
-   "operating_margin_basis": "POSLOVNI DOBITAK(영업이익) 385,166천 RSD ÷ POSLOVNI PRIHODI(영업수익) 8,073,974천 RSD — 4.77% (순이익 259,441·지배 250,641)",
-   "credit_rating": null,
-   "missing_fields": {
-    "credit_rating": "미확인 — 확인된 발행사 신용등급 없음"
-   },
-   "sources": [
-    {
-     "label": "MPP Jedinstvo 2025 연결 감사보고서(재무상태표·손익계산서)",
-     "url": "https://mppjedinstvo.co.rs/rs/wp-content/uploads/sites/2/2026/04/Jedinstvo-ad-Sevojno-FY-2025.-kons._compressed.pdf"
-    },
-    {
-     "label": "Biznis.rs — Jedinstvo 2025 실적·잔여 계약 €120M(2026-04-24)",
-     "url": "https://biznis.rs/novac/rast-prihoda-i-dobiti-za-montazno-preduzece-jedinstvo-iz-sevojna/"
-    }
-   ],
-   "notes": "세르비아 산업설비·에너지·인프라 시공(MEP·플랜트·강구조). FY2025 연결: 영업수익 8.07B RSD(+7.1%), 영업이익 385M(전년 100M), 순이익 259M(+306%). 국내 비중 95%. 총자산 10.29B·자본 4.82B·부채 5.48B(부채비율 113.8%), 현금 1.30B vs 금융부채 0.3B. 2026년 초 잔여 계약 약 €120M, 2026년 매출 약 50% 증가 기대(회사 전망).",
-   "backlog_revenue_basis_local_b": null,
-   "enr_intl_rank": null,
-   "enr_year": null,
-   "enr_source_url": null,
-   "nat_group": "유럽"
   },
   {
    "id": "es_ohla",
@@ -4060,52 +4108,6 @@
    "enr_source_url": null
   },
   {
-   "id": "vn_tv2",
-   "profile_ids": [],
-   "name_ko": "PECC2",
-   "name_en": "Power Engineering Consulting Joint Stock Company 2 (PECC2)",
-   "nat": "베트남",
-   "listing_status": "상장",
-   "listing_detail": "HOSE: TV2 (EVN 51.26% 지배)",
-   "fiscal_period": "FY2025",
-   "currency": "VND",
-   "local_b": {
-    "revenue": 1334.592,
-    "operating_income": 51.612,
-    "net_income": 94.636,
-    "total_liabilities": 1703.993,
-    "total_equity": 1275.879,
-    "backlog": null
-   },
-   "debt_to_equity_pct_reported": 133.6,
-   "backlog_basis": "결산일(2025-12-31) 수주잔고 미공시. 2026-06 주주총회에서 EPC 백로그 약 VND 10,000B 공시(시점 상이) → 미확인 처리.",
-   "operating_margin_basis": "VAS 영업이익 VND 51,612M(매출총이익 198,825M − 판관비 147,213M; 금융수익 별도) / 매출 1,334,592M — 3.87%",
-   "credit_rating": "무등급(확인된 발행사 신용등급 없음)",
-   "missing_fields": {
-    "backlog": "미확인"
-   },
-   "sources": [
-    {
-     "label": "PECC2 — Báo cáo thường niên 2025",
-     "url": "https://static2.vietstock.vn/vietstock/2026/4/23/20260418___tv2___link_to_annual_report_2025.pdf"
-    },
-    {
-     "label": "TV2 연결 재무상태표(2025) — S&P Global Market Intelligence 집계",
-     "url": "https://stockanalysis.com/quote/hose/TV2/financials/balance-sheet/"
-    },
-    {
-     "label": "FISC — TV2 ĐHCĐ 2026 (EPC 백로그 VND 10,000B 공시)",
-     "url": "https://fisc.vn/co-hoi-dau-tu/dhcd-tv2-tro-lai-duong-dua-p29057.html"
-    }
-   ],
-   "notes": "EVN 자회사(51.26%) 전력 엔지니어링·EPC·O&M. 매출 VND 1,334.6B(보합), 영업이익 51.6B, 순이익 94.6B(+25%). 2025년 하반기 Ô Môn IV(컨소시엄)·Yên Bái/Tuyên Quang 바이오매스·Tân Thuận 풍력 EPC 수주 → 2026년부터 EPC 매출 본격화.",
-   "backlog_revenue_basis_local_b": null,
-   "nat_group": "동서남아시아",
-   "enr_intl_rank": null,
-   "enr_year": null,
-   "enr_source_url": null
-  },
-  {
    "id": "my_gamuda",
    "profile_ids": [],
    "name_ko": "Gamuda",
@@ -4425,53 +4427,6 @@
     }
    ],
    "notes": "우크라이나 최대 도로·교량 시공사(13년 연속 건설 매출 1위, 오데사). FY2025 순매출 ₴10.20B(−23%, 2024 ₴13.20B 기록 후 감소), 영업이익 ₴715M(7.0%), 순이익 ₴390M(2024 ₴1.19B). 총자산 ₴15.30B·자본 ₴4.20B·부채 ₴11.10B(부채비율 264.5%), 현금 ₴6.54B. EBRD 자금 M-09 도로 공사(2025, $54M) 낙찰. 낙찰 원장 프로필 c39.",
-   "backlog_revenue_basis_local_b": null,
-   "enr_intl_rank": null,
-   "enr_year": null,
-   "enr_source_url": null,
-   "nat_group": "CIS"
-  },
-  {
-   "id": "kz_kazstroyservice",
-   "profile_ids": [],
-   "name_ko": "KazStroyService",
-   "name_en": "OGCC KazStroyService JSC (АО «НГСК КазСтройСервис»)",
-   "nat": "카자흐스탄",
-   "listing_status": "비상장",
-   "listing_detail": "비상장 JSC(BIN 010740001371 · KASE 상장 없음)",
-   "fiscal_period": "FY2025 (2025-01~2025-12 / 2025-12-31 결산 · 재무보고예탁원(DFO) 공시)",
-   "currency": "KZT",
-   "local_b": {
-    "revenue": 17.1,
-    "operating_income": -3.8,
-    "net_income": -21.6,
-    "total_liabilities": 112.2,
-    "total_equity": 3.7,
-    "backlog": null
-   },
-   "debt_to_equity_pct_reported": 3032.4,
-   "backlog_basis": null,
-   "operating_margin_basis": "Операционная прибыль(영업손익) −₸3.8B ÷ 매출 ₸17.1B — −22.2% (총이익 −₸0.35B, 순손실 −₸21.6B)",
-   "credit_rating": null,
-   "missing_fields": {
-    "backlog": "미확인 — DFO 공시에 수주잔고 항목 없음",
-    "credit_rating": "미확인 — 확인된 유효 신용등급 없음(과거 등급은 철회된 것으로 확인)"
-   },
-   "sources": [
-    {
-     "label": "DFO(재무보고예탁원) opi.dfo.kz — АО «НГСК КазСтройСервис» 2025 재무 요약(매출 17.1B·순손실 21.6B·자산 115.9B·자본 3.7B)",
-     "url": "https://opi.dfo.kz/ru/opi/list/278746085126000000/view"
-    },
-    {
-     "label": "manualeconomy.kz — 「КазСтройСервис」 2025년 순손실 21.6B 텡게(2026-08-19)",
-     "url": "https://manualeconomy.kz/kazstroj-servis-poluchila-ubytok-bolee-20-mlrd-tenge-za-2025-god/"
-    },
-    {
-     "label": "Kursiv — KSS 2024년 실적(매출 9.2B·순손실 3.7B, 계속기업 불확실성)",
-     "url": "https://kz.kursiv.media/2025-08-21/fvfv-ubytki-kazstroyservisa-vyrosli-v-poltora-raza/"
-    }
-   ],
-   "notes": "카자흐스탄 대표 석유·가스·발전 산업플랜트 EPC(테나르·휴스턴 계열 고객; 태국·인도·사우디 지사 보유). FY2025 매출 ₸17.1B(+86.8%), 영업손익 −₸3.8B, 순손실 −₸21.6B — 총자산 ₸115.9B·자본 ₸3.7B·부채 ₸112.2B(부채비율 3,032%). Halyk Bank 대출 만기 2026-07 연장, 관계사·주주 재정지원 의존 — 계속기업 불확실성 명시. 2021년 매출 ₸57B → 2024 ₸9.2B 급감.",
    "backlog_revenue_basis_local_b": null,
    "enr_intl_rank": null,
    "enr_year": null,
@@ -7841,51 +7796,6 @@
    "nat_group": "동서남아시아"
   },
   {
-   "id": "bd_mirakhter",
-   "name_ko": "Mir Akhter Hossain",
-   "name_en": "Mir Akhter Hossain Limited",
-   "nat": "방글라데시",
-   "listing_status": "상장",
-   "listing_detail": "DSE: MIRAKHTER (2021 상장, 회계연도 6월 말)",
-   "fiscal_period": "FY2025 (2024-07~2025-06 / 2025-06-30 결산 · 감사)",
-   "currency": "BDT",
-   "local_b": {
-    "revenue": 1.3396,
-    "operating_income": 0.2657,
-    "net_income": 0.2074,
-    "total_liabilities": 20.9238,
-    "total_equity": 6.2205,
-    "backlog": null
-   },
-   "debt_to_equity_pct_reported": 336.4,
-   "operating_margin_basis": "Operating profit BDT 26.57 crore ÷ Sales BDT 133.96 crore — 19.83% (공제 전 매출기준)",
-   "credit_rating": null,
-   "missing_fields": {
-    "credit_rating": "미확인 — 확인된 발행사 신용등급 없음",
-    "backlog": "미확인 — 수주잔고 총액 미확인(이번 조사)"
-   },
-   "sources": [
-    {
-     "label": "Mir Akhter Hossain — Audited Financial Statements FY2025 (DSE 공시)",
-     "url": "https://mirakhter.com/investors/financial-reports/"
-    },
-    {
-     "label": "amarstock — MIRAKHTER FY2025 손익·재무상태표",
-     "url": "https://www.amarstock.com/stock/MIRAKHTER"
-    }
-   ],
-   "notes": "방글라데시 상장 EPC(도로·교량·건축). FY2025 매출 BDT 133.96 crore(전년 268.74 crore, −50%), 영업이익 26.57 crore(19.83%), 순이익 20.74 crore(합작법인 지분 이익 18.47 crore 포함). 총자산 271.44 crore·자본 62.21 crore → 부채 209.24 crore(부채비율 336.4%).",
-   "profile_ids": [],
-   "backlog_revenue_basis_local_b": null,
-   "backlog_basis": null,
-   "enr_intl_rank": null,
-   "enr_year": null,
-   "enr_source_url": null,
-   "source_note": null,
-   "former_names": [],
-   "nat_group": "동서남아시아"
-  },
-  {
    "id": "sg_keppel",
    "name_ko": "Keppel",
    "name_en": "Keppel Ltd.",
@@ -10560,56 +10470,6 @@
    "former_names": []
   },
   {
-   "id": "ar_ieb",
-   "profile_ids": [],
-   "name_ko": "IEB Construcciones (구 Dycasa)",
-   "name_en": "IEB Construcciones S.A. (ex Dycasa S.A.)",
-   "nat": "아르헨티나",
-   "listing_status": "상장",
-   "listing_detail": "BYMA(CNV 공개회사, acciones Clase B 상장) — 최대주주 Inversora Mercedes S.A.(Grupo IEB)",
-   "fiscal_period": "FY2025 (2025-12-31, 감사 재무·moneda homogénea 2026-03 기준 불변가치 ARS)",
-   "currency": "ARS",
-   "local_b": {
-    "revenue": 22.198,
-    "operating_income": 4.562,
-    "net_income": 4.871,
-    "total_liabilities": 32.415,
-    "total_equity": 45.027,
-    "backlog": 467.117
-   },
-   "debt_to_equity_pct_reported": 72.0,
-   "backlog_revenue_basis_local_b": null,
-   "backlog_basis": "Moody's Local Figure 8(2026-06): 2026–2028 contracted 잔고 합계 ARS 467,117M — Puerto Nizuc 142,820·Redes Cloacas 104,571·Viaducto 53,317·Probiar 26,203·Otros 140,206(그룹 관련 56.8%). 2025 매출의 21.0배(매출 저점 대비 과밀).",
-   "operating_margin_basis": "EBIT ARS 4,562M / Ventas netas ARS 22,198M — 20.55% (EBITDA ARS 5,002M, 22.5%; Moody's Local 조정 전 감사 재무 기준·moneda homogénea 2026-03)",
-   "credit_rating": "BB+.ar (Moody's Local Argentina, 2026-07-29, Stable) — 외화 단기 ML B.ar",
-   "missing_fields": {},
-   "sources": [
-    {
-     "label": "Moody's Local Argentina — IEB Construcciones S.A. calificación BB+.ar (2026-07-29, 감사재무 인용)",
-     "url": "https://moodyslocal.com.ar/wp-content/uploads/2026/07/MLAR_Informe-IEBC-29.07.2026.pdf"
-    },
-    {
-     "label": "La Nación — Dragados se desprende de Dycasa (2024-10-24)",
-     "url": "https://www.lanacion.com.ar/economia/negocios/la-espanola-dragados-se-desprende-de-una-de-las-principales-contratistas-de-obra-publica-nid24102024/"
-    },
-    {
-     "label": "Tavarone Rovelli Salim Miani — OPA IEB Construcciones (ex DYCASA) cambio de control",
-     "url": "https://tavarone.com/category/transacciones/fusiones-y-adquisiciones-2/page/2/"
-    }
-   ],
-   "notes": "1968년 설립, ACS(스페인 Dragados)가 66.1% 보유하다 2024-10-31 Inversora Mercedes(Grupo IEB)에 US$2M에 매각 → 2024-12-03 사명 변경. FY2025(moneda homogénea 2026-03): 매출 ARS 22,198M, EBIT 4,562M(20.55%), 순이익 4,871M, 총부채 32,415M·자본 45,027M(부채비율 72%). 2025년 매출 97.3%가 'Edificios'(Puerto Nizuc 단일 개발사업) — 그룹 내부 거래·단일 프로젝트 집중 리스크. 2024년 매출 ARS 1,560M(공공공사 붕괴) 대비 급증은 저점 기저효과. 아르헨티나 RT 6 양화(불변가치) 표시로 타국 재무와 직접 비교 제한.",
-   "nat_group": "중남미",
-   "enr_intl_rank": null,
-   "enr_year": null,
-   "enr_source_url": null,
-   "enr_prev_rank": null,
-   "enr_prev_year": null,
-   "former_names": [
-    "Dycasa S.A.",
-    "Dycasa"
-   ]
-  },
-  {
    "id": "ar_techint",
    "profile_ids": [],
    "name_ko": "Techint E&C",
@@ -11894,95 +11754,6 @@
    "enr_source_url": null
   },
   {
-   "id": "zw_masimba",
-   "profile_ids": [],
-   "name_ko": "Masimba Holdings",
-   "name_en": "Masimba Holdings Limited",
-   "nat": "짐바브웨",
-   "nat_group": "아프리카",
-   "listing_status": "상장",
-   "listing_detail": "ZSE MSHL (짐바브웨증권거래소) — 건설·엔지니어링·골재·부동산 (USD 보고)",
-   "fiscal_period": "FY2025 (2025-01-01~2025-12-31 · 2025-12-31 결산 · IFRS 감사, Grant Thornton)",
-   "currency": "USD",
-   "local_b": {
-    "revenue": 0.061503368,
-    "operating_income": 0.008902098,
-    "net_income": 0.006548431,
-    "total_liabilities": 0.0603,
-    "total_equity": 0.0364,
-    "backlog": 0.278
-   },
-   "debt_to_equity_pct_reported": 165.7,
-   "backlog_basis": "2025-12-31 계약(Contracting) 오더북 US$278m — FY2025 실적발표(2026-03).",
-   "operating_margin_basis": "영업이익 US$8,902,098 ÷ 매출 US$61,503,368 = 14.47% (2025 감사 연결 'Profit before interest and tax').",
-   "credit_rating": null,
-   "missing_fields": {
-    "credit_rating": "미확인 — 확인된 발행사 신용등급 없음"
-   },
-   "sources": [
-    {
-     "label": "Masimba Holdings — Abridged Audited Consolidated Financial Results for the year ended 31 December 2025 (USD) (ZSE, 2026-03)",
-     "url": "https://masimbagroup.com/wp-content/uploads/2026/03/Masimba-Holdings-Press-Release-FY-2025-USD.pdf"
-    },
-    {
-     "label": "Masimba Holdings Annual Report FY2025 (2026-06)",
-     "url": "https://masimbagroup.com/wp-content/uploads/2026/06/Masimba-Holdings-Limited-Annual-Report-FY2025.pdf"
-    }
-   ],
-   "notes": "짐바브웨 상장 건설·엔지니어링 그룹(도로·토목·건축·광산 인프라·골재). FY2025 매출 US$61.5m(+10%), 영업이익 US$8.9m, 순이익 US$6.55m. 총자산 US$96.7m·총부채 US$60.3m·자본총계 US$36.4m. 오더북 US$278m(매출의 4.5배). 민간부문 매출 비중 54%.",
-   "former_names": [],
-   "enr_intl_rank": null,
-   "enr_year": null,
-   "enr_source_url": null
-  },
-  {
-   "id": "et_ecwc",
-   "profile_ids": [],
-   "name_ko": "에티오피아건설공사 (ECWC)",
-   "name_en": "Ethiopian Construction Works Corporation",
-   "nat": "에티오피아",
-   "nat_group": "아프리카",
-   "listing_status": "비상장 (국영 공기업 — Ethiopian Investment Holdings 산하)",
-   "listing_detail": "비상장 국영 공기업(에티오피아 투자지주 EIH 산하) — 감사 IFRS 연결재무제표 공개(Federal Auditor General)",
-   "fiscal_period": "FY2024 (2023-07-08~2024-07-07 · 2024-07-07 결산 · 2016 E.C. · IFRS 감사)",
-   "currency": "ETB",
-   "local_b": {
-    "revenue": 10.12,
-    "operating_income": 0.6745,
-    "net_income": 0.77371,
-    "total_liabilities": 15.63,
-    "total_equity": 9.21,
-    "backlog": null
-   },
-   "debt_to_equity_pct_reported": 169.7,
-   "backlog_basis": null,
-   "operating_margin_basis": "영업이익 = 매출총이익 ETB 2.31bn − 판관비 1.59bn − 판매비 0.005bn − 대손상각 0.041bn = ETB 0.6745bn(6.66%, 매출 ETB 10.12bn). 360data.et의 감사보고서 집계표 항목으로 계산. 세전이익은 기타수익 포함 1.22bn.",
-   "credit_rating": null,
-   "missing_fields": {
-    "backlog": "미확인 — 수주잔고 미공시",
-    "credit_rating": "미확인 — 확인된 발행사 신용등급 없음"
-   },
-   "sources": [
-    {
-     "label": "Ethiopian Construction Works Corporation — Consolidated Financial Statements, FY ended 7 July 2024 (2016 E.C.) — EIH 감사보고서",
-     "url": "https://eih.et/wp-content/uploads/2026/04/27-Ethiopian-Construction-Works-Corp.-ECWC-Audit-Report-2024.pdf"
-    },
-    {
-     "label": "360 Data — Ethiopian Construction Works Corporation financials (2014–2016 E.C.)",
-     "url": "https://360data.et/companies/ethiopian-construction-works/"
-    },
-    {
-     "label": "FSX Business — ECWC revenue 18.32bn birr FY2024/25 (2025-08-07)",
-     "url": "https://www.fsxbusiness.com/ecwc-revenue-hits-183b-birr"
-    }
-   ],
-   "notes": "에티오피아 최대 국영 건설·엔지니어링 공기업(교량·도로·댐·건축·제조·부동산). 감사 IFRS 기준 FY2024(2024-07-07 결산) 영업매출 ETB 10.12bn, 총이익 2.31bn, 순이익 0.774bn, 총자산 24.84bn·총부채 15.63bn·자본 9.21bn. FY2024/25 잠정 실적(비감사·EIH 성과보고): 매출 18.32bn birr(+80.5%), 이익 2.9bn. 71개 사업·사업비 65.4bn birr 수주(2024/25).",
-   "former_names": [],
-   "enr_intl_rank": null,
-   "enr_year": null,
-   "enr_source_url": null
-  },
-  {
    "id": "cn_norinco_international_cooperation",
    "profile_ids": [],
    "name_ko": "노린코인터내셔널(北方国际)",
@@ -12583,6 +12354,2383 @@
    "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
    "enr_prev_rank": null,
    "enr_prev_year": null
+  },
+  {
+   "id": "ma_sgtm",
+   "profile_ids": [],
+   "name_ko": "SGTM (모로코 종합토목공사)",
+   "name_en": "Société Générale des Travaux du Maroc S.A. (SGTM)",
+   "nat": "모로코",
+   "listing_status": "상장",
+   "listing_detail": "Casablanca Stock Exchange: GTM (Marché Principal A, 2025-12-16 첫 거래 · ISIN MA0000012783 · 공모가 420 MAD · 60,000,000주 · 시총 25.2 Bn MAD) — 2025년 12월 IPO 전까지는 비상장",
+   "fiscal_period": "FY2025 (2025-01-01~2025-12-31 · 2025-12-31 결산 · 연결 감사 · RFA 2025, 감사인 JS Conseil & PwC Maroc 2026-04-29)",
+   "currency": "MAD",
+   "local_b": {
+    "revenue": 15.165,
+    "operating_income": 1.951593,
+    "net_income": 1.341942,
+    "total_liabilities": 13.110009,
+    "total_equity": 3.550399,
+    "backlog": 35.1
+   },
+   "debt_to_equity_pct_reported": 369.3,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": "2025-12-31 연결 수주잔고 35.1 Bn MAD (+113% vs 2024-12-31 16.5 Bn MAD) — CP résultats annuels 2025 (AMMC, 2026-03-18)·T4 2025 지표 (2026-02-27). 매출 대비 2.31배.",
+   "operating_margin_basis": "Résultat d'exploitation 1,951,593 K MAD ÷ Chiffre d'affaires 15,165,000 K MAD(15,165 M MAD) = 12.87% (RFA 2025 연결 손익계산서; 2024: 1,411,168/11,098,839 = 12.71%). EBITDA 2,489 M MAD(16.4%).",
+   "credit_rating": null,
+   "missing_fields": {
+    "credit_rating": "미확인 — 확인된 발행사 신용등급 없음 (AMMC 공시 문서·IPO 노트에서 등급 없음)"
+   },
+   "sources": [
+    {
+     "label": "SGTM — Communiqué de presse résultats annuels 2025 (AMMC, 2026-03-18)",
+     "url": "https://www.ammc.ma/sites/default/files/CP_SGTM_2025.pdf"
+    },
+    {
+     "label": "SGTM — Résultats annuels au 31 décembre 2025, comptes consolidés (Bourse de Casablanca / casabourse, RFA 2025)",
+     "url": "https://casabourse.ma/wp-content/uploads/bourse-maroc-reports/sgtm/RFA/GTM_RFA_2025.pdf"
+    },
+    {
+     "label": "SGTM — Indicateurs trimestriels T4 2025 (2026-02-27): endettement net 156.1 M MAD, carnet de commandes 35.1 Md MAD",
+     "url": "https://casabourse.ma/wp-content/uploads/bourse-maroc-reports/sgtm/CP/GTM_T4_2025.pdf"
+    },
+    {
+     "label": "SGTM — Note d'opération introduction en bourse (ticker GTM, 1ère cotation 2025-12-16, ISIN MA0000012783)",
+     "url": "https://www.lodj.ma/attachment/2813496/"
+    },
+    {
+     "label": "MarocBoursier Research (2026-05-05) — SGTM résultats 2025, audités par JS Conseil & PwC Maroc (2026-04-29)",
+     "url": "https://marocboursier.com/sgtm-%c2%b7-resultats-2025-rnpg-a-1-342-mdh-127-capital-quadruple-a-1-200-mdh/"
+    }
+   ],
+   "notes": "모로코 최대 건설사(2025 매출 15.17 Bn MAD — Les 500 Global 2026 BTP 1위, TGCC 2위). Kabbaj 가문 지배·50년 이상 업력 → 2025-12-16 카사블랑카거래소 상장(티커 GTM, 12,000,000주 구주매출 4.83 Bn MAD, 171,377건 청약·34배 초과청약, 시총 25.2 Bn MAD). FY25 연결: 매출 15,165 M MAD(+36.6%), EBITDA 2,489 M(+31.7%), 영업이익 1,952 M(+38.3%), 지배순이익 1,342 M(+127.6%). 순부채 156.1 M MAD(−675.9 M). 총자산 16,660 M MAD·총부채 13,110 M·자본총계 3,550 M. 2025년은 2024년 비경상 손실 소멸로 순이익이 두 배 이상 증가. 사업: 고속철·고속도로·항만(Dakhla Atlantique 컨소시엄 2021, 12.4 Bn MAD)·수자원(EBRD Saiss III 2026) 등 공공 발주 중심. IPO 관련 법인세(IS) 25% 감면 2026년부터 3년 예정(CP). 직원·수주 비중 등 세부는 RFA 참조.",
+   "nat_group": "아프리카",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": []
+  },
+  {
+   "id": "ma_jet_contractors",
+   "profile_ids": [],
+   "name_ko": "Jet Contractors",
+   "name_en": "Jet Contractors S.A.",
+   "nat": "모로코",
+   "listing_status": "상장",
+   "listing_detail": "Casablanca Stock Exchange: JET (Marché Principal B, 2011-12-09 상장 · ISIN MA0000012080 · 3,029,522주 · AR Corporation(Rtabi 가문) 36.3%)",
+   "fiscal_period": "FY2025 (2025-01-01~2025-12-31 · 2025-12-31 결산 · 연결 · 감사 · 이사회 2026-03-30 승인)",
+   "currency": "MAD",
+   "local_b": {
+    "revenue": 3.648774,
+    "operating_income": 0.435275,
+    "net_income": 0.224735,
+    "total_liabilities": 4.650139,
+    "total_equity": 1.357617,
+    "backlog": 11.2
+   },
+   "debt_to_equity_pct_reported": 342.5,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": "2025-12-31 연결 수주잔고 11.2 Bn MAD (+25%) — CP résultats annuels 2025 (2026-03-30). 매출 대비 3.07배. 2026-06-30 기준 12.8 Bn MAD(회사 공시 인용).",
+   "operating_margin_basis": "Résultat d'exploitation 435,275,252 MAD ÷ Chiffre d'affaires 3,648,773,527 MAD = 11.93% (2025 연결 손익계산서; 2024: 301,288,424/3,117,729,585 = 9.66%). EBITDA 538 M MAD(14.7%).",
+   "credit_rating": null,
+   "missing_fields": {
+    "credit_rating": "미확인 — 확인된 발행사 신용등급 없음 (Document de référence 2026-03-03 'A ce jour, la société Jet Contractors n'a fait l'objet d'aucune notation')"
+   },
+   "sources": [
+    {
+     "label": "Jet Contractors — Comptes consolidés au 31 décembre 2025 (Bilan·CPC, audité)",
+     "url": "https://www.jet-contractors.com/documents/COMPTES_CONSO_2025.pdf"
+    },
+    {
+     "label": "Jet Contractors — Communiqué de presse résultats annuels 2025 (production 3,762 M MAD, EBITDA 538 M, carnet 11.2 Md MAD +25%, dividende 20 MAD)",
+     "url": "https://www.jet-contractors.com/documents/communique_resultats_annuels_2025_vf.pdf"
+    },
+    {
+     "label": "Jet Contractors — Communication financière comptes 2025 (AMMC)",
+     "url": "https://www.ammc.ma/sites/default/files/Jet_Contractors_2025.pdf"
+    },
+    {
+     "label": "Jet Contractors — Document de référence 2024/S1 2025 (AMMC EN/EM/005/2026, 2026-03-03) — 'aucune notation'",
+     "url": "https://www.ammc.ma/sites/default/files/DR_BT_JET_005_2026.pdf"
+    }
+   ],
+   "notes": "모로코 상장 3위 건설사(2025 매출 3.65 Bn MAD — Les 500 Global 2026 4위). 건축 외피·철골·토목·태양광 EPC. FY25 연결: 매출 3,649 M MAD(+17.3%), 영업이익 435 M, 순이익 225 M(+69%), 지배순이익 222 M. 2025년 capex 531 M MAD(생산능력 확대). 순부채 1,640.9 M MAD. 사하라 이남 아프리카 자회사 매출 600 M MAD 이상(약 16%). 총자산 6,008 M·총부채 4,650 M·자본 1,358 M. 원장(competitors.json)에 프로필·낙찰 없음.",
+   "nat_group": "아프리카",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": []
+  },
+  {
+   "id": "tn_steg_is",
+   "profile_ids": [
+    "c66"
+   ],
+   "name_ko": "STEG International Services (STEG-IS)",
+   "name_en": "STEG International Services (STEG-IS)",
+   "nat": "튀니지",
+   "listing_status": "비상장",
+   "listing_detail": "비상장 SA (2006-10 설립) — 주주(2025-12-31): STEG 및 이사회의장 35.0% · IDC 10% · STUDI 10% · SCET Tunisie 10% · BTE SICAR 5.5% · STB 5.5% 등. CMF(Conseil du Marché Financier) 공시로 감사재무 공개. 2016-10 'société totalement exportatrice' 등록.",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · 개별재무제표(États financiers individuels) · 감사인 Mahdi Kobbi/CMK · OGO 2026-07-29 예정)",
+   "currency": "TND",
+   "local_b": {
+    "revenue": 0.302406,
+    "operating_income": 0.026623,
+    "net_income": 0.012113,
+    "total_liabilities": 0.257796,
+    "total_equity": 0.085578,
+    "backlog": 0.943
+   },
+   "debt_to_equity_pct_reported": 301.2,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": "2025-06-30 'stock total des affaires' 943 MDT (2024-12-31 823 MDT) — FY2024 경영보고서('Rapport de gestion 2024', CMF 공시) 내 2025년 상반기 현황. FY2025 연말 잔고는 공개 문서에서 미확인. 매출 대비 3.12배(2025-06-30 기준).",
+   "operating_margin_basis": "RÉSULTAT D'EXPLOITATION 26,622,954 TND ÷ Revenus 302,405,884 TND = 8.80% (2025 ÉTAT DE RÉSULTAT; 2024: 12,595,801/234,956,955 = 5.36%).",
+   "credit_rating": null,
+   "missing_fields": {
+    "credit_rating": "미확인 — 확인된 발행사 신용등급 없음",
+    "backlog_fy2025_year_end": "미확인 — FY2025 연말 수주잔고 미공시(확인된 최신은 2025-06-30 943 MDT)"
+   },
+   "sources": [
+    {
+     "label": "STEG-IS — États financiers individuels arrêtés au 31 décembre 2025 + rapport général du commissaire aux comptes (CMF, OGO 2026-07-29)",
+     "url": "https://www.cmf.tn/sites/default/files/pdfs/emetteurs/informations/consultations/efd_2025_steg-is.pdf"
+    },
+    {
+     "label": "STEG-IS — Rapport de gestion 2024 (portefeuille 823 MDT fin 2024, 943 MDT fin juin 2025)",
+     "url": "https://www.cmf.tn/sites/default/files/pdfs/emetteurs/informations/rapports-societes/rapport_steg_is_2024.pdf"
+    },
+    {
+     "label": "STEG-IS — États financiers 2024 (CMF)",
+     "url": "https://www.cmf.tn/sites/default/files/pdfs/emetteurs/informations/rapports-societes/steg_efd311224.pdf"
+    }
+   ],
+   "notes": "튀니지 국영 전력·가스공사 STEG의 엔지니어링·EPC 계열사(배전·송전·가스·태양광 턴키). 사하라 이남 아프리카 MDB·양자 차관 전력화 사업의 반복수주 현지 강자: 2025년 매출 302.4 M TND(+29%, 95% 수출) — 탄자니아 REA·TANESCO, 기니비사우 PRAE, 토고 CEET·PERECUT, 르완다 EDCL, 카메룬 EDC·MINEE, 기니 ÉDG, 마다가스카르 JIRAMA, 세네갈·말리·모리타니 SOMELEC 등. 2024년 매출 234.96 M TND(+51%). 2025년 영업이익 26.6 M(8.8%), 순이익 12.1 M(2024: 4.8 M). 자본 85.6 M TND, 총부채 257.8 M(부채비율 301.2%). 매출채권(총액) 160.4 M TND = 매출의 53%·자산의 47% → 운전자본 부담. 재고(진행공사 포함) 93.8 M TND. 2024년 25건 제안($271M)·6건 계약(180 MDT) 수주, 2024년 계약 14건 $160M. 리비아 GECOL 매출채권 1.96 M TND 보유(리비아 활동 일시 중단). 사우디·오만(자회사 설립 추진)으로 확장 시도. 원장 프로필 c66과 일치.",
+   "nat_group": "아프리카",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": []
+  },
+  {
+   "id": "ao_griner",
+   "profile_ids": [],
+   "name_ko": "그리너 엔지니어링 (Griner Engenharia)",
+   "name_en": "Griner Engenharia, S.A.",
+   "nat": "앙골라",
+   "listing_status": "비상장 법인 — 회사채 BODIVA 상장 (첫 비금융기관 채권 상장)",
+   "listing_detail": "비상장 주식회사 — BODIVA MROV(장외조직시장)에 'GRIN 2028'(19%, Kz 20bn) 회사채 상장(GRINDOFB). 비금융기관 최초로 BODIVA 채권 거래 개시. 지분: G-Activos 74% · BAI Invest 10% · Francisco Pinto 7.5% · 자사주 2.5% · 기타 경영진 6%. 본사 Luanda(Talatona), 2010년 현 사명(구 Grinaker-LTA Angola).",
+   "fiscal_period": "FY2025 (2025-01-01~2025-12-31 · 2025-12-31 결산 · 앙골라 PGCA 감사 — Deloitte Auditores, 2026-03-19)",
+   "currency": "AOA",
+   "local_b": {
+    "revenue": 143.770261,
+    "operating_income": 36.886111,
+    "net_income": 16.271203,
+    "total_liabilities": 277.887622,
+    "total_equity": 55.689521,
+    "backlog": 895.007889
+   },
+   "debt_to_equity_pct_reported": 499.0,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": "2025-12-31 수주잔고(Carteira de Obras) Kz 895.0bn — 전액 'obras em produção'(착공·낙찰분). 연도별 2026 191.96 · 2027 275.30 · 2028 256.86 · 2029 170.89 (Kz bn). 부문별 건설 583.65 · 인프라 271.37 · Reabilita 38.33 · Instala 1.66 (Kz bn). (2025 연차보고서 경영진 공시; 감사 대상 아님.)",
+   "operating_margin_basis": "앙골라 PGCA 감사 손익 'Resultados operacionais' Kz 36,886,111,453 ÷ 총수익(서비스 137,931,055,411 + 기타 영업이익 5,839,205,634 = 143,770,261,045) = 25.66% (서비스수익만 기준 26.74%; EBITDA 40,814,427,117 · 28.4%). 경영관리표 기준 영업이익은 32,629,634,967(22.7%).",
+   "credit_rating": null,
+   "missing_fields": {
+    "credit_rating": "미확인 — 공개 발행사 신용등급 없음(BODIVA 상장사채 19% · 신평사 등급 미확인)"
+   },
+   "sources": [
+    {
+     "label": "Griner Engenharia — Relatório & Contas 2025 (Deloitte 감사보고서·연결 아님 개별 재무제표 포함, 2026-02 게시)",
+     "url": "https://www.griner.co.com/wp-content/uploads/2026/02/Griner-Engenharia-Relatorio-Contas-2025.pdf"
+    },
+    {
+     "label": "Griner Engenharia — Relatório e Contas 2024 (FY2024 비교치·Deloitte 감사, 2025-04)",
+     "url": "https://www.griner.co.com/wp-content/uploads/2025/04/Griner-Engenharia-Relatorio-e-Contas_2024.pdf"
+    },
+    {
+     "label": "Griner — Investidores › Informação Financeira (공시 문서 목록)",
+     "url": "https://www.griner.co.com/investidores/informacao-financeira/"
+    },
+    {
+     "label": "CMC(앙골라 증권위원회) — GRINER 2025–2028 회사채 Kz 20bn Prospecto 승인 공고",
+     "url": "https://www.cmc.ao/pt-pt/node/1813"
+    },
+    {
+     "label": "CMC — GRINER 2022–2025 회사채 Kz 15bn Prospecto(2023-08-10)",
+     "url": "https://www.cmc.ao/pt-pt/node/2296"
+    },
+    {
+     "label": "tauview — GRINER ENGENHARIA, S.A. issuer profile (BODIVA GRIN 2028 19% · 2025 지표)",
+     "url": "https://tauview.app/pt/issuer/GRIN"
+    }
+   ],
+   "notes": "앙골라 최대 민간 건설·인프라사 중 하나(1,941명, Angola 매출 비중 약 80%; 그룹은 카보베르데·모잠비크·포르투갈(SETH)·가나 법인 보유). FY2025 감사(앙골라 PGCA, Deloitte, 한정 없는 의견; KAM=건설계약 매출 인식): 매출 Kz 143.77bn(+5.2%), EBITDA 40.81bn(28.4%), 영업이익 36.89bn(25.7%), 순이익 16.27bn(+1.3%), 세전 23.24bn. 총자산 333.58bn · 부채 277.89bn · 자본 55.69bn(부채비율 499.0%; 자기자본비율 16.7%). 차입금 75.89bn(+80.2%, 단기 41.7bn) · 순부채/EBITDA 1.6x · 사채 Kz 20bn(2025–2028, 19%, 2022–2025분 Kz 15bn 전액 상환). 개별 재무제표(연결 아님 — 종속회사는 지분법, 투자 12.38bn). 수주잔고 895.0bn(매출의 6.23배). 낙찰 원장 프로필 미등재(profile_ids []). 2026 예산: 매출 191.96bn·영업이익 28.75bn·순이익 14.42bn. 주요 수주: Luanda 지하철 1단계 컨소시엄(Mota-Engil·Omatapalo·Griner, 2026-09 보도), Luanda항 DP World 터미널 확장, EN180 도로(300km+), Namibe항 Sacomar 광물터미널, Muxima 성당, Kianda 타워 등. EPC+F 추진 공시. ENR 250 미등재. AOA→USD는 927.339221/USD(open.er-api.com 2026-12-25 00:02:31 UTC 스냅샷, v6.7 신규 통화).",
+   "nat_group": "아프리카",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [
+    "Grinaker - LTA (Angola) – Construção e Obras Públicas, S.A.R.L."
+   ]
+  },
+  {
+   "id": "pt_conduril",
+   "profile_ids": [],
+   "name_ko": "콘두릴 엔지니어링 (Conduril)",
+   "name_en": "Conduril – Engenharia, S.A.",
+   "nat": "포르투갈",
+   "listing_status": "상장 (Euronext Access — 비규제 시장, 구 지하시장)",
+   "listing_detail": "Euronext Access(리스본 소재 다자간거래시설, 비규제 시장)에 1990년부터 상장 — Euronext Lisbon 규제시장 아님. 주식 2,000,000주(액면 €5), 자사주 200,009주. 본사 Ermesinde(Valongo), 1959년 설립. 앙골라 1990년부터 연속 진출(주요 시장) · 가봉 2015년 진출(Conduril Engenharia Gabon, S.A. 100% 자회사).",
+   "fiscal_period": "FY2025 (2025-01-01~2025-12-31 · 2025-12-31 결산 · 포르투갈 SNC 감사 연결 — Crowe & Associados, SROC, 2026-03-12)",
+   "currency": "EUR",
+   "local_b": {
+    "revenue": 0.176367,
+    "operating_income": 0.012615,
+    "net_income": 0.006186,
+    "total_liabilities": 0.280971,
+    "total_equity": 0.142824,
+    "backlog": 1.1
+   },
+   "debt_to_equity_pct_reported": 196.7,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": "2026년 경영진 보고서: 'volume de obras em carteira na ordem dos 1.100 milhões de euros' — 2025-12-31 워크인핸드 약 €1,100백만(경영진 공시, 감사 대상 아님; 매출의 6.24배). 2026년 신규: 포르투갈 고속철도 Porto–Oiã Lote A(Avan Norte 컨소시엄), 데이터센터 협상 등. 앙골라: Chicomba 댐, 186개 Acrow 강교 공급·설치(EXIM Bank/SACE), Porto Amboim 상수도, Bengo 105km 도로, Quibala–Gabela 교량(자금 계약 대기).",
+   "operating_margin_basis": "포르투갈 SNC 감사 연결 'Resultado operacional (antes de gastos de financiamento e impostos)' €12,615,216 ÷ 매출 €176,367,250 = 7.15% (EBITDA €19,625,336 · 11.13%).",
+   "credit_rating": null,
+   "missing_fields": {
+    "credit_rating": "미확인 — 공개 발행사 신용등급 없음"
+   },
+   "sources": [
+    {
+     "label": "Conduril — Relatório e Contas Consolidadas 2025 (Crowe 감사 연결, 2026-03-12)",
+     "url": "https://www.conduril.pt/download/informacao-financeira/Rel_Cont_Cons_2025_PT.pdf"
+    },
+    {
+     "label": "Conduril — Relatório e Contas Consolidadas 2024 (FY2024 비교치)",
+     "url": "https://www.conduril.pt/download/informacao-financeira/CONDURIL.Relat%C3%B3rio%20e%20Contas%20Consolidado.2024.pdf"
+    },
+    {
+     "label": "Conduril — Report and Accounts 2024 (영문, 시장별 매출)",
+     "url": "https://www.conduril.pt/download/informacao-financeira/Conduril%20Report%20and%20Accounts%202024.pdf"
+    },
+    {
+     "label": "Conduril — Informação Financeira (공시 목록)",
+     "url": "https://www.conduril.pt/investidores-informacao-financeira.html"
+    }
+   ],
+   "notes": "포르투갈 상장(비규제 Euronext Access) 토목 전문 시공사 — 앙골라(1990~)·모잠비크·잠비아·말라위·가봉(2015~)·카보베르데·모로코에서 활동. FY2025 감사 연결(SNC): 매출 €176.37M(+42.3%), 영업이익 €12.62M(7.15%), 순이익 €6.19M(2024 −€28.40M), 총자산 €423.80M · 부채 €280.97M · 자본 €142.82M(부채비율 196.7% · 자기자본비율 34% · 순부채 €47.69M). 지역별 매출: 포르투갈 €72.77M(41.3%) · 앙골라 €68.03M(38.6%) · 기타(모잠비크·잠비아·말라위·카보베르데) €35.57M(20.2%) · 가봉 €0(2024 €4.92M) — 2025년 Libreville 급수 완료 후 '신규 프로젝트 없어 철수 예상' 공시. 감사 의견 한정 없음; KAM 없음. ⚠ 스코프: 국적은 포르투갈(nat_group 유럽) — 4개국(특히 앙골라·가봉) 매출 비중이 커 브리프 지시대로 '포르투갈 상장 연결 여부'를 확인해 편입. 낙찰 원장 프로필 미등재(profile_ids []). ENR 250 International 2026 미등재.",
+   "nat_group": "유럽",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": []
+  },
+  {
+   "id": "pl_budimex",
+   "profile_ids": [],
+   "name_ko": "Budimex",
+   "name_en": "Budimex S.A. (Budimex Group)",
+   "nat": "폴란드",
+   "listing_status": "상장",
+   "listing_detail": "WSE: BDX (GPW 주시장) — Ferrovial SE(스페인)의 상장 자회사: Ferrovial Construction International SE 50.14%(2025-09-30 EGM 기준)",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · IFRS 감사)",
+   "currency": "PLN",
+   "local_b": {
+    "revenue": 9.438558,
+    "operating_income": 0.892327,
+    "net_income": 0.750948,
+    "total_liabilities": 6.766386,
+    "total_equity": 1.388943,
+    "backlog": 16.16
+   },
+   "debt_to_equity_pct_reported": 487.16,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": null,
+   "credit_rating": null,
+   "missing_fields": {},
+   "sources": [
+    {
+     "label": "Budimex Directors Report for 2025 (연결 손익·재무상태표·주주구성)",
+     "url": "https://budimex.pl/app/uploads/2026/04/Budimex-report-for-2025.pdf"
+    },
+    {
+     "label": "Budimex Current report 12/2026 — Selected financial information of the Group 2025 (수주잔고 PLN 16.16bn)",
+     "url": "https://budimex.pl/en/current-report/current-report-no-12-2026/"
+    },
+    {
+     "label": "Budimex 1Q2026 interim statements (2025-12-31 감사 수치 대조표)",
+     "url": "https://budimex.pl/app/uploads/2026/05/2026_1Q_Budimex-Group_condensed-consolidated-financial-statements.pdf"
+    }
+   ],
+   "notes": "Ferrovial SE 연결대상 자회사(지분 50.14%)이나 WSE에 독립 상장되어 자체 IFRS 감사재무·수주잔고를 공시. 2025년 신규수주 PLN 6.21bn(2024 12.52bn), 수주잔고 16.16bn(2024 17.78bn), 순현금 2.6bn. 영업이익률 9.45%(건설부문 9.5% 기록).",
+   "nat_group": "유럽",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "entity_scope": "Budimex S.A. 연결(IFRS EU 감사) — WSE 독립 상장·자체 감사보고서 공시. Ferrovial SE는 capability_data 미등재로 중복 아님",
+   "parent_note": "Ferrovial Construction International SE 50.14% — Ferrovial SE의 건설 자회사(상장 유지)"
+  },
+  {
+   "id": "pl_mirbud",
+   "profile_ids": [],
+   "name_ko": "Mirbud",
+   "name_en": "Mirbud S.A. (GK Mirbud)",
+   "nat": "폴란드",
+   "listing_status": "상장",
+   "listing_detail": "WSE: MRB (GPW) — 중견 종합건설·도로·철도 인프라",
+   "fiscal_period": "FY2025",
+   "currency": "PLN",
+   "local_b": {
+    "revenue": 2.951013,
+    "operating_income": 0.168492,
+    "net_income": 0.112264,
+    "total_liabilities": 1.675576,
+    "total_equity": 1.193479,
+    "backlog": 8.46
+   },
+   "debt_to_equity_pct_reported": 140.39,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": null,
+   "credit_rating": null,
+   "missing_fields": {},
+   "sources": [
+    {
+     "label": "Mirbud Group Consolidated Financial Statements 2025 (손익·재무상태표)",
+     "url": "https://relacje.mirbud.pl/en/download/1561/financial-statements-pdf"
+    },
+    {
+     "label": "Mirbud wyniki 2025 — backlog PLN 8.46bn (Stockwatch/PAP)",
+     "url": "https://www.stockwatch.pl/wiadomosci/mirbud-wyniki-2025-zysk-netto-portfel-zamowien,akcje,371113"
+    },
+    {
+     "label": "Mirbud prezentacja wyników 2025 (portfel zamówień)",
+     "url": "https://mirbud.pl/media/asset/3c5ad83db93f619552e287f4a5a0ca5696d2706cd7c9bd33a2daae5cf6a2cda7.pdf"
+    }
+   ],
+   "notes": "수주잔고 8.46bn PLN(2025-12-31, 2030년까지 수행분; 도로 인프라 82.5%). 2025년 신규계약 2.7bn. EBITDA 199.4m.",
+   "nat_group": "유럽",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "entity_scope": "Mirbud S.A. 연결(IFRS EU 감사)"
+  },
+  {
+   "id": "pl_polimex_mostostal",
+   "profile_ids": [],
+   "name_ko": "Polimex Mostostal",
+   "name_en": "Polimex Mostostal S.A. (GK Polimex Mostostal)",
+   "nat": "폴란드",
+   "listing_status": "상장",
+   "listing_detail": "WSE: PXM (GPW mWIG40) — 에너지·석유화학·인프라 EPC",
+   "fiscal_period": "FY2025",
+   "currency": "PLN",
+   "local_b": {
+    "revenue": 4.130489,
+    "operating_income": 0.187895,
+    "net_income": 0.134312,
+    "total_liabilities": 2.320014,
+    "total_equity": 0.731491,
+    "backlog": 10.07
+   },
+   "debt_to_equity_pct_reported": 317.16,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": null,
+   "credit_rating": null,
+   "missing_fields": {},
+   "sources": [
+    {
+     "label": "Polimex Mostostal GK — Sprawozdanie z działalności 2025 (연결 손익·재무상태표·수주잔고)",
+     "url": "https://pap-mediaroom.pl/sites/default/files/attachments/202604/DOC.20260427.54081874.zal16_Sprawozdanie_z_dzialalnosci_Grupy_Kapitalowej_Polimex_Mostostal_za_2025_rok.xhtml"
+    },
+    {
+     "label": "Polimex Mostostal 2025 결과 보도자료 — 수주잔고 10.1 mld PLN",
+     "url": "https://polimex-mostostal.pl/news/polimex-mostostal-podsumowuje-2025-rok-stabilny-rozwoj-nowe-kontrakty-i-wzmocnienie"
+    },
+    {
+     "label": "Polimex Mostostal S.A. 2025 단독 재무제표",
+     "url": "https://pap-mediaroom.pl/sites/default/files/attachments/202604/DOC.20260427.54081904.zal01_Sprawozdanie_finansowe_Polimex_Mostostal_2025.xhtml"
+    }
+   ],
+   "notes": "2024년 대규모 손실(-399m)에서 흑자 전환. 2025년 수주잔고 10.07bn PLN(10년 최고, 에너지 5.5bn·석유가스화학 2.96bn). TED 원장 낙찰 2건(Siemens Energy 컨소시엄, 복합발전).",
+   "nat_group": "유럽",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "entity_scope": "Polimex Mostostal S.A. 연결(IFRS EU 감사)"
+  },
+  {
+   "id": "pl_erbud",
+   "profile_ids": [],
+   "name_ko": "Erbud",
+   "name_en": "Erbud S.A. (GK Erbud)",
+   "nat": "폴란드",
+   "listing_status": "상장",
+   "listing_detail": "WSE: ERB (GPW) — 건축·산업설비·재생에너지(Onde)·모듈러(MOD21)",
+   "fiscal_period": "FY2025",
+   "currency": "PLN",
+   "local_b": {
+    "revenue": 3.258215,
+    "operating_income": 0.021039,
+    "net_income": -0.028302,
+    "total_liabilities": 1.414586,
+    "total_equity": 0.572707,
+    "backlog": 2.46
+   },
+   "debt_to_equity_pct_reported": 247.0,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": null,
+   "credit_rating": null,
+   "missing_fields": {},
+   "sources": [
+    {
+     "label": "Erbud Consolidated Financial Statements 31.12.2025 (IFRS)",
+     "url": "https://www.erbud.pl/en/download/pobierz/consolidatet-financial-statement-ended-on-31-december-2025-drawn-up-in-accordance-with-the-international-financial-reporting-standards-ifrs-as-endorsed-for-use-in-the-european-union"
+    },
+    {
+     "label": "Erbud info prasowa 2026-04-08 — portfel zamówień ok. 2.5 mld zł",
+     "url": "https://www.erbud.pl/media/Aktualno%C5%9Bci/Grupa%20ERBUD_informacja%20prasowa-2025.pdf"
+    },
+    {
+     "label": "Parkiet — Erbud portfel zamówień 2.46 mld zł",
+     "url": "https://www.parkiet.com/budownictwo/art44124891-erbud-z-przegladem-opcji-strategicznych-i-bez-dywidendy"
+    }
+   ],
+   "notes": "2025년 순손실 -28.3m PLN(전년 -17.2m), MOD21 모듈러 적자(-69.4m EBIT)가 원인. 수주잔고 2.46bn PLN. 부채비율 247.0%(회사 공시).",
+   "nat_group": "유럽",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "entity_scope": "Erbud S.A. 연결(IFRS EU 감사)"
+  },
+  {
+   "id": "pl_trakcja",
+   "profile_ids": [],
+   "name_ko": "Trakcja",
+   "name_en": "Trakcja S.A. (GK Trakcja)",
+   "nat": "폴란드",
+   "listing_status": "상장",
+   "listing_detail": "WSE: TRK (GPW) — 철도·전철화·도로·에너지 인프라 (Kauno Tiltai 그룹)",
+   "fiscal_period": "FY2025",
+   "currency": "PLN",
+   "local_b": {
+    "revenue": 2.242361,
+    "operating_income": 0.124665,
+    "net_income": 0.080908,
+    "total_liabilities": 1.312273,
+    "total_equity": 0.459213,
+    "backlog": 4.415
+   },
+   "debt_to_equity_pct_reported": 285.77,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": null,
+   "credit_rating": null,
+   "missing_fields": {},
+   "sources": [
+    {
+     "label": "Trakcja — skonsolidowane wybrane dane finansowe 2025",
+     "url": "https://grupatrakcja.com/relacje-inwestorskie/informacje-finansowe/2025-2/"
+    },
+    {
+     "label": "Trakcja prezentacja inwestorska wyniki 2025 (portfel zamówień 4.415 mld zł)",
+     "url": "https://grupatrakcja.com/wp-content/uploads/2026/04/prezentacja-dla-inwestorow-grupa-trakcja-y-2025.pdf"
+    },
+    {
+     "label": "Trakcja raport roczny skonsolidowany SRR 2025 (PAP)",
+     "url": "https://pap-mediaroom.pl/biznes-i-finanse/trakcja-sa-raport-okresowy-roczny-skonsolidowany-srr-3"
+    }
+   ],
+   "notes": "수주잔고 4.415bn PLN(2025-12-31, 컨소시엄 몫 제외). 2025년 신규계약 3.3bn. 영업이익률 5.6%.",
+   "nat_group": "유럽",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "entity_scope": "Trakcja S.A. 연결(IFRS EU 감사)"
+  },
+  {
+   "id": "pl_torpol",
+   "profile_ids": [],
+   "name_ko": "Torpol",
+   "name_en": "Torpol S.A. (GK Torpol)",
+   "nat": "폴란드",
+   "listing_status": "상장",
+   "listing_detail": "WSE: TOR (GPW) — 철도 현대화·개량 전문 (PKP PLK)",
+   "fiscal_period": "FY2025",
+   "currency": "PLN",
+   "local_b": {
+    "revenue": 1.978447,
+    "operating_income": 0.093814,
+    "net_income": 0.078092,
+    "total_liabilities": 0.81975,
+    "total_equity": 0.575878,
+    "backlog": 3.9857
+   },
+   "debt_to_equity_pct_reported": 142.35,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": null,
+   "credit_rating": null,
+   "missing_fields": {},
+   "sources": [
+    {
+     "label": "TORPOL GK Sprawozdanie Zarządu 2025 (손익·재무상태표·portfel zamówień)",
+     "url": "https://www.torpol.pl/wp-content/uploads/2026/03/SZzD_GK_TORPOL_CSRD_2025-sig-sig-sig.pdf"
+    },
+    {
+     "label": "Torpol SRR 2025 wybrane dane finansowe (PAP)",
+     "url": "https://espiebi.pap.pl/node/717385"
+    }
+   ],
+   "notes": "수주잔고 3,985.7m PLN(컨소시엄 몫 제외, 2026년 매출의 약 2배). 2025년 수주 2.3bn.",
+   "nat_group": "유럽",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "entity_scope": "Torpol S.A. 연결(IFRS EU 감사)"
+  },
+  {
+   "id": "pl_unibep",
+   "profile_ids": [],
+   "name_ko": "Unibep",
+   "name_en": "Unibep S.A. (GK Unibep)",
+   "nat": "폴란드",
+   "listing_status": "상장",
+   "listing_detail": "WSE: UNI (GPW) — 건축·인프라·에너지·모듈러(UNIHOUSE)",
+   "fiscal_period": "FY2025",
+   "currency": "PLN",
+   "local_b": {
+    "revenue": 2.358373,
+    "operating_income": 0.112576,
+    "net_income": 0.049237,
+    "total_liabilities": 1.643633,
+    "total_equity": 0.350209,
+    "backlog": 4.0
+   },
+   "debt_to_equity_pct_reported": 469.33,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": null,
+   "credit_rating": null,
+   "missing_fields": {},
+   "sources": [
+    {
+     "label": "Unibep Skonsolidowane sprawozdanie finansowe 2025 (audyt)",
+     "url": "https://unibep.pl/attachments/article/5344/SSF%20UNIBEP%202025%2030%2003%202026.pdf"
+    },
+    {
+     "label": "Unibep SRR 2025 (wybrane dane finansowe)",
+     "url": "https://unibep.pl/attachments/article/5344/SRR_2025.pdf"
+    },
+    {
+     "label": "Unibep raport bieżący 12/2026 — portfel zamówień 4.0 mld zł (+29%)",
+     "url": "https://unibep.pl/attachments/article/5326/Za%C5%82%C4%85cznik_do_raportu_bie%C5%BC%C4%85cego_nr_12_2026_z_dnia_16.02.2026_r..pdf"
+    }
+   ],
+   "notes": "수주잔고 4.0bn PLN(전년 3.1bn, +29%; 건설부문 3.8bn). 2025년 계약 2.934bn. TED 원장 낙찰 1건(SBB Energy 컨소시엄, 2025).",
+   "nat_group": "유럽",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "entity_scope": "Unibep S.A. 연결(IFRS EU 감사)"
+  },
+  {
+   "id": "pl_zue",
+   "profile_ids": [],
+   "name_ko": "ZUE",
+   "name_en": "ZUE S.A. (Grupa ZUE)",
+   "nat": "폴란드",
+   "listing_status": "상장",
+   "listing_detail": "WSE: ZUE (GPW) — 철도·트램·도시 인프라",
+   "fiscal_period": "FY2025",
+   "currency": "PLN",
+   "local_b": {
+    "revenue": 0.945898,
+    "operating_income": 0.020948,
+    "net_income": 0.01116,
+    "total_liabilities": 0.405911,
+    "total_equity": 0.217565,
+    "backlog": 3.643
+   },
+   "debt_to_equity_pct_reported": 186.57,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": null,
+   "credit_rating": null,
+   "missing_fields": {},
+   "sources": [
+    {
+     "label": "ZUE SRR 2025 (wybrane dane finansowe, PAP)",
+     "url": "https://espiebi.pap.pl/node/717714"
+    },
+    {
+     "label": "Grupa ZUE prezentacja wyników 2025 (backlog 3.6 mld PLN)",
+     "url": "https://www.grupazue.pl/uploads/app-_aliso-post-post/files/2440/prezentacja-wyniki-grupa-zue-2025.pdf"
+    }
+   ],
+   "notes": "수주잔고 3,643m PLN(매출의 약 3.9배; Gdynia Chylonia–Lębork LK202 2.6bn 단일계약 포함). 부채비율 186.6%.",
+   "nat_group": "유럽",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "entity_scope": "ZUE S.A. 연결(IFRS EU 감사)"
+  },
+  {
+   "id": "cl_salfacorp",
+   "profile_ids": [],
+   "name_ko": "SalfaCorp",
+   "name_en": "SalfaCorp S.A.",
+   "nat": "칠레",
+   "listing_status": "상장",
+   "listing_detail": "SSE (Bolsa de Santiago): SALFACORP — ENR 2026 해외 229위",
+   "fiscal_period": "FY2025",
+   "currency": "CLP",
+   "local_b": {
+    "revenue": 1033.711911,
+    "operating_income": 57.926,
+    "net_income": 50.637506,
+    "total_liabilities": 1096.666468,
+    "total_equity": 548.244322,
+    "backlog": 2089.15
+   },
+   "debt_to_equity_pct_reported": 200.03,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": null,
+   "credit_rating": null,
+   "missing_fields": {},
+   "sources": [
+    {
+     "label": "SalfaCorp Estados Financieros Dic 2025 (auditados, CLIENTE)",
+     "url": "https://salfacorp.com/wp-content/uploads/2026/01/Estados_Financieros_Dic2025.pdf"
+    },
+    {
+     "label": "SalfaCorp Análisis Razonado Dic 2025 (inglés) — Combined Backlog MThCh$ 2,089,150",
+     "url": "https://salfacorp.com/wp-content/uploads/2026/01/December-2025-Financial-Analysis.pdf"
+    }
+   ],
+   "notes": "영업이익 = Resultado Operacional MM$57,926(분석보고서). 순이익은 지배주주 귀속 50,611m. Backlog는 \"Combined backlog\"(ICSA 비례+부동산+DS49) 2,089,150m CLP. 광산 프로젝트(신 센티넬라 Fluor Salfa 컨소시엄) 비중 큼. ※ checked_excluded_archive.json에 cl_salfacorp(ENR 229)로 기존 등재 → 감사재무 확보로 메인 복원 대상(id 동일).",
+   "nat_group": "중남미",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "entity_scope": "SalfaCorp S.A. 연결(IFRS 감사)"
+  },
+  {
+   "id": "cl_besalco",
+   "profile_ids": [],
+   "name_ko": "Besalco",
+   "name_en": "Besalco S.A.",
+   "nat": "칠레",
+   "listing_status": "상장",
+   "listing_detail": "SSE: BESALCO — 토목·광산·기계설비·주택",
+   "fiscal_period": "FY2025",
+   "currency": "CLP",
+   "local_b": {
+    "revenue": 1097.141506,
+    "operating_income": 93.71,
+    "net_income": 71.527,
+    "total_liabilities": 1050.113182,
+    "total_equity": 386.238359,
+    "backlog": 1499.333
+   },
+   "debt_to_equity_pct_reported": 271.88,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": null,
+   "credit_rating": null,
+   "missing_fields": {},
+   "sources": [
+    {
+     "label": "Besalco EEFF Consolidados 31.12.2025 (auditados)",
+     "url": "https://www.besalco.cl/wp-content/uploads/2026/07/EEFF-Besalco-122025.pdf"
+    },
+    {
+     "label": "Besalco Análisis Razonado 31.12.2025 (margen operacional 8.5%, backlog MMUF 37.74)",
+     "url": "https://www.besalco.cl/wp-content/uploads/2026/07/AARR-Besalco-122025.pdf"
+    },
+    {
+     "label": "SII — Valor UF 31-12-2025 $39,727.96 (backlog CLP 환산)",
+     "url": "https://www.sii.cl/valores_y_fechas/uf/uf2025.htm"
+    }
+   ],
+   "notes": "영업이익은 공시 손익 항목에서 계산: 매출총이익 137,344m − 관리비 43,634m = 93,710m CLP(분석보고서 \"margen operacional 8.5%\"). 순이익은 지배주주 귀속 61,114m. Backlog MMUF 37.74(전년 38.8, -2.8%) × UF 39,727.96 = 1,499,333m CLP.",
+   "nat_group": "중남미",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "entity_scope": "Besalco S.A. 연결(IFRS 감사)"
+  },
+  {
+   "id": "cl_echeverria_izquierdo",
+   "profile_ids": [],
+   "name_ko": "Echeverría Izquierdo",
+   "name_en": "Echeverría Izquierdo S.A. (EISA)",
+   "nat": "칠레",
+   "listing_status": "상장",
+   "listing_detail": "SSE: EISA — 건설·산업설비(광업)·주택",
+   "fiscal_period": "FY2025",
+   "currency": "CLP",
+   "local_b": {
+    "revenue": 622.53182,
+    "operating_income": 43.532944,
+    "net_income": 25.31151,
+    "total_liabilities": 429.78899,
+    "total_equity": 182.215947,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 235.87,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": null,
+   "credit_rating": null,
+   "missing_fields": {
+    "backlog": "미확인 — 2025 연차보고서 backlog 수치 미확보(프로젝트 목록만 확인)"
+   },
+   "sources": [
+    {
+     "label": "Echeverría Izquierdo EEFF Consolidados 2025 (auditados)",
+     "url": "https://echeverriaizquierdo.cl/wp-content/uploads/2026/03/Ei-Estados-Financieros-2025.pdf"
+    },
+    {
+     "label": "Echeverría Izquierdo Análisis Razonado 2025",
+     "url": "https://echeverriaizquierdo.cl/wp-content/uploads/2026/03/Ei-Analisis-Razonado-2025.pdf"
+    },
+    {
+     "label": "Humphreys — Echeverría Izquierdo informe anual 2026 (Resultado operacional 43,532,944)",
+     "url": "https://www.humphreys.cl/wp-content/uploads/2019/03/Informe-Echeverria-Izquierdo-Agosto-2026-Anual.pdf"
+    }
+   ],
+   "notes": "역대 최대 매출(622,532m CLP, +15.5%)·영업이익 43,533m. 부채비율 236%(레버리지 2.36배).",
+   "nat_group": "중남미",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "entity_scope": "Echeverría Izquierdo S.A. 연결(IFRS 감사)"
+  },
+  {
+   "id": "cl_ingevec",
+   "profile_ids": [],
+   "name_ko": "Ingevec",
+   "name_en": "Ingevec S.A.",
+   "nat": "칠레",
+   "listing_status": "상장",
+   "listing_detail": "SSE: INGEVEC — 주거·상업 건설 + 부동산 개발",
+   "fiscal_period": "FY2025",
+   "currency": "CLP",
+   "local_b": {
+    "revenue": 290.119352,
+    "operating_income": 29.40877,
+    "net_income": 18.688638,
+    "total_liabilities": 216.222239,
+    "total_equity": 96.920336,
+    "backlog": 636.649
+   },
+   "debt_to_equity_pct_reported": 223.09,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": null,
+   "credit_rating": null,
+   "missing_fields": {},
+   "sources": [
+    {
+     "label": "Ingevec Estados Financieros Consolidados 2025Q4 (auditados)",
+     "url": "https://anlpubxgxwsaypiyrmec.storage.supabase.co/storage/v1/object/public/analisis-razonado/76016541/estados_financieros/estados_financieros_76016541_2025Q4.pdf"
+    },
+    {
+     "label": "Ingevec Análisis Razonado 2025Q4 (Resultado operacional 29,408,770; Backlog 636,649)",
+     "url": "https://anlpubxgxwsaypiyrmec.storage.supabase.co/storage/v1/object/public/analisis-razonado/76016541/analisis_razonado_76016541_2025Q4.pdf"
+    }
+   ],
+   "notes": "매출 290,119m(+19.5%), 순이익 18,689m(+52.6%). 건설 수주잔고 636,649m CLP(+37.2%, 27개월분).",
+   "nat_group": "중남미",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "entity_scope": "Ingevec S.A. 연결(IFRS 감사)"
+  },
+  {
+   "id": "cl_moller_mpc",
+   "profile_ids": [],
+   "name_ko": "Moller & Pérez-Cotapos",
+   "name_en": "Empresa Constructora Moller y Pérez-Cotapos S.A.",
+   "nat": "칠레",
+   "listing_status": "상장",
+   "listing_detail": "SSE: MOLLER — 건설(제3자 공사) + 부동산 개발",
+   "fiscal_period": "FY2025",
+   "currency": "CLP",
+   "local_b": {
+    "revenue": 122.167849,
+    "operating_income": 0.871069,
+    "net_income": -2.604496,
+    "total_liabilities": 249.555694,
+    "total_equity": 89.94009,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 277.47,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": null,
+   "credit_rating": null,
+   "missing_fields": {
+    "backlog": "미확인"
+   },
+   "sources": [
+    {
+     "label": "Moller y Pérez-Cotapos Estados Financieros Consolidados 31.12.2025 (auditados)",
+     "url": "https://www.mpc.cl/uploads/media/documents/0001/02/afe6d88449ca4ff1a2e65d840af70ccebc6b79cc.pdf"
+    },
+    {
+     "label": "FinDataChile — Moller estado de resultados (Operacional $871M)",
+     "url": "https://findatachile.com/empresa/empresa-constructora-moller-y-perez-cotapos/estado-resultados"
+    }
+   ],
+   "notes": "영업이익 871m CLP(매출총이익 8,130m − 관리비 12,292m + 기타이익 5,032m). 지배주주 귀속 순이익은 +2,641m이나 비지배지분 -5,246m로 총 -2,604m. 부동산 부문 비중 큼(건설 매출 56.7bn).",
+   "nat_group": "중남미",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "entity_scope": "Empresa Constructora Moller y Pérez-Cotapos S.A. 연결(IFRS 감사)"
+  },
+  {
+   "id": "om_galfar",
+   "profile_ids": [],
+   "name_ko": "Galfar",
+   "name_en": "Galfar Engineering & Contracting SAOG",
+   "nat": "오만",
+   "listing_status": "상장",
+   "listing_detail": "MSX: GECS (Muscat) — 오만 최대 건설·EPC(석유가스·인프라)",
+   "fiscal_period": "FY2025",
+   "currency": "OMR",
+   "local_b": {
+    "revenue": 0.285638,
+    "operating_income": 0.013886,
+    "net_income": 0.005202,
+    "total_liabilities": 0.310209,
+    "total_equity": 0.024697,
+    "backlog": 0.745
+   },
+   "debt_to_equity_pct_reported": 1256.06,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": null,
+   "credit_rating": null,
+   "missing_fields": {},
+   "sources": [
+    {
+     "label": "MSX — GECS 2025 Yearly (Audited) financial statements (income statement, balance sheet)",
+     "url": "https://www.msx.om/MSMDOCS/FinancialReports/GECS_2025_Yearly%20(Audited)_e.zip"
+    },
+    {
+     "label": "Mubasher — Galfar 이사회 승인 2025 감사 재무 (2026-03-11)",
+     "url": "https://english.mubasher.info/news/4576810/Announcing-the-Resolutions-of-Board-Meeting/news/"
+    },
+    {
+     "label": "Galfar 2025 order book OMR 745m (2026 H1 earnings call)",
+     "url": "https://companiesmarketcap.com/galfar-engineering-and-contracting/kpis/"
+    }
+   ],
+   "notes": "2025년 흑자 전환(순익 5.2m OMR, 2024 -3.9m). 부채비율 1,256%(자본 24.7m, 부채 310.2m). 수주잔고 OMR 745m(2024 970m).",
+   "nat_group": "중동(MENA)",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "entity_scope": "Galfar Engineering & Contracting SAOG 연결(IFRS 감사)"
+  },
+  {
+   "id": "om_oneic",
+   "profile_ids": [],
+   "name_ko": "ONEIC",
+   "name_en": "Oman National Engineering & Investment Co. SAOG",
+   "nat": "오만",
+   "listing_status": "상장",
+   "listing_detail": "MSX: ONES — 오만 전력·수도 미터링, 전기·기계 설비·배전 EPC",
+   "fiscal_period": "FY2025",
+   "currency": "OMR",
+   "local_b": {
+    "revenue": 0.093015122,
+    "operating_income": 0.005844423,
+    "net_income": 0.002696341,
+    "total_liabilities": 0.137614625,
+    "total_equity": 0.034179382,
+    "backlog": 0.18103
+   },
+   "debt_to_equity_pct_reported": 402.62,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": null,
+   "credit_rating": null,
+   "missing_fields": {},
+   "sources": [
+    {
+     "label": "MSX — ONES 2025 Yearly (Audited) financial statements",
+     "url": "https://www.msx.om/MSMDOCS/FinancialReports/ONES_2025_Yearly%20(Audited)_e.zip"
+    },
+    {
+     "label": "MSX — ONES snapshot (2025 감사 재무 링크)",
+     "url": "https://www.msx.om/snapshot.aspx?s=ONES"
+    },
+    {
+     "label": "AnalystBro (S&P Global) — ONES FY2025 Order Backlog 181.03m OMR (2차 데이터)",
+     "url": "https://analystbro.net/symbols/MSM:ONES/financials"
+    }
+   ],
+   "notes": "매출 93.0m OMR(+30%), 영업이익 5.84m(6.3%), 순익 2.70m. 부채비율 402.6%. 수주잔고 181.03m OMR는 S&P 계열 2차 데이터(감사보고서 MD&A에 수치 없음) — 원문 재확인 권장.",
+   "nat_group": "중동(MENA)",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "entity_scope": "Oman National Engineering & Investment Co. SAOG 연결(IFRS 감사)"
+  },
+  {
+   "id": "bh_nass",
+   "profile_ids": [],
+   "name_ko": "Nass Corporation",
+   "name_en": "Nass Corporation BSC (C)",
+   "nat": "바레인",
+   "listing_status": "상장폐지(2026-01-29)",
+   "listing_detail": "BHB: NASS(2025 회계연도 중 상장) — 2026-01-21 폐쇄주식회사 전환 승인, 2026-01-29 바레인거래소 상장폐지(A.A.N.S.D. 자발적 공개매수 BD 0.075/주)",
+   "fiscal_period": "FY2025",
+   "currency": "BHD",
+   "local_b": {
+    "revenue": 0.151618,
+    "operating_income": -0.002258,
+    "net_income": -0.003274,
+    "total_liabilities": 0.121659,
+    "total_equity": 0.030485,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 399.08,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": null,
+   "credit_rating": null,
+   "missing_fields": {
+    "backlog": "미확인 — 연차보고서에 수치 수주잔고 미기재"
+   },
+   "sources": [
+    {
+     "label": "Nass Corporation Annual Report 2025 (English) — Consolidated Financial Statements 2025",
+     "url": "https://www.nasscorporation.com/wp-content/uploads/2026/06/Annual-Report-2025-English.pdf"
+    }
+   ],
+   "notes": "2025년 매출 151.6m BHD, 영업손실 -2.26m, 순손실 -3.27m(지배주주 -3.37m). IFRS 9 손상·레거시 프로젝트 원가로 적자 지속. 상장은 2026-01-29 종료(2025 회계연도는 상장사 공시).",
+   "nat_group": "중동(MENA)",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "entity_scope": "Nass Corporation BSC (C) 연결(IFRS 감사)"
+  },
+  {
+   "id": "hu_duna_aszfalt",
+   "profile_ids": [],
+   "name_ko": "Duna Aszfalt",
+   "name_en": "Duna Aszfalt Zrt. (Duna Group)",
+   "nat": "헝가리",
+   "listing_status": "비상장(채권 발행사 공시)",
+   "listing_detail": "비상장 Zrt. — BSE 공시 채권발행사(공개 감사 연결재무); Duna Group 중심사(도로·교량·터널)",
+   "fiscal_period": "FY2025",
+   "currency": "HUF",
+   "local_b": {
+    "revenue": 454.963217,
+    "operating_income": 58.870564,
+    "net_income": 51.247672,
+    "total_liabilities": 455.328641,
+    "total_equity": 242.990895,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 187.39,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": null,
+   "credit_rating": null,
+   "missing_fields": {
+    "backlog": "미확인 — 수주잔고 수치 미확보"
+   },
+   "sources": [
+    {
+     "label": "BSE — Duna Aszfalt Zrt. 2025 összevont (konszolidált) beszámoló (감사 연결재무)",
+     "url": "https://bse.hu/site/newkib/hu/2026.06./Duna_Aszfalt_Zrt._2025._uzleti_evre_vonatkozo_osszevont_konszolidalt_beszamolo_129492530"
+    },
+    {
+     "label": "Duna Aszfalt 2025 konszolidált — könyvvizsgálói jelentés (eszköz 757,347,406 eFt)",
+     "url": "https://bse.hu/newkibdata/129492530/Duna%20Aszfalt%202025.konsz.jel.pdf"
+    }
+   ],
+   "notes": "비상장(자체 주주 중심)이나 BSE에 채권 발행사로 공시한 감사 연결재무 확보. 2025년 순매출 454,963m HUF, 영업이익 58,871m(12.9%), 세후이익 51,248m(수정 50,282m). 2025년 $400m 유로본드 발행. 수주잔고 수치 미확인. 수정 순이익 50,282,356 eFt.",
+   "nat_group": "유럽",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "entity_scope": "Duna Aszfalt Zrt. 연결(헝가리 회계법·감사)"
+  },
+  {
+   "id": "ro_simtel",
+   "profile_ids": [],
+   "name_ko": "Simtel Team",
+   "name_en": "Simtel Team S.A. (Grupul Simtel)",
+   "nat": "루마니아",
+   "listing_status": "상장",
+   "listing_detail": "BVB: SMTL (Piața Principală, Standard) — 재생에너지·통신 EPC(태양광·저장장치)",
+   "fiscal_period": "FY2025",
+   "currency": "RON",
+   "local_b": {
+    "revenue": 0.598367107,
+    "operating_income": 0.020592534,
+    "net_income": 0.009838751,
+    "total_liabilities": 0.511855298,
+    "total_equity": 0.125443373,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 408.04,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": null,
+   "credit_rating": null,
+   "missing_fields": {
+    "backlog": "미확인 — 수주잔고 수치 미확보"
+   },
+   "sources": [
+    {
+     "label": "Simtel Team Consolidated Financial Statements 31.12.2025 (audited, IFRS EU)",
+     "url": "https://simtel.ro/wp-content/uploads/2026/03/SMTL_Consolidated-Financial-Statements-31.12.2025_EN.pdf"
+    },
+    {
+     "label": "Simtel 2025 Annual Report (키 수치·부문)",
+     "url": "https://simtel.ro/wp-content/uploads/2026/03/SMTL_20260326183803_EN-SMTL-2025-Annual-Report-final.pdf"
+    }
+   ],
+   "notes": "매출 598.4m RON(core,+69%), 영업이익 20.6m(3.4%), 순익 9.84m. 부채비율 408%. 에너지 공급 비중 확대(저마진)로 이익률 하락.",
+   "nat_group": "유럽",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "entity_scope": "Simtel Team S.A. 연결(IFRS EU 감사)"
+  },
+  {
+   "id": "sk_vahostav",
+   "profile_ids": [],
+   "name_ko": "VÁHOSTAV",
+   "name_en": "VÁHOSTAV, a.s.",
+   "nat": "슬로바키아",
+   "listing_status": "비상장",
+   "listing_detail": "비상장 — 체코 GEOSAN CONSTRUCTION SK a.s. 100% 자회사(Geosan 그룹); 브라티슬라바·질리나, 도로·터널·지하연속벽",
+   "fiscal_period": "FY2025",
+   "currency": "EUR",
+   "local_b": {
+    "revenue": 0.203011806,
+    "operating_income": 0.002998086,
+    "net_income": 0.003140121,
+    "total_liabilities": 0.105986439,
+    "total_equity": 0.020047585,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 528.67,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": null,
+   "credit_rating": null,
+   "missing_fields": {
+    "backlog": "미확인"
+   },
+   "sources": [
+    {
+     "label": "Register účtovných závierok (RUZ) — VÁHOSTAV, a.s. 2025 IFRS účtovná závierka (감사)",
+     "url": "https://www.registeruz.sk/cruz-public/domain/financialreport/attachment/12986645"
+    },
+    {
+     "label": "RUZ — VÁHOSTAV 2025 report page",
+     "url": "https://www.registeruz.sk/cruz-public/domain/financialreport/show/10439070"
+    }
+   ],
+   "notes": "매출(건설계약+직접시공+자재판매) 203.0m EUR; 기타영업수익 포함 총영업수익 212.3m. 영업이익 2.998m(총영업수익 대비 1.4%). 순익 3.14m. 자본 20.0m·부채 106.0m → 부채비율 528.7%. 2014-15 재조정(restrukturalizácia) 이력.",
+   "nat_group": "유럽",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "entity_scope": "VÁHOSTAV, a.s. 단독(IFRS EU 감사, RUZ 공시)"
+  },
+  {
+   "id": "mk_granit",
+   "profile_ids": [],
+   "name_ko": "GD Granit AD Skopje",
+   "name_en": "GD Granit AD Skopje",
+   "nat": "북마케도니아",
+   "listing_status": "상장",
+   "listing_detail": "MSE: GRNT (공식시장, 2003-01-22 상장) — 토목·건축·수리 건설(70년 업력)",
+   "fiscal_period": "FY2025",
+   "currency": "MKD",
+   "local_b": {
+    "revenue": 2.647285,
+    "operating_income": 0.043452,
+    "net_income": 0.19486,
+    "total_liabilities": 1.482145,
+    "total_equity": 7.918293,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 18.72,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": null,
+   "credit_rating": null,
+   "missing_fields": {
+    "backlog": "미확인"
+   },
+   "sources": [
+    {
+     "label": "GD Granit AD Skopje — Independent Auditor Report and Consolidated FS 31.12.2025 (영문)",
+     "url": "https://granit.com.mk/wp-content/uploads/2026/04/5.2-Short-version-consolidated-financial-report-2025-1.pdf"
+    },
+    {
+     "label": "MSE — Granit AD Skopje issuer data (2025: operating profit 43,451; equity 7,918,288; liabilities 1,482,150)",
+     "url": "https://www.mse.mk/en/issuer/granit-ad-skopje/"
+    }
+   ],
+   "notes": "매출 2,647m MKD, 영업이익 43.5m(1.6%), 순익 194.9m(투자수익 146.8m 포함). 부채비율 18.7%로 업계 최저 수준. TED 원장 EBRD 2026 철도 낙찰 1건.",
+   "nat_group": "유럽",
+   "enr_intl_rank": null,
+   "enr_year": null,
+   "enr_source_url": null,
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "entity_scope": "GD Granit AD Skopje 연결(IFRS 감사, Mur Stevens)"
+  },
+  {
+   "id": "tr_gap_yatirim",
+   "profile_ids": [],
+   "name_ko": "GAP İnşaat (Çalık Holding 건설 계열)",
+   "name_en": "GAP İnşaat Yatırım ve Dış Ticaret A.Ş.",
+   "nat": "튀르키예",
+   "listing_status": "비상장",
+   "listing_detail": "비상장 — Çalık Holding A.Ş. 99.60% (Çalık Holding 2025 konsolide dipnot 1.3; kalan %0.40 azınlık). KAP üyesi (kod GAPIN, pay kotu yok — tahvil ihraççısı olarak kayıtlı). İstanbul, 1996 설립.",
+   "fiscal_period": "FY2024 (2024-01-01~2024-12-31 · 2024-12-31 결산 · 연결 감사 · Bağımsız Denetçi Güney Bağımsız Denetim ve SMMM A.Ş. (Ernst & Young Global Limited üyesi) · denetçi raporu 2025-06-02 Olumlu görüş · KAP 1444839, 2025-06-02 20:03 게시)",
+   "currency": "TRY",
+   "local_b": {
+    "revenue": 14.000809,
+    "operating_income": 0.535089,
+    "net_income": 0.380884,
+    "total_liabilities": 26.655303,
+    "total_equity": 11.657498,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 228.65,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": "미확인 — KAP FY2024 감사 재무제표·Faaliyet Raporu에 수주잔고(backlog) 금액 공시 없음. JCR 2026 등급보고서는 'sizeable backlog' 정성 언급만(금액 없음).",
+   "operating_margin_basis": "TFRS 연결 손익계산서 'ESAS FAALİYET KARI (ZARARI)' 535,089천 TL ÷ Hasılat 14,000,809천 TL = 3.82% (FY2023: 230,368/6,240,244 = 3.69%). ⚠ 회사 연차보고서(Faaliyet Raporu, KAP 1444834)는 'FAALİYET KARI' 로 1,128,506천 TL(8.06%)를 병기 — 이는 손익계산서의 'FİNANSMAN GELİRİ (GİDERİ) ÖNCESİ FAALİYET KARI (ZARARI)' 로, Yatırım Faaliyetlerinden Gelirler 593,645천 TL(투자부동산 공정가치 이익 590,871천 TL 포함)·Giderler −228천 TL를 포함한 수치다. 영업손익 라인은 Esas Faaliyet Kârı 535,089천 TL. EBITDA(특별손익 제외)는 JCR 기준 3.44%(FY2024).",
+   "credit_rating": "JCR Eurasia Rating (2026-09-28, Update): National Long-Term Issuer Credit Rating A- (tr) / Positive · Short-Term J2 (tr) / Positive · International FC/LC ICR BB / Stable · ISR A- (tr)/Positive, J2 (tr)/Positive. 직전: 2025-09-26 A- (tr) Stable · J2 (tr) Stable · BB Stable (2024-09-26 A- (tr) Stable · J1 (tr) Stable).",
+   "missing_fields": {
+    "backlog": "미확인 — KAP·Faaliyet Raporu·JCR 모두 금액 미공시",
+    "fy2025_audited_statements": "KAP 2026년 공시 0건(FY2025 재무보고 미제출). JCR 2026-09-28 보고서가 FY2025·1H2026 감사 연결재무를 반영한다고 기술(EBITDA margin FY2025 2.64%)했으나 원문 수치 미공개",
+    "ias29_notes_original": "KAP 제출 PDF에 주석 미포함 — 주석 원문 미확인"
+   },
+   "sources": [
+    {
+     "label": "KAP — GAP İnşaat 31.12.2024 연결 Finansal Rapor (Bağımsız Denetim Raporu dahil, 13p; 2025-06-02 20:03 게시)",
+     "url": "https://www.kap.org.tr/tr/Bildirim/1444839"
+    },
+    {
+     "label": "KAP — GAP İnşaat 31.12.2024 Faaliyet Raporu (Konsolide, imzalı ek; ciro 14.000.809.000 TL · Türkmenistan 12.764.693.919 TL · personel 2.150)",
+     "url": "https://www.kap.org.tr/tr/Bildirim/1444834"
+    },
+    {
+     "label": "KAP — GAP İnşaat Faaliyet Raporu eki PDF (file download)",
+     "url": "https://www.kap.org.tr/tr/api/file/download/4028328d969f295401973176feb31756"
+    },
+    {
+     "label": "KAP — GAP İnşaat 31.12.2023 Finansal Rapor (karşılaştırma)",
+     "url": "https://www.kap.org.tr/tr/Bildirim/1299799"
+    },
+    {
+     "label": "KAP — GAP İnşaat şirket sayfası (GAPIN)",
+     "url": "https://www.kap.org.tr/tr/sirket-bilgileri/ozet/8acae2c4794d364801798f805ab51017"
+    },
+    {
+     "label": "KAP — GAP İnşaat Özet Finansal Bilgiler (2021~2024)",
+     "url": "https://www.kap.org.tr/tr/sirket-finansal-bilgileri/8acae2c4794d364801798f805ab51017"
+    },
+    {
+     "label": "JCR Eurasia Rating — Gap İnşaat summary page 2026 (Publishing Date 28/09/2026)",
+     "url": "https://www.jcrer.com.tr/documents/Reports/jcrer_gap_Insaat_summarypage_2026.pdf"
+    },
+    {
+     "label": "JCR Eurasia Rating — Gap İnşaat summary page 2025 (Publishing Date 26/09/2025)",
+     "url": "https://www.jcrer.com.tr/documents/Reports/jcrer_gap_Insaat_summarypage_2025.pdf"
+    },
+    {
+     "label": "JCR Eurasia Rating — GAP İnşaat derecelendirme sayfası (documentId 62698845-48e7-415f-95f3-40f844d7f3ec)",
+     "url": "https://www.jcrer.com.tr/tr/derecelendirme/raporlar/kredi-derecelendirme/gap-insaat-yatirim-ve-dis-tic-as?documentId=62698845-48e7-415f-95f3-40f844d7f3ec"
+    },
+    {
+     "label": "Çalık Holding 2025 TFRS TL Konsolide Finansal Tablolar (Gap İnşaat 99.60% bağlı ortaklık — dipnot 1.3; not 36'da Çalık Enerji özet tablosu var, Gap İnşaat özet tablosu yok)",
+     "url": "https://calik.com/calik/cdn/uploads/000002830_calik-holding-31122025-tfrs-tl-imzali.pdf"
+    },
+    {
+     "label": "Çalık Holding 2025 TFRS USD Konsolide Finansal Tablolar",
+     "url": "https://calik.com/calik/cdn/uploads/000002831_calik-holding-31122025-tfrs-usd-signed.pdf"
+    }
+   ],
+   "notes": "Çalık Holding'in bayrak inşaat şirketi (1996 İstanbul). FY2024 konsolide: hasılat 14.000,8 mn TL (+124% vs 6.240,2 mn), Esas Faaliyet Kârı 535,1 mn TL (%3.82), net kâr 380,9 mn TL (−41%), toplam varlık 38.312,8 mn TL, yükümlülük 26.655,3 mn TL, özkaynak 11.657,5 mn TL (D/E 228.65%). Cironun 12.764,7 mn TL'si (%91.2) Türkmenistan projelerinden. Personel 2.150 (31.12.2024). Çalık Holding 2025 not 36'da inşaat sektörü konsolide bağlı ortaklıkları olarak Çalık Enerji ve Gap İnşaat birlikte anılıyor; çıkar grupları için ayrı özet tablo yalnızca Çalık Enerji için verilmiş(Gap %99.6 olduğundan kontrol gücü olmayan pay önemsiz). JCR 2026-09-28: ENR 2026 115위(2025 142 · 2024 176); 1H2026 itibarıyla 11 bağlı ortaklık + 2 iş ortaklığı, personel 1.995 (FYE2025 2.104). JCR 2026 grafik oranları (2023→2024→2025): EBITDA marjı 8.19 → 3.44 → 2.64%; Adj. Net Borç/FAVÖK 6.02 → 10.55 → 13.02x; Adj. Borç/Sermaye 29.97 → 36.79 → 39.85%; Cari oran 1.56 → 1.22 → 1.56x; ROAE 7.77 → 3.46 → 15.76%; FAVÖK/Adj.Faiz 0.79 → 1.28 → 5.11x. ⚠ USD 환산은 데이터셋 FX(TRY 51.615627/USD) 적용 참고치(명목 TL 기준). ⚠ FY2024 수치는 TMS 29 미적용(명목)으로 판단 — 타 튀르키예 기업(IC İçtaş·IC Enterra 등)의 'satın alma gücü' 기준 수치와 직접 비교 시 주의. 원장 낙찰 매칭 0건.",
+   "nat_group": "튀르키예",
+   "enr_intl_rank": 115,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": 142,
+   "enr_prev_year": 2025,
+   "former_names": []
+  },
+  {
+   "id": "cn_shanghai_construction",
+   "profile_ids": [],
+   "name_ko": "上海建工",
+   "name_en": "Shanghai Construction Group Co. Ltd.",
+   "nat": "중국",
+   "listing_status": "상장",
+   "listing_detail": "SSE 600170 — 上海建工集团股份有限公司(상하이시 SASAC 계열). 2025 연차보고서 2026-04-15 공시.",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · CAS · 연차보고서)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 205.996611,
+    "operating_income": 1.80236,
+    "net_income": 1.034289,
+    "total_liabilities": 318.30821,
+    "total_equity": 51.771243,
+    "backlog": 333.456
+   },
+   "debt_to_equity_pct_reported": 614.84,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": "2025-12-31 在手订单 3,334.56억 위안(미착수 409.25억 + 시공중 미완공 2,925.31억); 2025년 신규 수주 2,529.42억 위안 — 2025 연차보고서.",
+   "operating_margin_basis": "CAS '营业利润' 18.02억 ÷ 营业总收入 2,059.97억 = 0.88%",
+   "credit_rating": null,
+   "missing_fields": {
+    "credit_rating": "미확인 — 발행사 신용등급 별도 미검증",
+    "audit_opinion": "연차보고서 감사보고서 표준 의견 여부 별도 미확인"
+   },
+   "sources": [
+    {
+     "label": "上海建工集团股份有限公司 2025年年度报告 (cninfo, 2026-04-15 — 재무제표·신규수주·재공주문)",
+     "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225104758.PDF"
+    },
+    {
+     "label": "新浪财经 600170 2025 利润表/资产负债表 (연차보고서 전사 대조)",
+     "url": "https://money.finance.sina.com.cn/corp/go.php/vFD_ProfitStatement/stockid/600170/ctrl/2025/displaytype/4.phtml"
+    }
+   ],
+   "notes": "FY2025: 매출 2,059.97억 위안(−31.4%), 영업이익 18.02억 위안(0.88%), 귀속순이익 12.37억 위안. 총자산 3,700.79억·총부채 3,183.08억·자본 517.71억(부채비율 614.8%; 공시 资产负债率 86.01%). 2025년 신규수주 2,529.42억(−22%), 재공주문 3,334.56억. 2025 ENR 해외 102위. ⚠ 상장사 연결 기준.",
+   "nat_group": "중국",
+   "enr_intl_rank": 102,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "上海建工集团股份有限公司",
+   "ticker": "600170.SS",
+   "entity_scope": "上海建工集团股份有限公司 연결 감사재무(CAS) — ENR \"Shanghai Construction Group Co. Ltd.\"와 동일 법인."
+  },
+  {
+   "id": "cn_sinosteel_equipment_engineering",
+   "profile_ids": [],
+   "name_ko": "中钢设备",
+   "name_en": "Sinosteel Equipment & Engineering Co. Ltd.",
+   "nat": "중국",
+   "listing_status": "상장모회사 자회사",
+   "listing_detail": "SZSE 000928 中钢国际工程技术股份有限公司(중강자본홀딩스 48.65%, 中国宝武·中钢集团 계열). ENR 엔티티 中钢设备有限公司은 100% 자회사.",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · CAS 감사 · 中钢国际 2025 연차보고서)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 13.914,
+    "operating_income": 0.689,
+    "net_income": 0.527,
+    "total_liabilities": 19.386,
+    "total_equity": 7.871,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 246.3,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": "2025년 신규 계약: 해외 145.90억 위안(전체의 72%) + 국내 58.08억 위안 = 약 203.98억 위안 — 연차보고서. 재공주문 금액은 미공시.",
+   "operating_margin_basis": "CAS '营业利润' 6.89억 ÷ 营业收入 139.14억 = 4.95%",
+   "credit_rating": null,
+   "missing_fields": {
+    "backlog": "연차보고서에 재공주문(在手订单) 금액 미공시",
+    "credit_rating": "발행사 공개 신용등급 미확인"
+   },
+   "sources": [
+    {
+     "label": "中钢国际工程技术股份有限公司 2025年年度报告 (cninfo, 2026-04-28 — 中钢设备 주요 자회사 실적표)",
+     "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225207450.PDF"
+    },
+    {
+     "label": "新浪财经 000928 2025 利润表/资产负债表",
+     "url": "https://money.finance.sina.com.cn/corp/go.php/vFD_ProfitStatement/stockid/000928/ctrl/2025/displaytype/4.phtml"
+    }
+   ],
+   "notes": "FY2025(中钢设备 별도): 매출 139.14억 위안, 영업이익 6.89억(4.95%), 순이익 5.27억. 총자산 272.57억·자본 78.71억(도출 부채 193.86억 → 부채비율 246.3%). 2025년 신규수주 해외 145.90억(72%)·국내 58.08억. 모회사 연결 매출 139.14억(−21.2%), 영업이익 6.84억(4.92%), 순이익 5.22억. ⚠ ENR 엔티티는 자회사 中钢设备 — 연결과 거의 같으나 부채·자본은 별도 수치 사용.",
+   "nat_group": "중국",
+   "enr_intl_rank": 69,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "中钢设备有限公司 (中钢国际 000928 100% 자회사)",
+   "ticker": "000928.SZ (모회사 中钢国际工程技术股份有限公司)",
+   "entity_scope": "中钢设备有限公司(ENR 엔티티, 中钢国际 100% 자회사) 별도 수치 — 中钢国际 2025 연차보고서 \"主要子公司\" 공시. 모회사 中钢国际 연결: 매출 139.14억·영업이익 6.84억·총부채 186.05억·자본 86.81억(부채비율 214.3%)."
+  },
+  {
+   "id": "cn_china_nuclear_eng",
+   "profile_ids": [],
+   "name_ko": "中国核工业建设",
+   "name_en": "China Nuclear Engineering & Construction Corp. Ltd.",
+   "nat": "중국",
+   "listing_status": "상장",
+   "listing_detail": "SSE 601611 — 中国核建(中国核工业建设股份有限公司). 지배주주 中国核工业建设集团有限公司(중핵그룹).",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · CAS 감사 · 연차보고서 2026-04-25)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 101.916,
+    "operating_income": 2.808853,
+    "net_income": 2.317817,
+    "total_liabilities": 187.122746,
+    "total_equity": 50.856411,
+    "backlog": 288.7136
+   },
+   "debt_to_equity_pct_reported": 367.94,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": "2025-12-31 재공주문 2,887.14억 위안(미착수 766.02억 + 시공중 미완공 2,121.12억) — 연차보고서. 핵공정 부문 신규수주 564.14억(+2.3%)·부문 매출 376.75억.",
+   "operating_margin_basis": "CAS '营业利润' 28.09억 ÷ 营业总收入 1,019.16억 = 2.76%",
+   "credit_rating": null,
+   "missing_fields": {
+    "credit_rating": "발행사 공개 신용등급 별도 미검증"
+   },
+   "sources": [
+    {
+     "label": "中国核建 2025年年度报告 (cninfo, 2026-04-25 — 재공주문·부문 실적)",
+     "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225187216.PDF"
+    },
+    {
+     "label": "新浪财经 601611 2025 利润表/资产负债表",
+     "url": "https://money.finance.sina.com.cn/corp/go.php/vFD_ProfitStatement/stockid/601611/ctrl/2025/displaytype/4.phtml"
+    }
+   ],
+   "notes": "FY2025: 매출 1,019.16억 위안(−10.2%), 영업이익 28.09억(2.76%), 순이익 23.18억·귀속 13.19억. 총자산 2,379.79억·총부채 1,871.23억·자본 508.56억(부채비율 367.9%; 공시 资产负债率 78.63%). 재공주문 2,887.14억. 2025 ENR 해외 121위.",
+   "nat_group": "중국",
+   "enr_intl_rank": 121,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "中国核工业建设股份有限公司 (中国核建)",
+   "ticker": "601611.SS",
+   "entity_scope": "中国核工业建设股份有限公司 연결 감사재무(CAS) — ENR \"China Nuclear Engineering & Construction Corp. Ltd.\" 동일 법인."
+  },
+  {
+   "id": "cn_china_nonferrous_metal",
+   "profile_ids": [],
+   "name_ko": "中国有色金属建设",
+   "name_en": "China Nonferrous Metal Industrial Foreign Engineering and Construction",
+   "nat": "중국",
+   "listing_status": "상장",
+   "listing_detail": "SZSE 000758 — 中国有色金属建设股份有限公司(NFC). 지배주주 中国有色矿业集团有限公司(CNMC).",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · CAS · 标准无保留意见 감사 · 연차보고서 2026-04-28)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 10.12011,
+    "operating_income": 0.721795,
+    "net_income": 0.513372,
+    "total_liabilities": 15.232188,
+    "total_equity": 9.397956,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 162.08,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": "CAS '营业利润' 7.22억 ÷ 营业总收入 101.20억 = 7.13%",
+   "credit_rating": "대외承包工程기업 신용 AAA (업계 신용평가, 채권등급 아님)",
+   "missing_fields": {
+    "backlog": "재공주문 금액 미공시",
+    "credit_rating": "채권 발행사 신용등급 미확인(업계 AAA 신용평가만 확인)"
+   },
+   "sources": [
+    {
+     "label": "中色股份 2025年年度报告 (cninfo, 2026-04-28)",
+     "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225199883.PDF"
+    },
+    {
+     "label": "新浪财经 000758 2025 利润表/资产负债表",
+     "url": "https://money.finance.sina.com.cn/corp/go.php/vFD_ProfitStatement/stockid/000758/ctrl/2025/displaytype/4.phtml"
+    }
+   ],
+   "notes": "FY2025: 매출 101.20억 위안(+13.5%), 영업이익 7.22억(7.13%), 순이익 5.13억·귀속 4.76억. 총자산 246.30억·총부채 152.32억·자본 93.98억(부채비율 162.1%; 공시 资产负债率 61.84%). ⚠ 엔지니어링·광산·무역 혼합(비철금속 채굴·제련 자산 포함).",
+   "nat_group": "중국",
+   "enr_intl_rank": 104,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "中国有色金属建设股份有限公司 (中色股份 / NFC)",
+   "ticker": "000758.SZ",
+   "entity_scope": "中国有色金属建设股份有限公司 연결 감사재무(CAS) — ENR \"China Nonferrous Metal Industry's Foreign Engineering and Construction Co., Ltd.\" 동일 법인.",
+   "audit_opinion": "표준 무보수견 (2025 연차보고서)"
+  },
+  {
+   "id": "cn_china_aluminum_international",
+   "profile_ids": [],
+   "name_ko": "中铝国际工程",
+   "name_en": "China Aluminum International Engineering Corp. Ltd.",
+   "nat": "중국",
+   "listing_status": "상장",
+   "listing_detail": "SSE 601068 / HKEX 2068 — 中铝国际工程股份有限公司. 지배주주 中国铝业集团有限公司(Chinalco).",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · CAS 감사 · 연차보고서 2026-03-28)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 23.059806,
+    "operating_income": 0.373835,
+    "net_income": 0.380897,
+    "total_liabilities": 31.405356,
+    "total_equity": 9.141141,
+    "backlog": 54.12
+   },
+   "debt_to_equity_pct_reported": 343.56,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": "2025-12-31 재공주문 541.20억 위안(미착수 30.99억 + 시공중 미완공 510.21억); 2025년 신규수주 468.36억(+51.94%, EPC 283.2억·60.47%) — 연차보고서.",
+   "operating_margin_basis": "CAS '营业利润' 3.74억 ÷ 营业总收入 230.60억 = 1.62%",
+   "credit_rating": null,
+   "missing_fields": {
+    "credit_rating": "발행사 공개 신용등급 별도 미검증"
+   },
+   "sources": [
+    {
+     "label": "中铝国际工程股份有限公司 2025年年度报告 (cninfo, 2026-03-28 — 재공주문·신규수주)",
+     "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225048794.PDF"
+    },
+    {
+     "label": "新浪财经 601068 2025 利润表/资产负债表",
+     "url": "https://money.finance.sina.com.cn/corp/go.php/vFD_ProfitStatement/stockid/601068/ctrl/2025/displaytype/4.phtml"
+    }
+   ],
+   "notes": "FY2025: 매출 230.60억 위안(−3.9%), 영업이익 3.74억(1.62%), 순이익 3.81억·귀속 2.58억. 총자산 405.46억·총부채 314.05억·자본 91.41억(부채비율 343.6%; 공시 资产负债率 77.46%). 신규수주 468.36억(+51.9%), 재공주문 541.20억. 2025 ENR 해외 144위.",
+   "nat_group": "중국",
+   "enr_intl_rank": 144,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "中铝国际工程股份有限公司",
+   "ticker": "601068.SS / 2068.HK",
+   "entity_scope": "中铝国际工程股份有限公司 연결 감사재무(CAS) — ENR \"China Aluminum International Engineering Corp. Ltd.\" 동일 법인."
+  },
+  {
+   "id": "cn_china_wu_yi",
+   "profile_ids": [],
+   "name_ko": "中国武夷实业",
+   "name_en": "China Wu Yi Co. Ltd.",
+   "nat": "중국",
+   "listing_status": "상장",
+   "listing_detail": "SZSE 000797 — 中国武夷实业股份有限公司. 지배주주 福建建工集团有限责任公司(복건성 국유).",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · CAS · 표준 무보수견 · 연차보고서 정정판 2026-06-02)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 7.131878,
+    "operating_income": -0.177118,
+    "net_income": -0.349703,
+    "total_liabilities": 16.985397,
+    "total_equity": 5.406248,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 314.18,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": "CAS '营业利润' −1.77억 ÷ 营业总收入 71.32억 = −2.48%",
+   "credit_rating": null,
+   "missing_fields": {
+    "backlog": "재공주문 금액 미공시",
+    "credit_rating": "발행사 공개 신용등급 별도 미검증"
+   },
+   "sources": [
+    {
+     "label": "中国武夷 2025年年度报告(更正后) (cninfo, 2026-06-02)",
+     "url": "https://static.cninfo.com.cn/finalpage/2026-06-02/1225343938.PDF"
+    },
+    {
+     "label": "新浪财经 000797 2025 利润表/资产负债表",
+     "url": "https://money.finance.sina.com.cn/corp/go.php/vFD_ProfitStatement/stockid/000797/ctrl/2025/displaytype/4.phtml"
+    }
+   ],
+   "notes": "FY2025: 매출 71.32억 위안(+5.1%), 영업이익 −1.77억(−2.48%), 순이익 −3.50억·귀속 −4.51억(적자 전환; 2024 영업이익 +5.26억·귀속 +0.25억). 총자산 223.92억·총부채 169.85억·자본 54.06억(부채비율 314.2%; 공시 资产负债率 75.86%). 해외 신규수주 역대 최대(금액 미공시).",
+   "nat_group": "중국",
+   "enr_intl_rank": 155,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "中国武夷实业股份有限公司",
+   "ticker": "000797.SZ",
+   "entity_scope": "中国武夷实业股份有限公司 연결 감사재무(CAS) — ENR \"China Wu Yi Co. Ltd.\" 동일 법인. 해외사업(동아프리카·동남아) 포함.",
+   "audit_opinion": "표준 무보수견 (2025 연차보고서)"
+  },
+  {
+   "id": "cn_sichuan_road_bridge",
+   "profile_ids": [],
+   "name_ko": "四川公路桥梁建设",
+   "name_en": "Sichuan Road and Bridge (Group) Co. Ltd.",
+   "nat": "중국",
+   "listing_status": "상장모회사 자회사",
+   "listing_detail": "SSE 600039 四川路桥建设集团股份有限公司(지배주주 蜀道投资集团, 사천성 국유). ENR 엔티티 四川公路桥梁建设集团有限公司 = 四川路桥 100% 자회사.",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · CAS 감사(信永中和 XYZH/2026CDAA2B0241) · 연차보고서 2026-04-25)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 67.156886,
+    "operating_income": 4.887925,
+    "net_income": 3.912365,
+    "total_liabilities": 150.357284,
+    "total_equity": 34.982769,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 429.8,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": "CAS '营业利润' 48.88억 ÷ 营业收入 671.57억 = 7.28%",
+   "credit_rating": "AAA (本公司·路桥集团·交建集团 3개 주체 — 2025 연차보고서)",
+   "missing_fields": {
+    "backlog": "재공주문 금액 미공시(연차보고서에 수치 미확인)",
+    "asset_liability_ratio_pct": "자회사 별도 공시 없음(도출 부채비율 429.8%)"
+   },
+   "sources": [
+    {
+     "label": "四川路桥建设集团股份有限公司 2025年年度报告 (cninfo, 2026-04-25 — 路桥集团 주요 자회사 실적·신용등급)",
+     "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225177359.PDF"
+    },
+    {
+     "label": "四川路桥 2025年度审计报告 (新浪财经 — 信永中和 XYZH/2026CDAA2B0241, 路桥集团 100% 자회사 확인)",
+     "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12180447&stockid=600039"
+    },
+    {
+     "label": "新浪财经 600039 2025 利润表/资产负债表 (모회사 연결)",
+     "url": "https://money.finance.sina.com.cn/corp/go.php/vFD_ProfitStatement/stockid/600039/ctrl/2025/displaytype/4.phtml"
+    }
+   ],
+   "notes": "FY2025(路桥集团 별도): 매출 671.57억 위안, 영업이익 48.88억(7.28%), 순이익 39.12억. 총자산 1,853.40억·순자산 349.83억(도출 부채 1,503.57억 → 부채비율 429.8%). 모회사 四川路桥 연결 FY2025: 매출 1,151.11억(+7.3%), 영업이익 93.53억(8.13%), 귀속순이익 72.97억. 2025 ENR 해외 172위.",
+   "nat_group": "중국",
+   "enr_intl_rank": 172,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "四川公路桥梁建设集团有限公司 (四川路桥 600039 100% 자회사)",
+   "ticker": "600039.SS (모회사 四川路桥建设集团股份有限公司)",
+   "entity_scope": "四川公路桥梁建设集团有限公司(ENR 엔티티, 四川路桥 100% 자회사) 별도 수치 — 四川路桥 2025 연차보고서 \"主要子公司\" 공시(감사 연결 범위 내). 모회사 四川路桥 연결: 매출 1,151.11억·영업이익 93.53억·총부채 2,117.95억·자본 558.78억.",
+   "audit_opinion": "표준 무보수견 (信永中和, 2025년도 감사보고서)"
+  },
+  {
+   "id": "cn_zhejiang_communications_constr",
+   "profile_ids": [],
+   "name_ko": "浙江交工",
+   "name_en": "Zhejiang Communications Construction Group Co. Ltd.",
+   "nat": "중국",
+   "listing_status": "상장모회사 자회사",
+   "listing_detail": "SZSE 002061 浙江交通科技股份有限公司(지배주주 浙江省交通投资集团 43.12%). ENR 엔티티 浙江交工集团股份有限公司 = 浙江交科 100% 자회사, 중기채권 발행사(主体 AAA).",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · CAS 감사(容诚 容诚审字[2026]310Z0022号) · 연차보고서 2026-04-28)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 46.409521,
+    "operating_income": 1.467727,
+    "net_income": 1.127382,
+    "total_liabilities": 65.993411,
+    "total_equity": 17.355017,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 380.26,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": "2025년 신규 계약 742.35억 위안(浙江交科 연차보고서); 재공주문 금액은 미공시.",
+   "operating_margin_basis": "CAS '营业利润' 14.68억 ÷ 营业收入 464.10억 = 3.16%",
+   "credit_rating": "AAA/안정 (东方金诚 2025-07-14 추적평가, 浙江交工集团)",
+   "missing_fields": {
+    "backlog": "재공주문 금액 미공시"
+   },
+   "sources": [
+    {
+     "label": "浙江交通科技股份有限公司 2025年年度报告 (cninfo, 2026-04-28 — 浙江交工 주요 자회사 실적·신규계약·신용등급)",
+     "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225218745.PDF"
+    },
+    {
+     "label": "新浪财经 002061 2025 利润表/资产负债表",
+     "url": "https://money.finance.sina.com.cn/corp/go.php/vFD_ProfitStatement/stockid/002061/ctrl/2025/displaytype/4.phtml"
+    }
+   ],
+   "notes": "FY2025(浙江交工 별도): 매출 464.10억 위안, 영업이익 14.68억(3.16%), 순이익 11.27억. 총자산 833.48억·순자산 173.55억(도출 부채 659.93억 → 부채비율 380.2%). 2025년 신규 계약 742.35억, 해외 24개국. 2025 ENR 해외 198위. ⚠ 모회사 浙江交科 연결 영업이익 14.66억과 사실상 동일.",
+   "nat_group": "중국",
+   "enr_intl_rank": 198,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "浙江交工集团股份有限公司 (浙江交科 002061 100% 자회사)",
+   "ticker": "002061.SZ (모회사 浙江交通科技股份有限公司)",
+   "entity_scope": "浙江交工集团股份有限公司(ENR 엔티티, 浙江交科 100% 자회사) 별도 수치 — 浙江交科 2025 연차보고서 \"主要子公司\" 공시. 모회사 浙江交科 연결과 매출 동일(464.10억).",
+   "audit_opinion": "표준 무보수견 (容诚, 2025년도)"
+  },
+  {
+   "id": "cn_long_jian_road",
+   "profile_ids": [],
+   "name_ko": "龙建路桥",
+   "name_en": "Long Jian Road & Bridge Co. Ltd.",
+   "nat": "중국",
+   "listing_status": "상장",
+   "listing_detail": "SSE 600853 — 龙建路桥股份有限公司. 지배주주 黑龙江省建设投资集团有限公司.",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · CAS 감사 · 연차보고서 2026-04-25)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 17.61346,
+    "operating_income": 0.502772,
+    "net_income": 0.394208,
+    "total_liabilities": 30.920209,
+    "total_equity": 7.004694,
+    "backlog": 30.111615
+   },
+   "debt_to_equity_pct_reported": 441.42,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": "2025-12-31 재공주문 301.12억 위안(미착수 89.65억 + 시공중 미완공 211.46억); 2025년 신규수주 217.23억(398건) — 연차보고서.",
+   "operating_margin_basis": "CAS '营业利润' 5.03억 ÷ 营业总收入 176.13억 = 2.85%",
+   "credit_rating": null,
+   "missing_fields": {
+    "credit_rating": "발행사 공개 신용등급 별도 미검증"
+   },
+   "sources": [
+    {
+     "label": "龙建股份 2025年年度报告 (cninfo, 2026-04-25 — 재공주문·신규수주)",
+     "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225178170.PDF"
+    },
+    {
+     "label": "新浪财经 600853 2025 利润表/资产负债表",
+     "url": "https://money.finance.sina.com.cn/corp/go.php/vFD_ProfitStatement/stockid/600853/ctrl/2025/displaytype/4.phtml"
+    }
+   ],
+   "notes": "FY2025: 매출 176.13억 위안(−3.7%), 영업이익 5.03억(2.85%), 순이익 3.94억·귀속 3.89억. 총자산 379.25억·총부채 309.20억·자본 70.05억(부채비율 441.4%; 공시 资产负债率 81.53%). 신규수주 217.23억, 재공주문 301.12억. 2025 ENR 해외 219위.",
+   "nat_group": "중국",
+   "enr_intl_rank": 219,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "龙建路桥股份有限公司",
+   "ticker": "600853.SS",
+   "entity_scope": "龙建路桥股份有限公司 연결 감사재무(CAS) — ENR \"Long Jian Road & Bridge Co. Ltd.\" 동일 법인."
+  },
+  {
+   "id": "cn_anhui_construction_engineering",
+   "profile_ids": [],
+   "name_ko": "安徽建工",
+   "name_en": "Anhui Construction Engineering Group Co. Ltd.",
+   "nat": "중국",
+   "listing_status": "상장",
+   "listing_detail": "SSE 600502 — 安徽建工集团股份有限公司(安徽建工). 지배주주 安徽建工集团控股有限公司(안후이성 SASAC).",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · CAS 감사 · 연차보고서 2026-03-28)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 83.197999,
+    "operating_income": 3.050711,
+    "net_income": 2.220236,
+    "total_liabilities": 197.517313,
+    "total_equity": 30.850094,
+    "backlog": 208.486541
+   },
+   "debt_to_equity_pct_reported": 640.25,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": "2025-12-31 인프라투자·공정류 재공주문 2,084.87억 위안(미착수 1,009.31억 + 시공중 미완공 1,075.56억); 2025년 신규수주 1,626.08억(539건) — 연차보고서.",
+   "operating_margin_basis": "CAS '营业利润' 30.51억 ÷ 营业总收入 831.98억 = 3.67%",
+   "credit_rating": "AAA (2025 연차보고서 — 主体信用等级 AAA)",
+   "missing_fields": {},
+   "sources": [
+    {
+     "label": "安徽建工 2025年年度报告 (cninfo, 2026-03-28 — 재공주문·신규수주·AAA)",
+     "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225040976.PDF"
+    },
+    {
+     "label": "新浪财经 600502 2025 利润表/资产负债表",
+     "url": "https://money.finance.sina.com.cn/corp/go.php/vFD_ProfitStatement/stockid/600502/ctrl/2025/displaytype/4.phtml"
+    }
+   ],
+   "notes": "FY2025: 매출 831.98억 위안(−13.8%), 영업이익 30.51억(3.67%), 순이익 22.20억·귀속 15.26억(+13.5%). 총자산 2,283.67억·총부채 1,975.17억·자본 308.50억(부채비율 640.2%; 공시 资产负债率 86.49%). 신규수주 1,626.08억, 재공주문 2,084.87억. 主体信用 AAA.",
+   "nat_group": "중국",
+   "enr_intl_rank": 249,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "安徽建工集团股份有限公司",
+   "ticker": "600502.SS",
+   "entity_scope": "安徽建工集团股份有限公司 연결 감사재무(CAS) — ENR \"Anhui Construction Engineering Group Co. Ltd.\" 동일 법인."
+  },
+  {
+   "id": "cn_jereh_oil_gas",
+   "profile_ids": [],
+   "name_ko": "杰瑞石油天然气工程",
+   "name_en": "Jereh Oil & Gas Engineering Corp.",
+   "nat": "중국",
+   "listing_status": "상장모회사 자회사",
+   "listing_detail": "SZSE 002353 杰瑞股份(烟台杰瑞石油服务集团股份有限公司). ENR 엔티티 杰瑞石油天然气工程有限公司은 杰瑞股份 100% 자회사(民营, 실질지배 孙伟杰·王坤晓·刘贞峰).",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · CAS 감사(中喜 中喜财审2026S01279号, 표준 무보수견) · 연차보고서 2026-04-17)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 4.682965,
+    "operating_income": 0.898195,
+    "net_income": 0.763824,
+    "total_liabilities": 5.251943,
+    "total_equity": 3.493935,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 150.32,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": "CAS '营业利润' 8.98억 ÷ 营业收入 46.83억 = 19.18%",
+   "credit_rating": null,
+   "missing_fields": {
+    "backlog": "재공주문 금액 미공시",
+    "credit_rating": "발행사 공개 신용등급 미확인(비상장 자회사)"
+   },
+   "sources": [
+    {
+     "label": "烟台杰瑞石油服务集团股份有限公司 2025年年度报告 (cninfo, 2026-04-17 — 杰瑞石油天然气工程 주요 자회사 실적)",
+     "url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225113312.PDF"
+    },
+    {
+     "label": "杰瑞股份 2025年年度审计报告 (新浪财经 — 中喜财审2026S01279号)",
+     "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12103165&stockid=002353"
+    },
+    {
+     "label": "新浪财经 002353 2025 利润表/资产负债表 (모회사 연결)",
+     "url": "https://money.finance.sina.com.cn/corp/go.php/vFD_ProfitStatement/stockid/002353/ctrl/2025/displaytype/4.phtml"
+    }
+   ],
+   "notes": "FY2025(杰瑞石油天然气工程 별도): 매출 46.83억 위안(+69.4%), 영업이익 8.98억(19.18%), 순이익 7.64억. 총자산 87.46억·순자산 34.94억(도출 부채 52.52억 → 부채비율 150.3%). 모회사 杰瑞股份 연결 FY2025: 매출 162.23억(+21.5%), 영업이익 34.35억(21.17%), 귀속순이익 26.80억. 2025 ENR 해외 157위. ⚠ 오일·가스 장비·EPC 혼합 기업의 엔지니어링 법인.",
+   "nat_group": "중국",
+   "enr_intl_rank": 157,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "杰瑞石油天然气工程有限公司 (杰瑞股份 002353 100% 자회사)",
+   "ticker": "002353.SZ (모회사 烟台杰瑞石油服务集团股份有限公司)",
+   "entity_scope": "杰瑞石油天然气工程有限公司(ENR 엔티티, 100% 자회사) 별도 수치 — 杰瑞股份 2025 연차보고서 \"主要子公司\" 공시. 모회사 杰瑞股份 연결: 매출 162.23억·영업이익 34.35억·총부채 152.13억·자본 239.17억.",
+   "audit_opinion": "표준 무보수견 (中喜会计师事务所, 杰瑞股份 2025년도 감사보고서)"
+  },
+  {
+   "id": "cn_shaanxi_construction_engineering",
+   "profile_ids": [],
+   "name_ko": "陕西建工",
+   "name_en": "Shaanxi Construction Engineering Holding Group Co.",
+   "nat": "중국",
+   "listing_status": "상장모회사 자회사",
+   "listing_detail": "SSE 600248 陕建股份. ENR 엔티티는 비상장 모회사 陕西建工控股集团有限公司(陕建控股, 산시성 SASAC 100%, 陕建股份 66.82% 지주). 모회사는 中期票据·공모채(24建控债 241289.SH 등) 발행사.",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · CAS 감사 · 연차보고서 2026-04-30)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 127.90364,
+    "operating_income": 0.683106,
+    "net_income": 0.434311,
+    "total_liabilities": 312.294325,
+    "total_equity": 37.438527,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 834.15,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": "2025년 신규 계약 총액 2,609.26억 위안 — 연차보고서. 재공주문 금액은 미공시.",
+   "operating_margin_basis": "CAS '营业利润' 6.83억 ÷ 营业总收入 1,279.04억 = 0.53%",
+   "credit_rating": null,
+   "missing_fields": {
+    "entity_scope": "ENR 엔티티는 비상장 모회사 陕建控股 — 모회사 FY2025 감사재무 미확보, 상장 자회사 陕建股份로 대체",
+    "backlog": "재공주문 금액 미공시",
+    "credit_rating": "발행사 신용등급 별도 미검증"
+   },
+   "sources": [
+    {
+     "label": "陕西建工集团股份有限公司 2025年年度报告 (cninfo, 2026-04-30 — 신규계약·재무제표)",
+     "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262130.PDF"
+    },
+    {
+     "label": "新浪财经 600248 2025 利润表/资产负债表",
+     "url": "https://money.finance.sina.com.cn/corp/go.php/vFD_ProfitStatement/stockid/600248/ctrl/2025/displaytype/4.phtml"
+    },
+    {
+     "label": "陕西建工控股集团有限公司 2024年年度报告 (中国货币网 — 모회사, 참고)",
+     "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?contentId=3109011&mode=open&priority=0"
+    }
+   ],
+   "notes": "FY2025(陕建股份 600248): 매출 1,279.04억 위안(−15.4%), 영업이익 6.83억(0.53%), 순이익 4.34억·귀속 2.25억(−92.4%; 신용·자산감액 69.62억). 총자산 3,497.33억·총부채 3,122.94억·자본 374.39억(부채비율 834.1%; 공시 资产负债率 89.30%). 신규계약 2,609.26억. ⚠ ENR \"Holding Group\" = 모회사 陕建控股 — 상장 자회사 대체치임(모회사 연결은 규모가 더 큼).",
+   "nat_group": "중국",
+   "enr_intl_rank": 125,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "陕西建工集团股份有限公司 (陕建股份, 陕西建工控股集团 66.82% 자회사)",
+   "ticker": "600248.SS (모회사 陕西建工控股集团有限公司 — 비상장)",
+   "entity_scope": "⚠ ENR 엔티티(陕西建工控股集团有限公司)의 FY2025 감사 연결재무는 미확보 → 상장 핵심 자회사 陕西建工集团股份有限公司(600248, 66.82%) 연결 감사재무로 대체. 모회사 연결 규모는 더 큼(2023년 모회사 매출 2,411.25억 vs 상장사 1,805.55억)."
+  },
+  {
+   "id": "cn_xpcc_construction_engineering",
+   "profile_ids": [],
+   "name_ko": "新疆生产建设兵团建设工程",
+   "name_en": "XPCC Construction & Engineering (Group) Co. Ltd.",
+   "nat": "중국",
+   "listing_status": "비상장·채권공시",
+   "listing_detail": "비상장(중앙 지주: 新疆生产建设兵团, 신장생산건설병단 국유). 中期票据 발행사(26兵团建工MTN001 등), 21兵建01(188448.SH) 회사채. 상장 자회사 北新路桥(002307.SZ) 지주.",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · CAS 감사(天健审【2026】14-6号, 표준 무보수견) · 2026년 MTN 募集说明书)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 43.589941,
+    "operating_income": 0.64466,
+    "net_income": 0.483181,
+    "total_liabilities": 73.381451,
+    "total_equity": 24.399654,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 300.75,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": "CAS '营业利润' 6.45억 ÷ 营业总收入 435.90억 = 1.48%",
+   "credit_rating": "AA+/안정 (联合资信 2024-06-27 추적평가; 21兵建01 AA+)",
+   "missing_fields": {
+    "backlog": "재공주문 금액 미확인"
+   },
+   "sources": [
+    {
+     "label": "新疆生产建设兵团建设工程(集团)有限责任公司 2026年度第一期中期票据基础募集说明书 (2026-05 — 2023~2025 재무제표)",
+     "url": "https://pdf.dfcfw.com/pdf/H2_AN202606101823418117_1.pdf"
+    },
+    {
+     "label": "联合资信 — 兵团建工 2024年跟踪评级报告 (AA+/안정)",
+     "url": "https://www.lhratings.com/reports/B0666-P43173-2019-GZ2024.pdf"
+    }
+   ],
+   "notes": "FY2025: 매출 435.90억 위안(+10.8%), 영업이익 6.45억(1.48%), 순이익 4.83억. 총자산 977.81억·총부채 733.81억·자본 244.00억(부채비율 300.8%; 공시 资产负债率 75.05%). 유이자부채 532.59억(총부채의 72.6%). 상장 자회사 北新路桥(002307) FY2025: 매출 113.18억·영업이익 0.13억·귀속순이익 −1.01억. 2025 ENR 해외 132위.",
+   "nat_group": "중국",
+   "enr_intl_rank": 132,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "新疆生产建设兵团建设工程(集团)有限责任公司 (兵团建工)",
+   "entity_scope": "新疆生产建设兵团建设工程(集团)有限责任公司 그룹 연결 감사재무(天健, 표준 무보수견) — ENR \"XPCC Construction & Engineering (Group) Co. Ltd.\" 동일 법인. 2026년 MTN 募集说明书에 2023~2025 회계연도 감사 수치 수록.",
+   "audit_opinion": "표준 무보수견 (天健, 2025년도)"
+  },
+  {
+   "id": "cn_china_nerin_engineering",
+   "profile_ids": [],
+   "name_ko": "中国瑞林工程技术",
+   "name_en": "China Nerin Engineering Co. Ltd.",
+   "nat": "중국",
+   "listing_status": "상장",
+   "listing_detail": "SSE 603257 — 中国瑞林工程技术股份有限公司. 2025-04-08 상하이증권거래소 주판 상장(IPO 3,000만주, 발행가 20.52위안).",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · CAS 감사(天健) · 연차보고서 2026-04-28)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 1.967396,
+    "operating_income": 0.179269,
+    "net_income": 0.164707,
+    "total_liabilities": 2.816802,
+    "total_equity": 2.529777,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 111.35,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": "CAS '营业利润' 1.79억 ÷ 营业收入 19.67억 = 9.11%",
+   "credit_rating": null,
+   "missing_fields": {
+    "backlog": "재공주문 금액 미확인",
+    "credit_rating": "상장사 자체 신용등급 미확인"
+   },
+   "sources": [
+    {
+     "label": "中国瑞林工程技术股份有限公司 2025年年度报告 (cninfo, 2026-04-28)",
+     "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225207692.PDF"
+    },
+    {
+     "label": "新浪财经 603257 2025 利润表/资产负债表",
+     "url": "https://money.finance.sina.com.cn/corp/go.php/vFD_ProfitStatement/stockid/603257/ctrl/2025/displaytype/4.phtml"
+    }
+   ],
+   "notes": "FY2025: 매출 19.67억 위안(−20.5%), 영업이익 1.79억(9.11%), 순이익 1.65억·귀속 1.61억. 총자산 53.47억·총부채 28.17억·자본 25.30억(부채비율 111.3%; 공시 资产负债率 52.68%). 2025-04-08 IPO 상장(모집자금 5.32억). 2025 ENR 해외 213위.",
+   "nat_group": "중국",
+   "enr_intl_rank": 213,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "中国瑞林工程技术股份有限公司",
+   "ticker": "603257.SS",
+   "entity_scope": "中国瑞林工程技术股份有限公司 연결 감사재무(CAS, 天健 표준 무보수견) — ENR \"China Nerin Engineering Co. Ltd.\" 동일 법인. 유색금속 채굴·제련 EPC·설계·장비통합 전문.",
+   "audit_opinion": "표준 무보수견 (天健会计师事务所)"
+  },
+  {
+   "id": "cn_hebei_construction",
+   "profile_ids": [],
+   "name_ko": "河北建设",
+   "name_en": "Hebei Construction Group Co. Ltd.",
+   "nat": "중국",
+   "listing_status": "상장",
+   "listing_detail": "HKEX 1727 — 河北建设集团股份有限公司 (H주, 허베이 바오딩). 최대주주 李寶元(乾寶投資·中儒投資 통해 73.81%).",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · CAS · 安永 无法表示意见(의견거절) · 2025년도 실적공고 2026-03-30·연차보고서 2026-04-17)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 15.47989,
+    "operating_income": -0.244564,
+    "net_income": -0.596239,
+    "total_liabilities": 42.036857,
+    "total_equity": 5.752335,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 730.78,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": "2025년 신규 계약 123.69억 위안(2024년 243억 대비 약 절반) — 2025년도 실적공고.",
+   "operating_margin_basis": "CAS '营业利润' −2.45억 ÷ 营业收入 154.80억 = −1.58%",
+   "credit_rating": null,
+   "missing_fields": {
+    "credit_rating": "발행사 공개 신용등급 미확인",
+    "backlog": "재공주문 금액 미확인"
+   },
+   "sources": [
+    {
+     "label": "河北建设 截至2025年12月31日止年度之全年业绩公告 (HKEX, 2026-03-30 — 연결 재무제표·감사인 의견)",
+     "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003629_c.pdf"
+    },
+    {
+     "label": "河北建设 2025年度报告 (HKEX, 2026-04-17)",
+     "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0417/2026041701594_c.pdf"
+    },
+    {
+     "label": "格隆汇 — 河北建设(01727.HK) 2025年度净亏损5.96亿元, 신규계약 123.69억 (新浪财经 2026-03-31)",
+     "url": "https://finance.sina.com.cn/stock/bxjj/2026-03-31/doc-inhsuzks2520324.shtml"
+    }
+   ],
+   "notes": "FY2025: 매출 154.80억 위안(−38.2%), 영업이익 −2.45억(−1.58%), 순이익 −5.96억·귀속 −5.80억(적자 전환). 총자산 477.89억·총부채 420.37억·자본 57.52억(부채비율 730.8%; 공시 资产负债率 87.96%). 신규계약 123.69억(2024 243억). ⚠ 감사의견 의견거절(계속기업 불확실성·어음 교차부도) — 재무 수치 신뢰도·생존 리스크 별도 표기 필요.",
+   "nat_group": "중국",
+   "enr_intl_rank": 217,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "河北建设集团股份有限公司",
+   "ticker": "1727.HK",
+   "entity_scope": "河北建设集团股份有限公司 연결 감사재무(CAS, 安永) — ENR \"Hebei Construction Group Co. Ltd.\" 동일 법인.",
+   "audit_opinion": "无法表示意见(의견거절) — 安永, 계속기업 불확실성. 2025-12-31 상업어음 5.10억 위안 미결제로 교차부도 조항 발동(유이자부채 49.41억 관련)."
+  },
+  {
+   "id": "cn_shenyang_yuanda_aluminum",
+   "profile_ids": [],
+   "name_ko": "远大中国",
+   "name_en": "Shenyang Yuanda Aluminum Indus. Engineering Co. Ltd.",
+   "nat": "중국",
+   "listing_status": "상장",
+   "listing_detail": "HKEX 2789 — 远大中国控股有限公司(케이맨, 커튼월). 주요 생산·시공 법인 沈阳远大铝业工程有限公司(ENR 엔티티).",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · IFRS · 연차보고서 2026-04-28·실적공고 2026-03-31)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 2.814558,
+    "operating_income": 0.431734,
+    "net_income": 0.352529,
+    "total_liabilities": 3.586437,
+    "total_equity": 0.697957,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 513.85,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": "IFRS 'Profit/(loss) from operations 經營利潤' 4.32억 ÷ 收入 28.15억 = 15.34%",
+   "credit_rating": null,
+   "missing_fields": {
+    "entity_scope": "ENR 엔티티(沈阳远大铝业工程) 별도 감사재무 비공개 — 상장 모회사 연결 사용",
+    "backlog": "재공주문 미공시",
+    "credit_rating": "발행사 신용등급 미확인"
+   },
+   "sources": [
+    {
+     "label": "远大中国控股有限公司 2025 ANNUAL REPORT (HKEX, 2026-04-28 — 연결 손익·재무상태표)",
+     "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042802989.pdf"
+    },
+    {
+     "label": "远大中国控股 截至2025年12月31日止年度之业绩公佈 (HKEX, 2026-03-31 — 资产负債率 83.7%)",
+     "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033103336_c.pdf"
+    }
+   ],
+   "notes": "FY2025: 매출 28.15억 위안(+27.2%; 해외 15.43억·54.8%), 영업이익 4.32억(15.34%), 순이익 3.53억(2024 −3.54억에서 흑자전환). 총자산 42.84억·총부채 35.86억·자본 6.98억(부채비율 513.8%; 공시 资产负債率 83.7%). 순유동자산 2.13억(2024 순유동부채 −0.75억). 2025 ENR 해외 173위.",
+   "nat_group": "중국",
+   "enr_intl_rank": 173,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "远大中国控股有限公司 (沈阳远大铝业工程有限公司 모회사)",
+   "ticker": "2789.HK",
+   "entity_scope": "远大中国控股有限公司 연결 감사재무(IFRS, 2025-12-31) — ENR \"Shenyang Yuanda Aluminum Industry Engineering Co. Ltd.\"의 상장 모회사. ENR 엔티티 별도 감사재무 비공개 → 상장 모회사 연결로 대체."
+  },
+  {
+   "id": "cn_shanxi_construction_investment",
+   "profile_ids": [],
+   "name_ko": "山西建设投资",
+   "name_en": "Shanxi Construction Investment Group Co. Ltd.",
+   "nat": "중국",
+   "listing_status": "비상장·채권공시",
+   "listing_detail": "비상장(山西 건설투자그룹, 산시성 SASAC). 회사채·중기채권·기업채 발행사(22晋建02, 25晋建01·02·K1 등; 병존채무 93.43억 위안).",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · CAS 감사 · 2025년 연차보고서 2026-04-29, 中国货币网)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 135.122122,
+    "operating_income": 4.084358,
+    "net_income": 3.192192,
+    "total_liabilities": 18.717609,
+    "total_equity": 5.677157,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 329.7,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": "CAS '营业利润' 40.84억 ÷ 营业总收入 1,351.22억 = 3.02%",
+   "credit_rating": "AAA/안정 (上海新世纪资信评估, 2026-04-29 연차보고서 기준)",
+   "missing_fields": {
+    "backlog": "재공주문 금액 미확인"
+   },
+   "sources": [
+    {
+     "label": "山西建设投资集团有限公司 2025年年度报告 (中国货币网, 2026-04-29 — 감사보고서·재무제표 포함)",
+     "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?contentId=3329371&mode=open&priority=0"
+    },
+    {
+     "label": "山西建设投资集团有限公司2025年度审计报告 (2026-04-29, 新浪债券公告 목록)",
+     "url": "https://gu.sina.cn/bd/hq/news.php?symbol=sh152465&type=notice"
+    }
+   ],
+   "notes": "FY2025: 매출 1,351.22억 위안(−5.6%), 영업이익 40.84억(3.02%), 순이익 31.92억·귀속 26.89억. 총자산 2,439.48억·총부채 1,871.76억·자본 567.72억(부채비율 329.7%; 공시 资产负债率 76.73%). 부동산·건자재 등 비건설 부문 포함. 2025 ENR 해외 122위.",
+   "nat_group": "중국",
+   "enr_intl_rank": 122,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "山西建设投资集团有限公司",
+   "entity_scope": "山西建设投资集团有限公司 그룹 연결 감사재무(CAS, 中名国成 中名国成审字【2026】第4460号 표준 무보수견) — ENR \"Shanxi Construction Investment Group Co. Ltd.\" 동일 법인.",
+   "audit_opinion": "표준 무보수견 (中名国成会计师事务所, 中名国成审字【2026】第4460号)"
+  },
+  {
+   "id": "cn_beijing_construction_engineering",
+   "profile_ids": [],
+   "name_ko": "北京建工",
+   "name_en": "Beijing Construction Engineering Group Co. Ltd.",
+   "nat": "중국",
+   "listing_status": "비상장·채권공시",
+   "listing_detail": "비상장(베이징시 SASAC 국유). 공모 회사채·과학기술혁신 영구채(242420.SH, 243076.SH 등) 발행사. 상장 자회사 보유(예: 京城股份 등).",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · CAS 감사 · 公司债券年度报告 2025년 2026-04-30)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 100.638592,
+    "operating_income": 1.038584,
+    "net_income": 0.649322,
+    "total_liabilities": 19.610394,
+    "total_equity": 5.268138,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 372.25,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": "CAS '营业利润' 10.39억 ÷ 营业总收入 1,006.39억 = 1.03%",
+   "credit_rating": null,
+   "missing_fields": {
+    "backlog": "재공주문 금액 미확인",
+    "credit_rating": "발행사 신용등급 본 조사에서 미검증"
+   },
+   "sources": [
+    {
+     "label": "北京建工集团有限责任公司 公司债券年度报告(2025年) (SSE, 2026-04-30 — 감사 연결 재무제표)",
+     "url": "http://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-04-30/242420_20260430_IUUO.pdf"
+    },
+    {
+     "label": "北京建工集团 公司债券年度报告(2025年) 별건 (SSE, 243076_20260430_PDMV.pdf)",
+     "url": "http://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-04-30/243076_20260430_PDMV.pdf"
+    }
+   ],
+   "notes": "FY2025: 매출 1,006.39억 위안(−18.2%), 영업이익 10.39억(1.03%), 순이익 6.49억·귀속 3.30억. 총자산 2,487.85억·총부채 1,961.04억·자본 526.81억(부채비율 372.2%; 공시 资产负债率 78.82%). 부문: 건조회 846.22억(84.1%, 毛利率 7.56%), 부동산개발 41.35억, 건자재 55.50억. 2025 ENR 해외 126위.",
+   "nat_group": "중국",
+   "enr_intl_rank": 126,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "北京建工集团有限责任公司",
+   "entity_scope": "北京建工集团有限责任公司 그룹 연결 감사재무(CAS) — ENR \"Beijing Construction Engineering Group Co. Ltd.\" 동일 법인."
+  },
+  {
+   "id": "cn_hunan_construction_investment",
+   "profile_ids": [],
+   "name_ko": "湖南建设投资",
+   "name_en": "Hunan Construction Investment Group Co. Ltd.",
+   "nat": "중국",
+   "listing_status": "비상장·채권공시",
+   "listing_detail": "비상장(후난성 SASAC 국유). 공모 회사채·과기혁신채(245333.SH 등) 발행사, 中诚信国际 主体 AAA.",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · CAS 감사 · 2026년 제2차 과학기술혁신 회사채 募集说明书摘要 2026-05-28)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 140.124064,
+    "operating_income": 2.795484,
+    "net_income": 2.211052,
+    "total_liabilities": 184.426488,
+    "total_equity": 57.881527,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 318.63,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": "CAS '营业利润' 27.95억 ÷ 营业总收入 1,401.24억 = 2.00%",
+   "credit_rating": "AAA (中诚信国际, 2026년 제3차 과학기술혁신채 募集说明书 기준)",
+   "missing_fields": {
+    "backlog": "재공주문 금액 미확인(2025년 업무수주 3,000억 위안은 회사 웹사이트 보도)"
+   },
+   "sources": [
+    {
+     "label": "湖南建设投资集团有限责任公司 2026年面向专业投资者公开发行科技创新公司债券(第二期)募集说明书摘要 (SSE, 2026-05-28 — 2023~2025 재무제표·신용등급)",
+     "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-05-28/245333_20260528_Q6AO.pdf"
+    }
+   ],
+   "notes": "FY2025: 매출 1,401.24억 위안(−9.0%), 영업이익 27.95억(2.00%), 순이익 22.11억. 총자산 2,423.08억·총부채 1,844.26억·자본 578.82억(부채비율 318.6%; 공시 资产负债率 76.11%). 2025년 업무수주 3,000억·매출 1,400여억·이익총액 29억(회사 보도). 2025 ENR 해외 141위.",
+   "nat_group": "중국",
+   "enr_intl_rank": 141,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "湖南建设投资集团有限责任公司",
+   "entity_scope": "湖南建设投资集团有限责任公司 그룹 연결 감사재무(CAS, 湖南建业会计师事务所 湘建会审字(2026)01134号 표준 무보수견) — ENR \"Hunan Construction Investment Group Co. Ltd.\" 동일 법인.",
+   "audit_opinion": "표준 무보수견 (湖南建业会计师事务所, 湘建会审字(2026)01134号)"
+  },
+  {
+   "id": "cn_yunnan_const_invest",
+   "profile_ids": [],
+   "name_ko": "云南省建设投资控股",
+   "name_en": "Yunnan Const. and Investment Holding Group Co. Ltd.",
+   "nat": "중국",
+   "listing_status": "비상장·채권공시",
+   "listing_detail": "비상장(윈난성 SASAC 국유). 기업채·회사채 발행사(20云建投债 01/02/03, 152398.SH·152475.SH 등).",
+   "fiscal_period": "FY2024 (2024-12-31 결산 · CAS 감사 · 2024년 회사채 연차보고서/债权代理事务报告 2025-06-30 기준)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 160.132,
+    "operating_income": 4.441,
+    "net_income": 3.491,
+    "total_liabilities": 610.617,
+    "total_equity": 271.057,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 225.27,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": "CAS '营业利润' 44.41억 ÷ 营业收入 1,601.32억 = 2.77%",
+   "credit_rating": "AAA/안정 (联合资信 2025-07-30 主体长期信用评级)",
+   "missing_fields": {
+    "fiscal_period": "FY2025 연차보고서/감사재무 미확보 — FY2024 수치 사용",
+    "backlog": "재공주문 금액 미확인",
+    "audit_opinion": "FY2024 감사보고서 의견 유형 별도 미확인"
+   },
+   "sources": [
+    {
+     "label": "云南省建设投资控股集团有限公司 公司债券 债权代理事务报告(2024年度) (SSE, 2025-06-30 — 2024 손익: 营业利润 44.41억)",
+     "url": "http://www.sse.com.cn/disclosure/bond/announcement/corporate/c/new/2025-06-30/152475_20250630_Y9SP.pdf"
+    },
+    {
+     "label": "联合资信 — 云南省建设投资控股集团有限公司 主体长期信用评级报告 (2025-07-30 — 2024 자산·자본·부채·매출)",
+     "url": "https://www.lhratings.com/uploads/file/20260731/1753861919934_202607311706336a6c6599b8f65.pdf"
+    }
+   ],
+   "notes": "FY2024: 매출 1,601.32억 위안(−7.0%), 영업이익 44.41억(2.77%), 순이익 34.91억·이익총액 44.33억. 총자산 8,816.74억·자본 2,710.57억(도출 부채 6,106.17억 → 부채비율 225.3%; 공시 资产负债率 69.26%). 2025 1Q 매출 319.72억·이익총액 10.02억(비감사). ⚠ FY2025 미확보로 FY2024 기준.",
+   "nat_group": "중국",
+   "enr_intl_rank": 159,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "云南省建设投资控股集团有限公司",
+   "entity_scope": "云南省建设投资控股集团有限公司 그룹 연결 감사재무(CAS) — ENR \"Yunnan Const. and Investment Holding Group Co. Ltd.\" 동일 법인."
+  },
+  {
+   "id": "cn_jiangxi_construction_engineering",
+   "profile_ids": [],
+   "name_ko": "江西省建工",
+   "name_en": "Jiangxi Construction Engineering (Group) Corp.",
+   "nat": "중국",
+   "listing_status": "비상장·채권공시",
+   "listing_detail": "비상장(江西 건공, 장시성 국유). 中期票据·초단기융자권·회사채(25建工Y1 등) 발행사. 2025-01 상하이증권거래소 회사채 발행 승인.",
+   "fiscal_period": "FY2024 (2024-12-31 결산 · CAS 감사 · 2025年度第一期中期票据基础募集说明书 2025-10 기준)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 22.717111,
+    "operating_income": 0.048,
+    "net_income": 0.036,
+    "total_liabilities": 63.38,
+    "total_equity": 9.367,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 676.63,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": "CAS '营业利润' 약 0.48억 ÷ 营业收入 227.17억 = 0.21% (募集说明书: 2024营业利润 0.48억·净利润 0.36억)",
+   "credit_rating": null,
+   "missing_fields": {
+    "fiscal_period": "FY2025 연차보고서 미확보 — FY2024 사용",
+    "backlog": "재공주문 금액 미확인",
+    "credit_rating": "발행사 신용등급 본 조사에서 미검증",
+    "operating_income": "募集说明书 서술 수치(0.48억, 소수 둘째 자리 반올림) — 재무제표 원문 대조 필요"
+   },
+   "sources": [
+    {
+     "label": "江西省建工集团有限责任公司 2025年度第一期中期票据基础募集说明书 (2025-10 — 2022~2024 감사 재무·2025 1Q)",
+     "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/b6c60045aadfb4f1593f5d5c4bca4d75.pdf"
+    },
+    {
+     "label": "新华网 — 江西建工于上交所成功发行首单公司债 (2025-04-29, 25建工Y1)",
+     "url": "http://jx.news.cn/20250429/666d002d50754c01ad578e91e8c0a81b/c.html"
+    }
+   ],
+   "notes": "FY2024: 매출 227.17억 위안(−35.2%), 영업이익 0.48억(0.21%), 순이익 0.36억. 총자산 727.47억·총부채 633.80억·자본 93.67억(부채비율 676.6%; 공시 资产负债率 87.12%). 2025 1Q 매출 44.23억·영업이익 0.06억. 유이자부채 106.93억. ⚠ 2022년 매출 431.38억에서 2년 연속 급감, 이익률 극히 얇음. FY2024 기준.",
+   "nat_group": "중국",
+   "enr_intl_rank": 214,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "江西省建工集团有限责任公司",
+   "entity_scope": "江西省建工集团有限责任公司 그룹 연결 감사재무(CAS) — ENR \"Jiangxi Construction Engineering (Group) Corp.\" 동일 법인."
+  },
+  {
+   "id": "cn_sinopec_zhongyuan_petroleum",
+   "profile_ids": [],
+   "name_ko": "中石化中原石油工程",
+   "name_en": "Sinopec Zhongyuan Petroleum Engineering Ltd.",
+   "nat": "중국",
+   "listing_status": "상장모회사 자회사",
+   "listing_detail": "SSE 600871 / HKEX 1033 — 石化油服(中石化石油工程技术服务股份有限公司). ENR 엔티티 中石化中原石油工程有限公司은 100% 자회사.",
+   "fiscal_period": "FY2025 (2025-12-31 결산 · CAS 감사(立信, 표준 무보수견) · 石化油服 2025 연차보고서 2026-03-31 수정판)",
+   "currency": "CNY",
+   "local_b": {
+    "revenue": 10.783465,
+    "operating_income": 0.110661,
+    "net_income": 0.005398,
+    "total_liabilities": 12.129985,
+    "total_equity": 0.022265,
+    "backlog": null
+   },
+   "debt_to_equity_pct_reported": 54480.06,
+   "backlog_revenue_basis_local_b": null,
+   "backlog_basis": null,
+   "operating_margin_basis": "CAS '营业利润' 1.11억 ÷ 营业收入 107.83억 = 1.03%",
+   "credit_rating": null,
+   "missing_fields": {
+    "backlog": "재공주문 금액 미확인",
+    "credit_rating": "자회사 별도 신용등급 없음(모회사 발행사 등급 별도 미검증)"
+   },
+   "sources": [
+    {
+     "label": "中石化石油工程技术服务股份有限公司 2025年年度报告全文(修订稿) (cninfo, 2026-03-31 — 主要子公司 中石化中原石油工程 실적표)",
+     "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225050459.PDF"
+    }
+   ],
+   "notes": "FY2025(中原石油工程 별도): 매출 107.83억 위안(−9.3%), 영업이익 1.11억(1.03%), 순이익 0.05억(540만). 총자산 121.52억·총부채 121.30억·순자산 0.22억(부채비율 54,480%; 공시 资产负债率 99.82%) — 자본이 극히 얇아 모회사 자금 지원에 의존. 2024년은 매출 118.87억·영업이익 0.69억·순손실 −0.38억에서 흑자 전환. 2025 ENR 해외 108위.",
+   "nat_group": "중국",
+   "enr_intl_rank": 108,
+   "enr_year": 2026,
+   "enr_source_url": "https://www.enr.com/toplists/2026-Top-250-International-Contractors-Preview",
+   "enr_prev_rank": null,
+   "enr_prev_year": null,
+   "former_names": [],
+   "name_zh": "中石化中原石油工程有限公司 (石化油服 600871 100% 자회사)",
+   "ticker": "600871.SS / 1033.HK (모회사 中石化石油工程技术服务股份有限公司)",
+   "entity_scope": "中石化中原石油工程有限公司(ENR 엔티티, 石化油服 100% 자회사) 별도 수치 — 石化油服 2025 연차보고서 \"主要子公司情况\" 공시."
   }
  ]
 }

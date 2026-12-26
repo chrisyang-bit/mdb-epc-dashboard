@@ -391,10 +391,32 @@ def validate_radar(companies):
     return issues
 
 
+def special_risk_flags(c):
+    """v7.0: 특별 리스크 플래그 — notes·부채비율에서 규칙으로 추출(메인 표 비고·이름 배지·진단 문장에 노출).
+      · 감사의견 거절 (notes/fiscal_period 에 '의견거절'·'无法表示意见'·'disclaimer')
+      · 자본잠식 (부채비율 음수 = 자본총계 음수)
+      · 자본 극박 (부채비율 ≥ 5,000%)
+    """
+    flags = []
+    notes = c.get("notes") or ""
+    fp = c.get("fiscal_period") or ""
+    if any(k in notes or k in fp for k in ("의견거절", "无法表示意见", "disclaimer")):
+        flags.append("감사의견 거절")
+    de = c.get("debt_to_equity_pct")
+    if de is not None:
+        if de < 0:
+            flags.append("자본잠식")
+        elif de >= 5000:
+            flags.append("자본 극박(D/E %s%%)" % format(de, ",.0f"))
+    return flags
+
+
 def diagnose(c):
     """템플릿 규칙으로 AI 없이 생성하는 한국어 진단 문장."""
     parts = []
     parts.append(f"{c['name_ko']} — 종합 {c['grade']}등급" + ("(점수 산정 보류)." if c.get('score') is None else f"({c['score']}점)."))
+    for rf in (c.get("risk_flags") or []):
+        parts.append(f"⚠ 특별 리스크: {rf}.")
 
     fh = c["financial_health"]
     if c["debt_to_equity_pct"] is None or c["operating_margin_pct"] is None:
@@ -716,6 +738,7 @@ def analyse_company(company, meta, award_index):
         "notes": company.get("notes"),
         "sources": company.get("sources", []),
     }
+    out["risk_flags"] = special_risk_flags(out)
     out["radar"] = build_radar(out)
     out["diagnosis"] = diagnose(out)
     out["profile_summary"] = build_profile_summary(out)
@@ -903,6 +926,8 @@ def build_compact(report):
             "diagnosis": c["diagnosis"],
             "profile_summary": c.get("profile_summary"),
         }
+        if c.get("risk_flags"):
+            row["risk_flags"] = c["risk_flags"]
         if c.get("profile_ext"):
             row["profile_ext"] = c["profile_ext"]
         rows.append(row)
@@ -921,7 +946,9 @@ def build_compact(report):
             "listing_detail": a.get("listing_detail"),
             "profile_ids": a.get("profile_ids") or [],
             "reason_codes": a.get("reason_codes") or [],
+            "reason_detail": a.get("reason_detail"),
             "reason": a.get("reason"),
+            "enr_scale": a.get("enr_scale"),
         })
     return {
         "meta": {

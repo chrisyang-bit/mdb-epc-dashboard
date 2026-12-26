@@ -1,18 +1,19 @@
 {
   "meta": {
-    "version": "v6.5.1",
+    "version": "v7.0",
     "title": "조사·검토 후 메인 제외 아카이브 — ENR·상장·장기 업력·M&A 이력 보존",
-    "generated_at_kst": "2026-12-26 08:09:21",
-    "count": 215,
+    "generated_at_kst": "2026-12-26 08:59:18",
+    "count": 201,
     "by_nat_group": {
-      "CIS": 1,
-      "동서남아시아": 17,
+      "CIS": 3,
+      "동서남아시아": 19,
       "북미": 32,
-      "유럽": 37,
-      "중국": 52,
+      "유럽": 39,
+      "중국": 30,
       "중남미": 32,
       "중동(MENA)": 5,
-      "튀르키예": 39
+      "튀르키예": 38,
+      "아프리카": 3
     },
     "criteria": "ENR Top 250 등재 · 주식시장 상장 · 구 사명/M&A 이력 · 장기 업력(설립 1985년 이전 등) · 내수 대형(매출 5억유로/5억달러/5,000억원+ 또는 직원 1,000명+) 중 하나 이상 해당하나 감사재무 미수집·내수·중소 성격으로 메인 표에서 제외한 D등급 업체. 삭제하지 않고 조사·검토 기록으로 보존.",
     "main_D_by_nat_group": {
@@ -45,7 +46,145 @@
       "cn_shanghai_urban_construction",
       "it_ghella",
       "tr_nurol_construction_trading"
-    ]
+    ],
+    "v70_restored": [
+      "cl_salfacorp",
+      "cn_anhui_construction_engineering",
+      "cn_beijing_construction_engineering",
+      "cn_china_aluminum_international",
+      "cn_china_nerin_engineering",
+      "cn_china_nonferrous_metal",
+      "cn_china_nuclear_eng",
+      "cn_china_wu_yi",
+      "cn_hebei_construction",
+      "cn_hunan_construction_investment",
+      "cn_jereh_oil_gas",
+      "cn_jiangxi_construction_engineering",
+      "cn_long_jian_road",
+      "cn_shaanxi_construction_engineering",
+      "cn_shanghai_construction",
+      "cn_shanxi_construction_investment",
+      "cn_shenyang_yuanda_aluminum",
+      "cn_sichuan_road_bridge",
+      "cn_sinopec_zhongyuan_petroleum",
+      "cn_sinosteel_equipment_engineering",
+      "cn_xpcc_construction_engineering",
+      "cn_yunnan_const_invest",
+      "cn_zhejiang_communications_constr",
+      "hu_duna_aszfalt",
+      "sk_vahostav",
+      "tr_gap_yatirim"
+    ],
+    "restored_history": [
+      {
+        "tag": "v7.0",
+        "ids": [
+          "cl_salfacorp",
+          "cn_anhui_construction_engineering",
+          "cn_beijing_construction_engineering",
+          "cn_china_aluminum_international",
+          "cn_china_nerin_engineering",
+          "cn_china_nonferrous_metal",
+          "cn_china_nuclear_eng",
+          "cn_china_wu_yi",
+          "cn_hebei_construction",
+          "cn_hunan_construction_investment",
+          "cn_jereh_oil_gas",
+          "cn_jiangxi_construction_engineering",
+          "cn_long_jian_road",
+          "cn_shaanxi_construction_engineering",
+          "cn_shanghai_construction",
+          "cn_shanxi_construction_investment",
+          "cn_shenyang_yuanda_aluminum",
+          "cn_sichuan_road_bridge",
+          "cn_sinopec_zhongyuan_petroleum",
+          "cn_sinosteel_equipment_engineering",
+          "cn_xpcc_construction_engineering",
+          "cn_yunnan_const_invest",
+          "cn_zhejiang_communications_constr",
+          "hu_duna_aszfalt",
+          "sk_vahostav",
+          "tr_gap_yatirim"
+        ],
+        "at_kst": "2026-12-26 08:58:06"
+      }
+    ],
+    "quality_gate_v70": {
+      "applied_at_kst": "2026-12-26 08:58:57",
+      "moved": [
+        "am_dorozhnik_a",
+        "ar_ieb",
+        "bd_mirakhter",
+        "et_ecwc",
+        "hu_epduferr",
+        "kz_kazstroyservice",
+        "ng_ronchess",
+        "ro_napoca",
+        "rs_energoprojekt",
+        "rs_jedinstvo",
+        "vn_tv2",
+        "zw_masimba"
+      ],
+      "rules": {
+        "min_revenue_usd": 100000000.0,
+        "pass_any": [
+          "revenue >= $100M",
+          "ENR",
+          "MDB ledger award >= 1"
+        ],
+        "whitelist": [
+          "br_odebrecht",
+          "sa_sbg",
+          "ar_techint"
+        ]
+      }
+    },
+    "quality_gate_history": [
+      {
+        "tag": "v7.0",
+        "moved": [
+          "am_dorozhnik_a",
+          "ar_ieb",
+          "bd_mirakhter",
+          "et_ecwc",
+          "hu_epduferr",
+          "kz_kazstroyservice",
+          "ng_ronchess",
+          "ro_napoca",
+          "rs_energoprojekt",
+          "rs_jedinstvo",
+          "vn_tv2",
+          "zw_masimba"
+        ],
+        "at_kst": "2026-12-26 08:58:57"
+      }
+    ],
+    "enr_scale_source": {
+      "file": "research_archive_enr_scale.json",
+      "title": "📊 아카이브 ENR 상위사(해외순위 ≤150) 자기신고 규모 참고치 — ENR 2026 Top 250 International Contractors",
+      "data_basis": "self_reported_or_press (ENR 설문 자기신고 · 비감사)",
+      "attached": 42,
+      "source_universe": 58,
+      "not_in_archive": [
+        "cn_sinosteel_equipment_engineering",
+        "it_ghella",
+        "cn_shanghai_urban_construction",
+        "cn_beijing_urban_construction",
+        "tr_nurol_construction_trading",
+        "cn_shanghai_construction",
+        "cn_china_nonferrous_metal",
+        "cn_sinopec_zhongyuan_petroleum",
+        "tr_gap_yatirim",
+        "cn_china_nuclear_eng",
+        "cn_shanxi_construction_investment",
+        "cn_shaanxi_construction_engineering",
+        "cn_beijing_construction_engineering",
+        "cn_xpcc_construction_engineering",
+        "cn_hunan_construction_investment",
+        "cn_china_aluminum_international"
+      ],
+      "note": "enr_scale 은 ENR 자기신고 참고 규모(해외/총매출·신규계약, USD B) — 감사재무와 섞지 않음."
+    }
   },
   "companies": [
     {
@@ -396,7 +535,15 @@
         "BIG"
       ],
       "reason_detail": "ENR 2026 해외 56위 · 내수 대형(매출·인원 규모)",
-      "reason": "ENR 250 등재 · 내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 · 내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 1.707,
+        "total_revenue_usd_b": 4.699,
+        "new_contracts_usd_b": 2.414,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "us_sto_building",
@@ -414,7 +561,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 73위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 1.233,
+        "total_revenue_usd_b": 15.571,
+        "new_contracts_usd_b": 22.169,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "us_atlas",
@@ -432,7 +587,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 81위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 1.146,
+        "total_revenue_usd_b": 1.161,
+        "new_contracts_usd_b": 0.762,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "us_alberici_flintco",
@@ -450,7 +613,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 86위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.882,
+        "total_revenue_usd_b": 4.259,
+        "new_contracts_usd_b": 3.526,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "us_caddell_construction",
@@ -468,7 +639,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 110위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.616,
+        "total_revenue_usd_b": 1.536,
+        "new_contracts_usd_b": 0.781,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "us_bl_harbert_international",
@@ -486,7 +665,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 111위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.613,
+        "total_revenue_usd_b": 1.621,
+        "new_contracts_usd_b": 1.637,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "us_black_veatch",
@@ -504,7 +691,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 128위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.483,
+        "total_revenue_usd_b": 2.901,
+        "new_contracts_usd_b": 5.12,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "us_fortis_construction",
@@ -522,7 +717,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 135위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.424,
+        "total_revenue_usd_b": 3.59,
+        "new_contracts_usd_b": 3.277,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "us_hoffman_construction",
@@ -540,7 +743,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 148위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.366,
+        "total_revenue_usd_b": 5.013,
+        "new_contracts_usd_b": 15.017,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "us_burns_mcdonnell",
@@ -558,7 +769,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 149위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.365,
+        "total_revenue_usd_b": 4.526,
+        "new_contracts_usd_b": null,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "us_haskell",
@@ -972,7 +1191,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 103위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.676,
+        "total_revenue_usd_b": 0.887,
+        "new_contracts_usd_b": 2.6,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "ro_synergy_construct",
@@ -990,7 +1217,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 133위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.439,
+        "total_revenue_usd_b": 0.484,
+        "new_contracts_usd_b": 0.406,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "es_sener_grupo_de",
@@ -1008,7 +1243,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 134위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.425,
+        "total_revenue_usd_b": 0.447,
+        "new_contracts_usd_b": 1.312,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "es_grupo_aldesa",
@@ -1258,24 +1501,6 @@
       "former_names": [],
       "listing_status": "비상장",
       "listing_detail": "비상장 — 슬로바키아 국내 자본(브라티슬라바). 고속도로·도로·교량·터널·철도·수리",
-      "profile_ids": [],
-      "reason_codes": [
-        "BIG"
-      ],
-      "reason_detail": "내수 대형(매출·인원 규모)",
-      "reason": "내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "hu_duna_aszfalt",
-      "name_ko": "Duna Aszfalt",
-      "name_en": "Duna Aszfalt Zrt. (Duna Aszfalt Út és Mélyépítő Zrt.)",
-      "nat": "헝가리",
-      "nat_group": "유럽",
-      "enr_intl_rank": null,
-      "enr_year": null,
-      "former_names": [],
-      "listing_status": "비상장",
-      "listing_detail": "비상장 — 헝가리 Tiszakécske 본사. 도로·고속도로·토목(2020년 설립)",
       "profile_ids": [],
       "reason_codes": [
         "BIG"
@@ -1578,27 +1803,6 @@
       "reason": "구 사명·M&A 이력 · 내수 대형 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
     },
     {
-      "id": "sk_vahostav",
-      "name_ko": "VÁHOSTAV",
-      "name_en": "VÁHOSTAV, a.s.",
-      "nat": "슬로바키아",
-      "nat_group": "유럽",
-      "enr_intl_rank": null,
-      "enr_year": null,
-      "former_names": [
-        "VÁHOSTAV – SK, a.s.",
-        "VÁHOSTAV - SK, a.s."
-      ],
-      "listing_status": "비상장",
-      "listing_detail": "비상장 — 슬로바키아(브라티슬라바). 도로·고속도로·터널·지하연속벽. 구 사명 VÁHOSTAV – SK, a.s.(2024-07-01까지)",
-      "profile_ids": [],
-      "reason_codes": [
-        "MA"
-      ],
-      "reason_detail": "구 사명·M&A 이력",
-      "reason": "구 사명·M&A 이력 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
       "id": "ie_walls",
       "name_ko": "Walls Construction",
       "name_en": "Walls Construction Ltd",
@@ -1650,7 +1854,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 59위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 1.546,
+        "total_revenue_usd_b": 1.554,
+        "new_contracts_usd_b": 0.649,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "cn_china_general_technology",
@@ -1668,25 +1880,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 64위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_sinosteel_equipment_engineering",
-      "name_ko": "Sinosteel Equipment & Engineering Co. Ltd.",
-      "name_en": "Sinosteel Equipment & Engineering Co. Ltd.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 69,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 69위 — Beijing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 69위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 1.435,
+        "total_revenue_usd_b": 2.981,
+        "new_contracts_usd_b": 4.106,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "cn_qingjian",
@@ -1704,7 +1906,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 90위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.821,
+        "total_revenue_usd_b": 8.101,
+        "new_contracts_usd_b": 9.1,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "cn_citic_construction",
@@ -1722,7 +1932,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 92위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.808,
+        "total_revenue_usd_b": 1.56,
+        "new_contracts_usd_b": 2.684,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "cn_china_henan_int",
@@ -1740,43 +1958,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 99위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_shanghai_construction",
-      "name_ko": "Shanghai Construction Group Co. Ltd.",
-      "name_en": "Shanghai Construction Group Co. Ltd.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 102,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 102위 — Shanghai, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 102위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_china_nonferrous_metal",
-      "name_ko": "China Nonferrous Metal Industrial Foreign Engineering and Construction",
-      "name_en": "China Nonferrous Metal Industrial Foreign Engineering and Construction",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 104,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 104위 — Beijing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 104위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.753,
+        "total_revenue_usd_b": 0.754,
+        "new_contracts_usd_b": 1.124,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "cn_china_15th_metallurgical",
@@ -1794,7 +1984,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 105위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.663,
+        "total_revenue_usd_b": 1.271,
+        "new_contracts_usd_b": 1.944,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "cn_china_geo_engineering",
@@ -1812,25 +2010,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 107위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_sinopec_zhongyuan_petroleum",
-      "name_ko": "Sinopec Zhongyuan Petroleum Engineering Ltd.",
-      "name_en": "Sinopec Zhongyuan Petroleum Engineering Ltd.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 108,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 108위 — Puyang City, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 108위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.645,
+        "total_revenue_usd_b": 0.945,
+        "new_contracts_usd_b": 0.79,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "cn_weihai_international_economic",
@@ -1848,7 +2036,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 116위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.533,
+        "total_revenue_usd_b": 0.533,
+        "new_contracts_usd_b": 0.511,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "cn_cgcoc",
@@ -1866,7 +2062,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 119위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.502,
+        "total_revenue_usd_b": 0.53,
+        "new_contracts_usd_b": 0.688,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "cn_zhongding_international_engineering",
@@ -1884,79 +2088,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 120위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_china_nuclear_eng",
-      "name_ko": "China Nuclear Engineering & Construction Corp. Ltd.",
-      "name_en": "China Nuclear Engineering & Construction Corp. Ltd.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 121,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 121위 — Shanghai, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 121위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_shanxi_construction_investment",
-      "name_ko": "Shanxi Construction Investment Group Co. Ltd.",
-      "name_en": "Shanxi Construction Investment Group Co. Ltd.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 122,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 122위 — Taiyuan, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 122위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_shaanxi_construction_engineering",
-      "name_ko": "Shaanxi Construction Engineering Holding Group Co.",
-      "name_en": "Shaanxi Construction Engineering Holding Group Co.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 125,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 125위 — Xi'an, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 125위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_beijing_construction_engineering",
-      "name_ko": "Beijing Construction Engineering Group Co. Ltd.",
-      "name_en": "Beijing Construction Engineering Group Co. Ltd.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 126,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 126위 — Beijing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 126위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.495,
+        "total_revenue_usd_b": 0.495,
+        "new_contracts_usd_b": 0.513,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "cn_yanjian",
@@ -1974,7 +2114,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 129위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.467,
+        "total_revenue_usd_b": 1.696,
+        "new_contracts_usd_b": 2.83,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "cn_china_jiangsu_int",
@@ -1992,25 +2140,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 130위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_xpcc_construction_engineering",
-      "name_ko": "XPCC Construction & Engineering (Group) Co. Ltd.",
-      "name_en": "XPCC Construction & Engineering (Group) Co. Ltd.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 132,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 132위 — Urumqi, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 132위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.46,
+        "total_revenue_usd_b": 1.737,
+        "new_contracts_usd_b": 1.56,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "cn_shandong_zijian_construction",
@@ -2028,61 +2166,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 140위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_hunan_construction_investment",
-      "name_ko": "Hunan Construction Investment Group Co. Ltd.",
-      "name_en": "Hunan Construction Investment Group Co. Ltd.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 141,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 141위 — Changsha, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 141위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_china_aluminum_international",
-      "name_ko": "China Aluminum International Engineering Corp. Ltd.",
-      "name_en": "China Aluminum International Engineering Corp. Ltd.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 144,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 144위 — Beijing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 144위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_china_wu_yi",
-      "name_ko": "China Wu Yi Co. Ltd.",
-      "name_en": "China Wu Yi Co. Ltd.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 155,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 155위 — Fuzhou, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 155위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.4,
+        "total_revenue_usd_b": 2.658,
+        "new_contracts_usd_b": 2.337,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "cn_china_national_aero",
@@ -2103,42 +2195,6 @@
       "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
     },
     {
-      "id": "cn_jereh_oil_gas",
-      "name_ko": "Jereh Oil & Gas Engineering Corp.",
-      "name_en": "Jereh Oil & Gas Engineering Corp.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 157,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 157위 — Beijing, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 157위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_yunnan_const_invest",
-      "name_ko": "Yunnan Const. and Investment Holding Group Co. Ltd.",
-      "name_en": "Yunnan Const. and Investment Holding Group Co. Ltd.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 159,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 159위 — Kunming, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 159위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
       "id": "cn_jiangsu_provincial_construction",
       "name_ko": "Jiangsu Provincial Construction Group Co. Ltd.",
       "name_en": "Jiangsu Provincial Construction Group Co. Ltd.",
@@ -2154,42 +2210,6 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 171위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_sichuan_road_bridge",
-      "name_ko": "Sichuan Road and Bridge (Group) Co. Ltd.",
-      "name_en": "Sichuan Road and Bridge (Group) Co. Ltd.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 172,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 172위 — Chengdu, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 172위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_shenyang_yuanda_aluminum",
-      "name_ko": "Shenyang Yuanda Aluminum Indus. Engineering Co. Ltd.",
-      "name_en": "Shenyang Yuanda Aluminum Indus. Engineering Co. Ltd.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 173,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 173위 — Shenyang, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 173위",
       "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
     },
     {
@@ -2244,24 +2264,6 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 197위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_zhejiang_communications_constr",
-      "name_ko": "Zhejiang Communications Construction Group Co. Ltd.",
-      "name_en": "Zhejiang Communications Construction Group Co. Ltd.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 198,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 198위 — Zhejiang, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 198위",
       "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
     },
     {
@@ -2334,78 +2336,6 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 207위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_china_nerin_engineering",
-      "name_ko": "China Nerin Engineering Co. Ltd.",
-      "name_en": "China Nerin Engineering Co. Ltd.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 213,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 213위 — Nanchang, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 213위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_jiangxi_construction_engineering",
-      "name_ko": "Jiangxi Construction Engineering (Group) Corp.",
-      "name_en": "Jiangxi Construction Engineering (Group) Corp.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 214,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 214위 — Nanchang, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 214위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_hebei_construction",
-      "name_ko": "Hebei Construction Group Co. Ltd.",
-      "name_en": "Hebei Construction Group Co. Ltd.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 217,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 217위 — Shijiazhuang, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 217위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_long_jian_road",
-      "name_ko": "Long Jian Road & Bridge Co. Ltd.",
-      "name_en": "Long Jian Road & Bridge Co. Ltd.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 219,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 219위 — Harbin, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 219위",
       "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
     },
     {
@@ -2550,42 +2480,6 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 234위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cn_anhui_construction_engineering",
-      "name_ko": "Anhui Construction Engineering Group Co. Ltd.",
-      "name_en": "Anhui Construction Engineering Group Co. Ltd.",
-      "nat": "중국",
-      "nat_group": "중국",
-      "enr_intl_rank": 249,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 249위 — Hefei City, China · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 249위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "cl_salfacorp",
-      "name_ko": "SalfaCorp SA",
-      "name_en": "SalfaCorp SA",
-      "nat": "칠레",
-      "nat_group": "중남미",
-      "enr_intl_rank": 229,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 229위 — Santiago, Chile · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 229위",
       "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
     },
     {
@@ -3265,7 +3159,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 51위 [v6.5 재검증] 2025 Annual Report(영문)는 그룹 서술 중심 · Limak İnşaat 감사 재무제표 미공개(계열 상장사 Limak Çimento·Limak Yenilenebilir만 IFRS 감사공시 — ENR 법인과 스코프 상이). 창구: Limak İnşaat 2025 감사보고서 공개 또는 Eurobond 발행 시.",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 2.149,
+        "total_revenue_usd_b": 2.796,
+        "new_contracts_usd_b": null,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "tr_esta_lojistik",
@@ -3283,7 +3185,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 71위 [v6.5 재검증] 비상장·감사재무·신용등급 공개 없음(2025년 EKAP 공공공사 수주 기록·회사 프로젝트 카탈로그뿐). 창구: 공개 감사보고서·신평사 등급·유로본드 부재 — 재조사 요건 미충족.",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 1.25,
+        "total_revenue_usd_b": 1.45,
+        "new_contracts_usd_b": 1.48,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "tr_mapa",
@@ -3301,7 +3211,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 74위 [v6.5 재검증] Capital 500 Türkiye 2025: 매출 73.97bn TL·세전이익 4.24bn TL('Konsolide/UFRS' 자기신고, 감사 원문 아님)만 확인 — 영업이익·부채·자본 미공개(KPMG 감사인). 창구: 감사 재무제표 또는 유로본드 공시 확보 시.",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 1.219,
+        "total_revenue_usd_b": 1.297,
+        "new_contracts_usd_b": 0.947,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "tr_ant_yapi_industry",
@@ -3319,7 +3237,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 95위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.786,
+        "total_revenue_usd_b": 0.896,
+        "new_contracts_usd_b": 0.789,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "tr_kolin_turizm",
@@ -3337,7 +3263,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 101위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.729,
+        "total_revenue_usd_b": 3.177,
+        "new_contracts_usd_b": 0.518,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "tr_kuzu_grup",
@@ -3355,7 +3289,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 106위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.647,
+        "total_revenue_usd_b": 1.388,
+        "new_contracts_usd_b": null,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "tr_tav_construction",
@@ -3373,25 +3315,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 112위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
-    },
-    {
-      "id": "tr_gap_yatirim",
-      "name_ko": "GAP INSAAT YATIRIM VE DIS TICARET AS",
-      "name_en": "GAP INSAAT YATIRIM VE DIS TICARET AS",
-      "nat": "튀르키예",
-      "nat_group": "튀르키예",
-      "enr_intl_rank": 115,
-      "enr_year": 2026,
-      "former_names": [],
-      "listing_status": "미확인",
-      "listing_detail": "ENR 2026 Top 250 International Contractors 115위 — Istanbul, Turkey · 상장 여부·감사재무 미검증(자동 전수 등록)",
-      "profile_ids": [],
-      "reason_codes": [
-        "ENR"
-      ],
-      "reason_detail": "ENR 2026 해외 115위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.591,
+        "total_revenue_usd_b": 0.727,
+        "new_contracts_usd_b": 2.6,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "tr_bcm",
@@ -3409,7 +3341,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 118위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.508,
+        "total_revenue_usd_b": 0.61,
+        "new_contracts_usd_b": 0.421,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "tr_aslan_yapi",
@@ -3427,7 +3367,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 123위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.491,
+        "total_revenue_usd_b": 0.511,
+        "new_contracts_usd_b": 0.303,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "tr_cengiz_construction_industry",
@@ -3445,7 +3393,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 127위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.484,
+        "total_revenue_usd_b": 1.277,
+        "new_contracts_usd_b": 0.303,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "tr_ilk_construction",
@@ -3463,7 +3419,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 138위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.417,
+        "total_revenue_usd_b": 0.417,
+        "new_contracts_usd_b": 0.061,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "tr_stfa_construction",
@@ -3481,7 +3445,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 139위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.407,
+        "total_revenue_usd_b": 0.411,
+        "new_contracts_usd_b": 0.839,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "tr_ic_ictas",
@@ -3499,7 +3471,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 142위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.384,
+        "total_revenue_usd_b": 2.812,
+        "new_contracts_usd_b": 1.562,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "tr_makyol_turizm",
@@ -3517,7 +3497,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 143위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.382,
+        "total_revenue_usd_b": 0.443,
+        "new_contracts_usd_b": 1.229,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "tr_yda_anonim",
@@ -3535,7 +3523,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 146위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.37,
+        "total_revenue_usd_b": 0.873,
+        "new_contracts_usd_b": null,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "tr_sembol_uluslararasi_yatirim",
@@ -3553,7 +3549,15 @@
         "ENR"
       ],
       "reason_detail": "ENR 2026 해외 150위",
-      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+      "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)",
+      "enr_scale": {
+        "intl_revenue_usd_b": 0.357,
+        "total_revenue_usd_b": 0.38,
+        "new_contracts_usd_b": null,
+        "period": "FY2025 (ENR 2026 설문)",
+        "data_basis": "self_reported_or_press",
+        "source_name": "ENR (Engineering News-Record) 2026 Top 250 International Contractors — ENR magazine 2026-08-24호, pp.47-51 “The Top 250 List”"
+      }
     },
     {
       "id": "tr_summa_turizm_yatirimciligi",
@@ -3950,6 +3954,333 @@
       ],
       "reason_detail": "ENR 2026 해외 247위",
       "reason": "ENR 250 등재 — 메인 표 제외(감사재무 미수집·D 비교 보류)"
+    },
+    {
+      "id": "rs_energoprojekt",
+      "name_ko": "Energoprojekt Holding",
+      "name_en": "Energoprojekt Holding a.d. Beograd",
+      "nat": "세르비아",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": 2026,
+      "enr_prev_rank": 245,
+      "enr_prev_year": 2025,
+      "former_names": [],
+      "listing_status": "상장",
+      "listing_detail": "BELEX(베오그라드): ENHL — Open Market(2022-12-19 상장, 2026년 squeeze-out 추진)",
+      "profile_ids": [],
+      "reason_codes": [
+        "SIZE"
+      ],
+      "reason_detail": "연매출 $90.4M (RSD 9.96bn) · ENR 미확인 (전년 2025 ENR 해외 245위) · MDB 원장 낙찰 0건 · 감사재무 3항목 확보",
+      "reason": "연매출 $100M 미만 · 비-ENR · MDB 원장 낙찰 0건 — 품질 게이트(v7.0)로 메인 표 제외(감사재무는 확보·보존)",
+      "gate": {
+        "revenue_usd_b": 0.0904,
+        "enr_intl_rank": null,
+        "ledger_awards": 0,
+        "core_ok": true,
+        "fiscal_period": "FY2025 (2025-01~2025-12 / 2025-12-31 결산 · 감사)"
+      }
+    },
+    {
+      "id": "rs_jedinstvo",
+      "name_ko": "MPP Jedinstvo",
+      "name_en": "MPP Jedinstvo a.d. Sevojno",
+      "nat": "세르비아",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "listing_status": "상장",
+      "listing_detail": "BELEX(베오그라드): JESV",
+      "profile_ids": [],
+      "reason_codes": [
+        "SIZE"
+      ],
+      "reason_detail": "연매출 $73.3M (RSD 8.07bn) · ENR 미확인 · MDB 원장 낙찰 0건 · 감사재무 3항목 확보",
+      "reason": "연매출 $100M 미만 · 비-ENR · MDB 원장 낙찰 0건 — 품질 게이트(v7.0)로 메인 표 제외(감사재무는 확보·보존)",
+      "gate": {
+        "revenue_usd_b": 0.0733,
+        "enr_intl_rank": null,
+        "ledger_awards": 0,
+        "core_ok": true,
+        "fiscal_period": "FY2025 (2025-01~2025-12 / 2025-12-31 결산 · 연결 감사)"
+      }
+    },
+    {
+      "id": "vn_tv2",
+      "name_ko": "PECC2",
+      "name_en": "Power Engineering Consulting Joint Stock Company 2 (PECC2)",
+      "nat": "베트남",
+      "nat_group": "동서남아시아",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "listing_status": "상장",
+      "listing_detail": "HOSE: TV2 (EVN 51.26% 지배)",
+      "profile_ids": [],
+      "reason_codes": [
+        "SIZE"
+      ],
+      "reason_detail": "연매출 $51.4M (VND 1334.59bn) · ENR 미확인 · MDB 원장 낙찰 0건 · 감사재무 3항목 확보",
+      "reason": "연매출 $100M 미만 · 비-ENR · MDB 원장 낙찰 0건 — 품질 게이트(v7.0)로 메인 표 제외(감사재무는 확보·보존)",
+      "gate": {
+        "revenue_usd_b": 0.0514,
+        "enr_intl_rank": null,
+        "ledger_awards": 0,
+        "core_ok": true,
+        "fiscal_period": "FY2025"
+      }
+    },
+    {
+      "id": "kz_kazstroyservice",
+      "name_ko": "KazStroyService",
+      "name_en": "OGCC KazStroyService JSC (АО «НГСК КазСтройСервис»)",
+      "nat": "카자흐스탄",
+      "nat_group": "CIS",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 JSC(BIN 010740001371 · KASE 상장 없음)",
+      "profile_ids": [],
+      "reason_codes": [
+        "SIZE"
+      ],
+      "reason_detail": "연매출 $37.3M (KZT 17.10bn) · ENR 미확인 · MDB 원장 낙찰 0건 · 감사재무 3항목 확보",
+      "reason": "연매출 $100M 미만 · 비-ENR · MDB 원장 낙찰 0건 — 품질 게이트(v7.0)로 메인 표 제외(감사재무는 확보·보존)",
+      "gate": {
+        "revenue_usd_b": 0.0373,
+        "enr_intl_rank": null,
+        "ledger_awards": 0,
+        "core_ok": true,
+        "fiscal_period": "FY2025 (2025-01~2025-12 / 2025-12-31 결산 · 재무보고예탁원(DFO) 공시)"
+      }
+    },
+    {
+      "id": "bd_mirakhter",
+      "name_ko": "Mir Akhter Hossain",
+      "name_en": "Mir Akhter Hossain Limited",
+      "nat": "방글라데시",
+      "nat_group": "동서남아시아",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "listing_status": "상장",
+      "listing_detail": "DSE: MIRAKHTER (2021 상장, 회계연도 6월 말)",
+      "profile_ids": [],
+      "reason_codes": [
+        "SIZE"
+      ],
+      "reason_detail": "연매출 $10.7M (BDT 1.34bn) · ENR 미확인 · MDB 원장 낙찰 0건 · 감사재무 3항목 확보",
+      "reason": "연매출 $100M 미만 · 비-ENR · MDB 원장 낙찰 0건 — 품질 게이트(v7.0)로 메인 표 제외(감사재무는 확보·보존)",
+      "gate": {
+        "revenue_usd_b": 0.0107,
+        "enr_intl_rank": null,
+        "ledger_awards": 0,
+        "core_ok": true,
+        "fiscal_period": "FY2025 (2024-07~2025-06 / 2025-06-30 결산 · 감사)"
+      }
+    },
+    {
+      "id": "ar_ieb",
+      "name_ko": "IEB Construcciones (구 Dycasa)",
+      "name_en": "IEB Construcciones S.A. (ex Dycasa S.A.)",
+      "nat": "아르헨티나",
+      "nat_group": "중남미",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [
+        "Dycasa S.A.",
+        "Dycasa"
+      ],
+      "listing_status": "상장",
+      "listing_detail": "BYMA(CNV 공개회사, acciones Clase B 상장) — 최대주주 Inversora Mercedes S.A.(Grupo IEB)",
+      "profile_ids": [],
+      "reason_codes": [
+        "SIZE"
+      ],
+      "reason_detail": "연매출 $13.6M (ARS 22.20bn) · ENR 미확인 · MDB 원장 낙찰 0건 · 감사재무 3항목 확보",
+      "reason": "연매출 $100M 미만 · 비-ENR · MDB 원장 낙찰 0건 — 품질 게이트(v7.0)로 메인 표 제외(감사재무는 확보·보존)",
+      "gate": {
+        "revenue_usd_b": 0.0136,
+        "enr_intl_rank": null,
+        "ledger_awards": 0,
+        "core_ok": true,
+        "fiscal_period": "FY2025 (2025-12-31, 감사 재무·moneda homogénea 2026-03 기준 불변가치 ARS)"
+      }
+    },
+    {
+      "id": "zw_masimba",
+      "name_ko": "Masimba Holdings",
+      "name_en": "Masimba Holdings Limited",
+      "nat": "짐바브웨",
+      "nat_group": "아프리카",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "listing_status": "상장",
+      "listing_detail": "ZSE MSHL (짐바브웨증권거래소) — 건설·엔지니어링·골재·부동산 (USD 보고)",
+      "profile_ids": [],
+      "reason_codes": [
+        "SIZE"
+      ],
+      "reason_detail": "연매출 $61.5M (USD 0.06bn) · ENR 미확인 · MDB 원장 낙찰 0건 · 감사재무 3항목 확보",
+      "reason": "연매출 $100M 미만 · 비-ENR · MDB 원장 낙찰 0건 — 품질 게이트(v7.0)로 메인 표 제외(감사재무는 확보·보존)",
+      "gate": {
+        "revenue_usd_b": 0.0615,
+        "enr_intl_rank": null,
+        "ledger_awards": 0,
+        "core_ok": true,
+        "fiscal_period": "FY2025 (2025-01-01~2025-12-31 · 2025-12-31 결산 · IFRS 감사, Grant Thornton)"
+      }
+    },
+    {
+      "id": "et_ecwc",
+      "name_ko": "에티오피아건설공사 (ECWC)",
+      "name_en": "Ethiopian Construction Works Corporation",
+      "nat": "에티오피아",
+      "nat_group": "아프리카",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "listing_status": "비상장 (국영 공기업 — Ethiopian Investment Holdings 산하)",
+      "listing_detail": "비상장 국영 공기업(에티오피아 투자지주 EIH 산하) — 감사 IFRS 연결재무제표 공개(Federal Auditor General)",
+      "profile_ids": [],
+      "reason_codes": [
+        "SIZE"
+      ],
+      "reason_detail": "연매출 $62.8M (ETB 10.12bn) · ENR 미확인 · MDB 원장 낙찰 0건 · 감사재무 3항목 확보",
+      "reason": "연매출 $100M 미만 · 비-ENR · MDB 원장 낙찰 0건 — 품질 게이트(v7.0)로 메인 표 제외(감사재무는 확보·보존)",
+      "gate": {
+        "revenue_usd_b": 0.0628,
+        "enr_intl_rank": null,
+        "ledger_awards": 0,
+        "core_ok": true,
+        "fiscal_period": "FY2024 (2023-07-08~2024-07-07 · 2024-07-07 결산 · 2016 E.C. · IFRS 감사)"
+      }
+    },
+    {
+      "id": "ng_ronchess",
+      "name_ko": "론체스 글로벌 리소시즈 (Ronchess)",
+      "name_en": "Ronchess Global Resources Plc",
+      "nat": "나이지리아",
+      "nat_group": "아프리카",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "listing_status": "상장 (NGX Growth Board: RONCHESS)",
+      "listing_detail": "NGX: RONCHESS — Growth Board, 2021-12-17 상장. RC 771515, 2008-09-04 설립. 사업: 도로표지·도로건설·부동산 개발(매출 전액 도로공사). 본사 Victoria Island, Lagos.",
+      "profile_ids": [],
+      "reason_codes": [
+        "SIZE"
+      ],
+      "reason_detail": "연매출 $2.2M (NGN 3.03bn) · ENR 미확인 · MDB 원장 낙찰 0건 · 감사재무 3항목 확보",
+      "reason": "연매출 $100M 미만 · 비-ENR · MDB 원장 낙찰 0건 — 품질 게이트(v7.0)로 메인 표 제외(감사재무는 확보·보존)",
+      "gate": {
+        "revenue_usd_b": 0.0022,
+        "enr_intl_rank": null,
+        "ledger_awards": 0,
+        "core_ok": true,
+        "fiscal_period": "FY2025 (2025-01-01~2025-12-31 · 2025-12-31 결산 · IFRS 감사 — LAO Professionals, 2026-03-25)"
+      }
+    },
+    {
+      "id": "hu_epduferr",
+      "name_ko": "ÉPDUFERR",
+      "name_en": "ÉPDUFERR Nyrt.",
+      "nat": "헝가리",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "listing_status": "상장",
+      "listing_detail": "BSE Xtend: EPDUFERR — 종합건설(상업·산업시설)+철골·건자재",
+      "profile_ids": [],
+      "reason_codes": [
+        "SIZE"
+      ],
+      "reason_detail": "연매출 $17.9M (HUF 6.12bn) · ENR 미확인 · MDB 원장 낙찰 0건 · 감사재무 3항목 확보",
+      "reason": "연매출 $100M 미만 · 비-ENR · MDB 원장 낙찰 0건 — 품질 게이트(v7.0)로 메인 표 제외(감사재무는 확보·보존)",
+      "gate": {
+        "revenue_usd_b": 0.0179,
+        "enr_intl_rank": null,
+        "ledger_awards": 0,
+        "core_ok": true,
+        "fiscal_period": "FY2025"
+      }
+    },
+    {
+      "id": "ro_napoca",
+      "name_ko": "Societatea de Construcții Napoca",
+      "name_en": "Societatea de Construcții Napoca S.A.",
+      "nat": "루마니아",
+      "nat_group": "유럽",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "listing_status": "상장(사법재조정 중)",
+      "listing_detail": "BVB: NAPO (Standard) — 2021-12 도산(insolvență), 2022-10 사법재조정(reorganizare judiciară) 개시·거래정지 상태",
+      "profile_ids": [],
+      "reason_codes": [
+        "SIZE"
+      ],
+      "reason_detail": "연매출 $4.1M (RON 0.02bn) · ENR 미확인 · MDB 원장 낙찰 0건 · 감사재무 3항목 확보",
+      "reason": "연매출 $100M 미만 · 비-ENR · MDB 원장 낙찰 0건 — 품질 게이트(v7.0)로 메인 표 제외(감사재무는 확보·보존)",
+      "gate": {
+        "revenue_usd_b": 0.0041,
+        "enr_intl_rank": null,
+        "ledger_awards": 0,
+        "core_ok": true,
+        "fiscal_period": "FY2025"
+      }
+    },
+    {
+      "id": "am_dorozhnik_a",
+      "name_ko": "Dorozhnik A",
+      "name_en": "«ԴՈՐՈԺՆԻԿ Ա» ՍՊԸ (Dorozhnik A LLC)",
+      "nat": "아르메니아",
+      "nat_group": "CIS",
+      "enr_intl_rank": null,
+      "enr_year": null,
+      "enr_prev_rank": null,
+      "enr_prev_year": null,
+      "former_names": [],
+      "listing_status": "비상장",
+      "listing_detail": "비상장 LLC — 도로·교량·상수도·관개·수력 구조물 시공 (Yerevan)",
+      "profile_ids": [],
+      "reason_codes": [
+        "SIZE"
+      ],
+      "reason_detail": "연매출 $5.8M (AMD 2.07bn) · ENR 미확인 · MDB 원장 낙찰 0건 · 감사재무 3항목 확보",
+      "reason": "연매출 $100M 미만 · 비-ENR · MDB 원장 낙찰 0건 — 품질 게이트(v7.0)로 메인 표 제외(감사재무는 확보·보존)",
+      "gate": {
+        "revenue_usd_b": 0.0058,
+        "enr_intl_rank": null,
+        "ledger_awards": 0,
+        "core_ok": true,
+        "fiscal_period": "FY2025"
+      }
     }
   ]
 }
