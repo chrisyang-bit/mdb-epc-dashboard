@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#0f2744">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="MDB EPC">
 <meta name="application-name" content="MDB EPC">
 <style>
@@ -695,7 +695,8 @@ a{color:var(--blue);text-decoration:none}
 .wrap{max-width:1240px;margin:0 auto;padding:0 16px}
 
 /* header */
-header.top{background:linear-gradient(135deg,#0b1a33 0%,#173361 100%);color:#fff;padding:18px 0 12px}
+header.top{background:linear-gradient(135deg,#0b1a33 0%,#173361 100%);color:#fff;padding:calc(20px + env(safe-area-inset-top, 0px)) 0 14px;padding-left:env(safe-area-inset-left, 0px);padding-right:env(safe-area-inset-right, 0px)}
+@media (display-mode: standalone){header.top{padding-top:max(calc(24px + env(safe-area-inset-top, 0px)),44px)}}
 .top-row{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap}
 .brand{display:flex;gap:12px;align-items:center;min-width:0}
 .brand .mark{font-size:26px;line-height:1}
