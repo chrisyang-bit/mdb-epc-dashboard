@@ -101,7 +101,7 @@ def canon_country(raw, norm_country):
 
 
 def _now_kst():
-    return dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
+    return dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
 
 def build_report(data_path=DATA_PATH, ledger_path=LEDGER_PATH):

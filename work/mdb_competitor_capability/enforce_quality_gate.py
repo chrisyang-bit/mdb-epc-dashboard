@@ -59,7 +59,7 @@ WHITELIST = [
 
 
 def _now_kst():
-    return (dt.datetime.utcnow() + dt.timedelta(hours=9)).strftime("%Y-%m-%d %H:%M:%S")
+    return (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=9)).strftime("%Y-%m-%d %H:%M:%S")
 
 
 def _norm(s):

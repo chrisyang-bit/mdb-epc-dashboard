@@ -56,7 +56,7 @@ LOCAL_B_KEYS = ("revenue", "operating_income", "net_income", "total_liabilities"
 
 def _now_kst() -> str:
     # 시스템이 UTC 여도 KST(+9) 표기
-    return (dt.datetime.utcnow() + dt.timedelta(hours=9)).strftime("%Y-%m-%d %H:%M:%S")
+    return (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=9)).strftime("%Y-%m-%d %H:%M:%S")
 
 
 def _norm_name(s: str) -> str:
