@@ -1128,15 +1128,66 @@ def build_blocks(s, cap=None):
 
     # ---------------- 부록 ----------------
     B.append(("h2", "부록. 프로필 업체 상위 (USD 환산 기준)"))
-    ap_rows = []
+    B.append(("p", "이 표는 §8의 재무·역량 등급(A~D)과 **측정 기준이 다르다.** §8이 ‘앞으로도 건강하게 싸울 체력(재무 40 + 잔고 25 + MDB 경험도 15 + 성장동력 20)’을 잰다면, 이 부록은 **검증 낙찰 원장(competitors.json, 프로필 %d개사) 기준 누적 MDB 낙찰 금액(USD 환산)** 상위 12곳을 뽑은 ‘과거 수주 실적표’다. 두 지표를 나란히 봐야 실적 규모와 실제 재무 리스크가 함께 보인다." % k["profiles"]))
+
+    pid_to_cap = {}
+    if cap:
+        for cc in cap.get("companies") or []:
+            for pid in (cc.get("profile_ids") or []):
+                pid_to_cap[pid] = cc
+
+    ap_rows_md = []
+    ap_rows_html = []
+    ap_gcnt = {"A": 0, "B": 0, "C": 0, "D": 0, "미연동": 0}
+    def _ap_g_pill(cc):
+        if not cc:
+            return '<span class="ci-g ci-g-d">미연동</span>'
+        g = cc.get("grade") or "D"
+        sc = cc.get("score")
+        txt = ("%s %.1f" % (g, sc)) if sc is not None else g
+        return '<span class="ci-g ci-g-%s">%s</span>' % (g.lower(), esc(txt))
+
     for i, c in enumerate(s["top_companies_usd"][:12], 1):
-        ap_rows.append([str(i), c["short"], c["nat"], "%d건" % c["n"], usd(c["usd"]),
-                        " · ".join("%s %d" % (x, y) for x, y in c["mdb"][:2])])
+        cc = pid_to_cap.get(c.get("id"))
+        if cc:
+            g = cc.get("grade") or "D"
+            ap_gcnt[g] = ap_gcnt.get(g, 0) + 1
+            sc = cc.get("score")
+            g_md = ("%s %.1f" % (g, sc)) if sc is not None else g
+            fh = cc.get("financial_health") or "—"
+        else:
+            ap_gcnt["미연동"] += 1
+            g_md = "미연동"
+            fh = "—"
+        mdb_txt = " · ".join("%s %d" % (x, y) for x, y in c["mdb"][:2])
+        ap_rows_md.append([str(i), c["short"], c["nat"], "%d건" % c["n"], usd(c["usd"]), mdb_txt, g_md, fh])
+        fh_cls = "g" if fh in ("우수", "양호") else ("y" if fh == "보통" else ("r" if fh in ("주의", "위험") else "n"))
+        ap_rows_html.append([
+            esc(str(i)),
+            '<span class="ci-cname">%s</span>' % esc(c["short"]),
+            esc(c["nat"]),
+            esc("%d건" % c["n"]),
+            esc(usd(c["usd"])),
+            esc(mdb_txt),
+            _ap_g_pill(cc),
+            '<span class="ci-tl ci-tl-%s"><i class="ci-dot"></i>%s</span>' % (fh_cls, esc(fh)),
+        ])
+
     B.append(("table", {
-        "head": ["순위", "업체", "국적", "건수", "USD 환산", "주요 재원"],
-        "rows": ap_rows, "num": [0, 3, 4],
-        "note": "프로필 %d개사 중 상위 12곳. JV 양사 계상을 포함하므로 업체별 합계를 더해 전체와 비교할 수 없다." % k["profiles"],
+        "head": ["순위", "업체", "국적", "건수", "USD 환산", "주요 재원", "Capability", "재무건전성"],
+        "rows": ap_rows_md,
+        "html_rows": ap_rows_html,
+        "cols": ["5%", "17%", "9%", "7%", "11%", "21%", "14%", "16%"],
+        "num": [3, 4],
+        "center": [0, 6, 7],
+        "note": "프로필 %d개사 중 누적 MDB 낙찰 금액(USD 환산, 프레임워크 제외) 상위 12곳. JV 양사 계상을 포함하므로 업체별 합계를 더해 전체와 비교할 수 없다. ‘미연동’은 종합상사·개별 자회사 법인명 등 Capability(§8) 재무 비교표에 별도 행이 없는 프로필이다." % k["profiles"],
     }))
+    B.append(("callout",
+        "**핵심 시사점 — 실적 ≠ 체력**: 상위 12곳의 §8 Capability 분포는 **A %d · B %d · C %d · D %d · 미연동 %d곳**이다. "
+        "MDB에서 가장 많은 금액을 수주하는 최상위권이라도 부채비율·수익성(주의)·성장동력이 뒷받침되지 않으면 A등급이 되지 못한다. "
+        "따라서 입찰 경쟁사를 판단할 때는 **누적 수주 실적(부록)**만 보지 말고 **현재 재무·수주잔고 여력(§8)**을 반드시 함께 교차 확인해야 한다."
+        % (ap_gcnt["A"], ap_gcnt["B"], ap_gcnt["C"], ap_gcnt["D"], ap_gcnt["미연동"])
+    ))
 
     return B, {"meta_line": meta_line, "stamp": s["meta"]["generated_at_kst"], "total": total, "profiles": k["profiles"], "cap_n": (len(cap.get("companies") or []) if cap else 0)}
 
