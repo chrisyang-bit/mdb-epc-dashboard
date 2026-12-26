@@ -248,9 +248,10 @@ def check_core(main_rec, fx):
 
 
 def merge(inputs, apply=False, tag="v7.0", backup_tag="before_v70", data_path=DATA_PATH,
-          archive_path=ARCHIVE_PATH, fx_only=False, no_backup=False):
+          archive_path=ARCHIVE_PATH, fx_only=False, no_backup=False, include_gated=False):
     data = load_json(data_path)
     arch = load_json(archive_path)
+    arch_by_id = {c.get("id"): c for c in arch["companies"]}
     meta = data["meta"]
     fx = meta["fx_rates_per_usd"]
     main_ids = {c["id"] for c in data["companies"]}
@@ -299,6 +300,10 @@ def merge(inputs, apply=False, tag="v7.0", backup_tag="before_v70", data_path=DA
             dup_id = dup_id or next((seen_names[k] for k in name_keys if k in seen_names), None)
             if dup_id:
                 bs["skipped"].append({"id": cid, "reason": "duplicate name (기존 %s)" % dup_id})
+                continue
+            # 품질 게이트(enforce_quality_gate.py)로 아카이브 이동된 기업은 기본 재복원 보류(멱등성 보호)
+            if cid in arch_by_id and (arch_by_id[cid].get("gate") or "SIZE" in (arch_by_id[cid].get("reason_codes") or [])) and not include_gated:
+                bs["skipped"].append({"id": cid, "reason": "quality gate archived — 기본 보류(--include-gated 로 복원)"})
                 continue
             seen_ids.add(cid)
             for k in name_keys:
@@ -455,6 +460,7 @@ def main(argv=None):
     ap.add_argument("--backup-tag", default="before_v70", help="백업 파일 접미사 (기본 before_v70)")
     ap.add_argument("--fx-only", action="store_true", help="환율만 미리보기 (병합 없음 · dry-run 전용)")
     ap.add_argument("--json", dest="json_out", default=None, help="통계 JSON 저장 경로")
+    ap.add_argument("--include-gated", action="store_true", help="품질 게이트로 아카이브 이동된 기업도 강제 복원")
     ap.add_argument("--no-backup", action="store_true")
     a = ap.parse_args(argv)
     if a.apply and a.dry_run:
@@ -470,7 +476,8 @@ def main(argv=None):
         paths.append(p)
 
     stats, _ = merge(paths, apply=a.apply, tag=a.tag, backup_tag=a.backup_tag,
-                     data_path=a.data, archive_path=a.archive, fx_only=a.fx_only, no_backup=a.no_backup)
+                     data_path=a.data, archive_path=a.archive, fx_only=a.fx_only, no_backup=a.no_backup,
+                     include_gated=a.include_gated)
 
     print("=" * 78)
     print("[merge_research_batch] %s · %s" % (a.tag, "APPLY" if a.apply else "DRY-RUN"))
