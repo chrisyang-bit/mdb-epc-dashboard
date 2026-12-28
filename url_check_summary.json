@@ -1,14 +1,14 @@
 {
- "checked_at_kst": "2026-12-28 12:53:40",
+ "checked_at_kst": "2026-12-28 17:58:04",
  "total_records": 300,
  "unique_urls_checked": 277,
  "urls_requested_this_run": 277,
  "by_status": {
-  "ok": 170,
+  "ok": 167,
   "blocked": 71,
-  "broken": 12,
-  "timeout": 41,
-  "unreachable": 4,
+  "broken": 16,
+  "timeout": 39,
+  "unreachable": 5,
   "missing": 2
  },
  "by_source": {
@@ -41,10 +41,10 @@
   },
   "EDCF": {
    "total": 30,
-   "ok": 7,
+   "ok": 8,
    "blocked": 1,
    "broken": 0,
-   "timeout": 22,
+   "timeout": 21,
    "unreachable": 0,
    "missing": 0
   },
@@ -131,11 +131,11 @@
   },
   "기타 MDB": {
    "total": 24,
-   "ok": 19,
+   "ok": 15,
    "blocked": 0,
-   "broken": 0,
-   "timeout": 1,
-   "unreachable": 3,
+   "broken": 4,
+   "timeout": 0,
+   "unreachable": 4,
    "missing": 1
   }
  },
