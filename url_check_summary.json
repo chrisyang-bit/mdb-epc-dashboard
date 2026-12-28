@@ -1,20 +1,20 @@
 {
- "checked_at_kst": "2026-12-28 22:59:41",
- "total_records": 301,
- "unique_urls_checked": 278,
- "urls_requested_this_run": 278,
+ "checked_at_kst": "2026-12-29 07:32:57",
+ "total_records": 297,
+ "unique_urls_checked": 274,
+ "urls_requested_this_run": 274,
  "by_status": {
-  "ok": 180,
-  "blocked": 72,
-  "broken": 15,
-  "timeout": 27,
-  "unreachable": 5,
+  "ok": 168,
+  "blocked": 71,
+  "broken": 16,
+  "timeout": 34,
+  "unreachable": 6,
   "missing": 2
  },
  "by_source": {
   "EU (TED)": {
-   "total": 71,
-   "ok": 71,
+   "total": 69,
+   "ok": 69,
    "blocked": 0,
    "broken": 0,
    "timeout": 0,
@@ -22,9 +22,9 @@
    "missing": 0
   },
   "ADB": {
-   "total": 48,
+   "total": 47,
    "ok": 0,
-   "blocked": 48,
+   "blocked": 47,
    "broken": 0,
    "timeout": 0,
    "unreachable": 0,
@@ -40,11 +40,11 @@
    "missing": 0
   },
   "EDCF": {
-   "total": 30,
-   "ok": 20,
+   "total": 29,
+   "ok": 13,
    "blocked": 1,
    "broken": 0,
-   "timeout": 9,
+   "timeout": 15,
    "unreachable": 0,
    "missing": 0
   },
@@ -95,11 +95,11 @@
   },
   "CABEI": {
    "total": 12,
-   "ok": 6,
+   "ok": 4,
    "blocked": 4,
    "broken": 0,
-   "timeout": 2,
-   "unreachable": 0,
+   "timeout": 3,
+   "unreachable": 1,
    "missing": 0
   },
   "NDB": {
@@ -131,9 +131,9 @@
   },
   "기타 MDB": {
    "total": 24,
-   "ok": 16,
+   "ok": 15,
    "blocked": 0,
-   "broken": 3,
+   "broken": 4,
    "timeout": 0,
    "unreachable": 4,
    "missing": 1
