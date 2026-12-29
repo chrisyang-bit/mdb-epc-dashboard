@@ -1,20 +1,20 @@
 {
- "checked_at_kst": "2026-12-29 22:55:55",
- "total_records": 296,
- "unique_urls_checked": 273,
- "urls_requested_this_run": 273,
+ "checked_at_kst": "2026-12-30 07:28:14",
+ "total_records": 283,
+ "unique_urls_checked": 260,
+ "urls_requested_this_run": 260,
  "by_status": {
   "ok": 159,
-  "blocked": 74,
+  "blocked": 72,
   "broken": 15,
-  "timeout": 41,
+  "timeout": 30,
   "unreachable": 5,
   "missing": 2
  },
  "by_source": {
   "EU (TED)": {
-   "total": 70,
-   "ok": 70,
+   "total": 69,
+   "ok": 69,
    "blocked": 0,
    "broken": 0,
    "timeout": 0,
@@ -39,19 +39,10 @@
    "unreachable": 0,
    "missing": 0
   },
-  "EDCF": {
-   "total": 26,
-   "ok": 2,
-   "blocked": 1,
-   "broken": 0,
-   "timeout": 23,
-   "unreachable": 0,
-   "missing": 0
-  },
   "World Bank": {
    "total": 28,
-   "ok": 25,
-   "blocked": 2,
+   "ok": 27,
+   "blocked": 0,
    "broken": 0,
    "timeout": 0,
    "unreachable": 1,
@@ -85,8 +76,8 @@
    "missing": 0
   },
   "IsDB": {
-   "total": 10,
-   "ok": 10,
+   "total": 9,
+   "ok": 9,
    "blocked": 0,
    "broken": 0,
    "timeout": 0,
@@ -137,6 +128,15 @@
    "timeout": 0,
    "unreachable": 4,
    "missing": 1
+  },
+  "EDCF": {
+   "total": 15,
+   "ok": 2,
+   "blocked": 1,
+   "broken": 0,
+   "timeout": 12,
+   "unreachable": 0,
+   "missing": 0
   }
  },
  "timeout_s": 8.0,
