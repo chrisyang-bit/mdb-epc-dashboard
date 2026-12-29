@@ -1,13 +1,13 @@
 {
- "checked_at_kst": "2026-12-29 13:57:35",
+ "checked_at_kst": "2026-12-29 17:52:11",
  "total_records": 299,
  "unique_urls_checked": 276,
  "urls_requested_this_run": 276,
  "by_status": {
-  "ok": 176,
+  "ok": 170,
   "blocked": 71,
   "broken": 15,
-  "timeout": 30,
+  "timeout": 36,
   "unreachable": 5,
   "missing": 2
  },
@@ -41,10 +41,10 @@
   },
   "EDCF": {
    "total": 30,
-   "ok": 17,
+   "ok": 11,
    "blocked": 1,
    "broken": 0,
-   "timeout": 12,
+   "timeout": 18,
    "unreachable": 0,
    "missing": 0
   },
