@@ -1,13 +1,13 @@
 {
- "checked_at_kst": "2026-12-29 17:52:11",
- "total_records": 299,
- "unique_urls_checked": 276,
- "urls_requested_this_run": 276,
+ "checked_at_kst": "2026-12-29 22:55:55",
+ "total_records": 296,
+ "unique_urls_checked": 273,
+ "urls_requested_this_run": 273,
  "by_status": {
-  "ok": 170,
-  "blocked": 71,
+  "ok": 159,
+  "blocked": 74,
   "broken": 15,
-  "timeout": 36,
+  "timeout": 41,
   "unreachable": 5,
   "missing": 2
  },
@@ -22,9 +22,9 @@
    "missing": 0
   },
   "ADB": {
-   "total": 47,
+   "total": 48,
    "ok": 0,
-   "blocked": 47,
+   "blocked": 48,
    "broken": 0,
    "timeout": 0,
    "unreachable": 0,
@@ -40,18 +40,18 @@
    "missing": 0
   },
   "EDCF": {
-   "total": 30,
-   "ok": 11,
+   "total": 26,
+   "ok": 2,
    "blocked": 1,
    "broken": 0,
-   "timeout": 18,
+   "timeout": 23,
    "unreachable": 0,
    "missing": 0
   },
   "World Bank": {
    "total": 28,
-   "ok": 27,
-   "blocked": 0,
+   "ok": 25,
+   "blocked": 2,
    "broken": 0,
    "timeout": 0,
    "unreachable": 1,
