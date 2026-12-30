@@ -1,12 +1,12 @@
 {
- "checked_at_kst": "2026-12-30 12:47:44",
+ "checked_at_kst": "2026-12-30 17:50:08",
  "total_records": 298,
  "unique_urls_checked": 275,
  "urls_requested_this_run": 275,
  "by_status": {
-  "ok": 161,
+  "ok": 160,
   "blocked": 72,
-  "broken": 15,
+  "broken": 16,
   "timeout": 43,
   "unreachable": 5,
   "missing": 2
@@ -131,9 +131,9 @@
   },
   "기타 MDB": {
    "total": 24,
-   "ok": 16,
+   "ok": 15,
    "blocked": 0,
-   "broken": 3,
+   "broken": 4,
    "timeout": 0,
    "unreachable": 4,
    "missing": 1
