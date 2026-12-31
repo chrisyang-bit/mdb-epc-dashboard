@@ -1,20 +1,20 @@
 {
- "checked_at_kst": "2026-12-31 22:56:23",
+ "checked_at_kst": "2027-01-01 07:31:20",
  "total_records": 296,
  "unique_urls_checked": 273,
  "urls_requested_this_run": 273,
  "by_status": {
-  "ok": 172,
+  "ok": 171,
   "blocked": 72,
   "broken": 16,
-  "timeout": 30,
+  "timeout": 31,
   "unreachable": 4,
   "missing": 2
  },
  "by_source": {
   "EU (TED)": {
-   "total": 71,
-   "ok": 71,
+   "total": 70,
+   "ok": 70,
    "blocked": 0,
    "broken": 0,
    "timeout": 0,
@@ -40,11 +40,11 @@
    "missing": 0
   },
   "EDCF": {
-   "total": 26,
-   "ok": 16,
+   "total": 28,
+   "ok": 15,
    "blocked": 1,
    "broken": 0,
-   "timeout": 9,
+   "timeout": 12,
    "unreachable": 0,
    "missing": 0
   },
@@ -85,8 +85,8 @@
    "missing": 0
   },
   "IsDB": {
-   "total": 8,
-   "ok": 8,
+   "total": 7,
+   "ok": 7,
    "blocked": 0,
    "broken": 0,
    "timeout": 0,
@@ -122,10 +122,10 @@
   },
   "AfDB": {
    "total": 15,
-   "ok": 1,
+   "ok": 3,
    "blocked": 12,
    "broken": 0,
-   "timeout": 2,
+   "timeout": 0,
    "unreachable": 0,
    "missing": 0
   },
