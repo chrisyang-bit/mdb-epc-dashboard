@@ -1,20 +1,20 @@
 {
- "checked_at_kst": "2026-12-31 08:37:48",
- "total_records": 284,
- "unique_urls_checked": 261,
- "urls_requested_this_run": 261,
+ "checked_at_kst": "2026-12-31 12:46:17",
+ "total_records": 300,
+ "unique_urls_checked": 277,
+ "urls_requested_this_run": 277,
  "by_status": {
-  "ok": 171,
+  "ok": 172,
   "blocked": 72,
-  "broken": 15,
-  "timeout": 19,
+  "broken": 16,
+  "timeout": 33,
   "unreachable": 5,
   "missing": 2
  },
  "by_source": {
   "EU (TED)": {
-   "total": 70,
-   "ok": 70,
+   "total": 71,
+   "ok": 71,
    "blocked": 0,
    "broken": 0,
    "timeout": 0,
@@ -36,6 +36,15 @@
    "blocked": 0,
    "broken": 0,
    "timeout": 17,
+   "unreachable": 0,
+   "missing": 0
+  },
+  "EDCF": {
+   "total": 30,
+   "ok": 15,
+   "blocked": 1,
+   "broken": 0,
+   "timeout": 14,
    "unreachable": 0,
    "missing": 0
   },
@@ -122,21 +131,12 @@
   },
   "기타 MDB": {
    "total": 24,
-   "ok": 16,
+   "ok": 15,
    "blocked": 0,
-   "broken": 3,
+   "broken": 4,
    "timeout": 0,
    "unreachable": 4,
    "missing": 1
-  },
-  "EDCF": {
-   "total": 15,
-   "ok": 14,
-   "blocked": 1,
-   "broken": 0,
-   "timeout": 0,
-   "unreachable": 0,
-   "missing": 0
   }
  },
  "timeout_s": 8.0,
