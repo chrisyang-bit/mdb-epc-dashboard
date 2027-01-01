@@ -1,14 +1,14 @@
 {
- "checked_at_kst": "2027-01-01 17:47:55",
+ "checked_at_kst": "2027-01-01 22:53:04",
  "total_records": 296,
  "unique_urls_checked": 273,
  "urls_requested_this_run": 273,
  "by_status": {
-  "ok": 171,
+  "ok": 170,
   "blocked": 72,
   "broken": 16,
-  "timeout": 30,
-  "unreachable": 5,
+  "timeout": 32,
+  "unreachable": 4,
   "missing": 2
  },
  "by_source": {
@@ -41,10 +41,10 @@
   },
   "EDCF": {
    "total": 26,
-   "ok": 14,
+   "ok": 13,
    "blocked": 1,
    "broken": 0,
-   "timeout": 11,
+   "timeout": 12,
    "unreachable": 0,
    "missing": 0
   },
@@ -98,8 +98,8 @@
    "ok": 5,
    "blocked": 4,
    "broken": 0,
-   "timeout": 2,
-   "unreachable": 1,
+   "timeout": 3,
+   "unreachable": 0,
    "missing": 0
   },
   "NDB": {
