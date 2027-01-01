@@ -1,13 +1,13 @@
 {
- "checked_at_kst": "2027-01-01 22:53:04",
- "total_records": 296,
- "unique_urls_checked": 273,
- "urls_requested_this_run": 273,
+ "checked_at_kst": "2027-01-02 07:30:10",
+ "total_records": 299,
+ "unique_urls_checked": 276,
+ "urls_requested_this_run": 276,
  "by_status": {
-  "ok": 170,
+  "ok": 172,
   "blocked": 72,
   "broken": 16,
-  "timeout": 32,
+  "timeout": 33,
   "unreachable": 4,
   "missing": 2
  },
@@ -40,11 +40,11 @@
    "missing": 0
   },
   "EDCF": {
-   "total": 26,
-   "ok": 13,
+   "total": 29,
+   "ok": 14,
    "blocked": 1,
    "broken": 0,
-   "timeout": 12,
+   "timeout": 14,
    "unreachable": 0,
    "missing": 0
   },
@@ -95,10 +95,10 @@
   },
   "CABEI": {
    "total": 12,
-   "ok": 5,
+   "ok": 6,
    "blocked": 4,
    "broken": 0,
-   "timeout": 3,
+   "timeout": 2,
    "unreachable": 0,
    "missing": 0
   },
