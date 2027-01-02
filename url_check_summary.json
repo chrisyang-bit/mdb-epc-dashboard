@@ -1,5 +1,5 @@
 {
- "checked_at_kst": "2027-01-02 07:30:10",
+ "checked_at_kst": "2027-01-02 12:39:51",
  "total_records": 299,
  "unique_urls_checked": 276,
  "urls_requested_this_run": 276,
@@ -41,10 +41,10 @@
   },
   "EDCF": {
    "total": 29,
-   "ok": 14,
+   "ok": 16,
    "blocked": 1,
    "broken": 0,
-   "timeout": 14,
+   "timeout": 12,
    "unreachable": 0,
    "missing": 0
   },
@@ -95,10 +95,10 @@
   },
   "CABEI": {
    "total": 12,
-   "ok": 6,
+   "ok": 4,
    "blocked": 4,
    "broken": 0,
-   "timeout": 2,
+   "timeout": 4,
    "unreachable": 0,
    "missing": 0
   },
